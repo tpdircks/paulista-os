@@ -1,68 +1,79 @@
 {
-  "source": "Stone extrato CSV 20/11/2026 to 07/12/2026 + Stone home reading 07/12/2026",
+  "source": "Stone extrato CSV (Barcarena to 08/12 08:12, Vila to 07/12 22:47) + Stone home reading 08/12 about 08:14",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-07",
-      "asOf": "2026-12-07T21:40:00-03:00",
-      "bankBalance": 5345.49,
+      "date": "2026-12-08",
+      "asOf": "2026-12-08T08:14:00-03:00",
+      "bankBalance": 6220.09,
       "reserva": null,
-      "sales7d": 13103.55,
-      "receivables18m": 518.25,
-      "yesterdayIn": 2949.6,
+      "sales7d": 12512.64,
+      "receivables18m": 0.0,
+      "yesterdayDate": "2026-12-07",
+      "yesterdayIn": 1966.03,
       "yesterdayInSales": true,
-      "yesterdayOut": 2255.02,
+      "yesterdayNonSalesIn": 10.0,
+      "yesterdayOut": 2586.2,
+      "yesterdayNet": -610.17,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Supplier: Atacadao S.A.",
-            "pt": "Fornecedor: Atacadao S.A."
+            "en": "Owner draw: Proprietária / Owner: Ana Paula",
+            "pt": "Retirada: Proprietária / Owner: Ana Paula"
           },
-          "amount": 1261.67
+          "amount": 1700.0
         },
         {
           "label": {
-            "en": "Beverage supplier: Jonas Miranda",
-            "pt": "Fornecedor de bebidas: Jonas Miranda"
+            "en": "Staff: Mario",
+            "pt": "Equipe: Mario"
           },
-          "amount": 900.0
+          "amount": 345.0
         },
         {
           "label": {
-            "en": "Supplier: Moura & Silva Ltda",
-            "pt": "Fornecedor: Moura & Silva Ltda"
+            "en": "Staff: Vanderson",
+            "pt": "Equipe: Vanderson"
           },
-          "amount": 25.6
+          "amount": 280.0
         },
         {
           "label": {
-            "en": "Staff: Ruan",
-            "pt": "Equipe: Ruan"
+            "en": "Supplier: Mateus Supermercados S.A.",
+            "pt": "Fornecedor: Mateus Supermercados S.A."
           },
-          "amount": 20.0
-        },
-        {
-          "label": {
-            "en": "Unmapped payee: Gelzelina (role unknown)",
-            "pt": "Beneficiário sem mapeamento: Gelzelina (papel desconhecido)"
-          },
-          "amount": 18.0
-        },
-        {
-          "label": {
-            "en": "Unmapped payee: Silana (role unknown)",
-            "pt": "Beneficiário sem mapeamento: Silana (papel desconhecido)"
-          },
-          "amount": 17.2
-        },
-        {
-          "label": {
-            "en": "Pix Maquininha fees: Stone (already deducted from the sales in above)",
-            "pt": "Tarifas Pix Maquininha: Stone (já descontadas da entrada de vendas acima)"
-          },
-          "amount": 12.55
+          "amount": 261.2
         }
       ],
+      "sinceLastPull": {
+        "since": "2026-12-07T21:36:00-03:00",
+        "cutoffNote": {
+          "en": "Cutoff is the last row of the 07/12 pull.",
+          "pt": "O corte é a última linha da coleta de 07/12."
+        },
+        "moneyIn": 874.6,
+        "salesIn": 864.6,
+        "nonSalesIn": 10.0,
+        "moneyInCount": 14,
+        "moneyOut": 0.0,
+        "outflows": [],
+        "note": {
+          "en": "No outflows since the last pull. Money in only.",
+          "pt": "Nenhuma saída desde a última coleta. Só entradas."
+        }
+      },
+      "thisWednesday": {
+        "date": "2026-12-09",
+        "maxSafeDebtPayment": 479.39,
+        "recommendedDebtPix": 470.0,
+        "restockPix": 2319.0,
+        "recommendedTotalPix": 2789.0,
+        "bindingConstraint": {
+          "id": "lowestDayBeforeNextWed",
+          "en": "Lowest-day cash before next Wednesday: Monday 14/12 owner draw (R$ 1.800,00) plus manager pay (R$ 1.080,00) leave before new sales land.",
+          "pt": "Caixa do dia mais baixo antes da próxima quarta: a retirada de segunda 14/12 (R$ 1.800,00) e o pagamento do gerente (R$ 1.080,00) saem antes de novas vendas."
+        }
+      },
       "reservaNote": {
         "en": "Reserva not activated / not shown for this account.",
         "pt": "Reserva não ativada / não aparece nesta conta."
@@ -71,50 +82,98 @@
     },
     {
       "id": "vila",
-      "date": "2026-12-07",
-      "asOf": "2026-12-07T21:48:00-03:00",
-      "bankBalance": 4071.13,
+      "date": "2026-12-08",
+      "asOf": "2026-12-08T08:14:00-03:00",
+      "bankBalance": 4175.23,
       "reserva": null,
-      "sales7d": 7743.19,
-      "receivables18m": 183.69,
-      "yesterdayIn": 3337.58,
+      "sales7d": 7268.27,
+      "receivables18m": 0.0,
+      "yesterdayDate": "2026-12-07",
+      "yesterdayIn": 423.77,
       "yesterdayInSales": true,
-      "yesterdayOut": 1899.17,
+      "yesterdayNonSalesIn": 0.0,
+      "yesterdayOut": 1772.0,
+      "yesterdayNet": -1348.23,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Supplier: Atacadao S.A.",
-            "pt": "Fornecedor: Atacadao S.A."
+            "en": "Manager: Thiago",
+            "pt": "Gerente: Thiago"
           },
-          "amount": 1000.0
+          "amount": 975.0
         },
         {
           "label": {
-            "en": "Beverage supplier: Jonas Miranda",
-            "pt": "Fornecedor de bebidas: Jonas Miranda"
+            "en": "Staff: Artur",
+            "pt": "Equipe: Artur"
           },
-          "amount": 478.0
+          "amount": 300.0
         },
         {
           "label": {
-            "en": "Supplier: Super Central Comercio De Alimentos Ltda",
-            "pt": "Fornecedor: Super Central Comercio De Alimentos Ltda"
+            "en": "Unmapped payee: Adan (role unknown)",
+            "pt": "Beneficiário sem mapeamento: Adan (papel desconhecido)"
           },
-          "amount": 343.17
+          "amount": 267.0
         },
         {
           "label": {
-            "en": "Staff: Kleymyson",
-            "pt": "Equipe: Kleymyson"
+            "en": "Staff: Gustavo",
+            "pt": "Equipe: Gustavo"
           },
-          "amount": 78.0
+          "amount": 160.0
+        },
+        {
+          "label": {
+            "en": "Staff: Sibelly",
+            "pt": "Equipe: Sibelly"
+          },
+          "amount": 70.0
         }
       ],
-      "reservaNote": {
-        "en": "Reserva not visible under the team login used on 07/12. Last known R$ 2.043,97, withdrawal pending (needs the transaction PIN).",
-        "pt": "Reserva não aparece no login de equipe usado em 07/12. Último valor conhecido R$ 2.043,97, saque pendente (precisa do PIN da transação)."
+      "sinceLastPull": {
+        "since": "2026-12-07T21:37:00-03:00",
+        "cutoffNote": {
+          "en": "Cutoff is the last row of the 07/12 pull.",
+          "pt": "O corte é a última linha da coleta de 07/12."
+        },
+        "moneyIn": 104.1,
+        "salesIn": 104.1,
+        "nonSalesIn": 0.0,
+        "moneyInCount": 2,
+        "moneyOut": 0.0,
+        "outflows": [],
+        "note": {
+          "en": "No outflows since the last pull. Money in only.",
+          "pt": "Nenhuma saída desde a última coleta. Só entradas."
+        }
       },
-      "earlyPayout": "on (auto daily payout)"
+      "thisWednesday": {
+        "date": "2026-12-09",
+        "maxSafeDebtPayment": 2620.25,
+        "recommendedDebtPix": 2620.0,
+        "restockPix": 627.0,
+        "recommendedTotalPix": 3247.0,
+        "bindingConstraint": {
+          "id": "wednesdayMorning",
+          "en": "Wednesday-morning cash: Vila sales mostly land late in the evening, so the account is lower on Wednesday morning than at the end of the horizon.",
+          "pt": "Caixa na manhã de quarta: as vendas da Vila entram quase todas no fim do dia, então a conta fica mais baixa na manhã de quarta do que no fim do horizonte."
+        }
+      },
+      "reservaLastKnown": 2043.97,
+      "reservaLastKnownNote": {
+        "en": "Last known R$ 2.043,97 (as of 07/12). Not visible under this login. Withdrawal needs the transaction PIN.",
+        "pt": "Último valor conhecido R$ 2.043,97 (em 07/12). Não aparece neste login. O saque precisa do PIN da transação."
+      },
+      "reservaNote": {
+        "en": "Last known R$ 2.043,97 (as of 07/12). Not visible under this login. Withdrawal needs the transaction PIN.",
+        "pt": "Último valor conhecido R$ 2.043,97 (em 07/12). Não aparece neste login. O saque precisa do PIN da transação."
+      },
+      "earlyPayout": "on (auto daily payout)",
+      "sales7dNote": {
+        "en": "Antecipação ativa: card sales land daily.",
+        "pt": "Antecipação ativa: vendas no cartão caem diariamente."
+      }
     }
   ]
 }
