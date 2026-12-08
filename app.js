@@ -1053,7 +1053,9 @@
     if (f.includes("gerente")) return lang === "pt" ? "Gerente" : "Manager";
     if (f.includes("diaria")) return lang === "pt" ? "Diárias" : "Staff";
     if (f.includes("retirada")) return lang === "pt" ? "Retirada" : "Draw";
-    if (f.includes("aluguel")) return lang === "pt" ? "Aluguel" : "Rent";
+    if (f.includes("rent part 2") || f.includes("aluguel parte 2") || f.includes("parcela 2")) return lang === "pt" ? "Aluguel 2" : "Rent 2";
+    if (f.includes("rent part 1") || f.includes("aluguel parte 1") || f.includes("parcela 1")) return lang === "pt" ? "Aluguel 1" : "Rent 1";
+    if (f.includes("aluguel") || f.includes("landlord")) return lang === "pt" ? "Aluguel" : "Rent";
     if (f.includes("energia")) return lang === "pt" ? "Energia" : "Energy";
     if (f.includes("agua")) return lang === "pt" ? "Água" : "Water";
     if (f.includes("internet")) return "Internet";
