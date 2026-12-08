@@ -225,7 +225,10 @@
         },
         {
           "id": "bar-rent-1",
-          "label": "Aluguel (parcela 1)",
+          "label": {
+            "en": "Landlord: rent part 1",
+            "pt": "Locador: aluguel parte 1"
+          },
           "category": "rent",
           "cadence": "monthly",
           "dueDay": 10,
@@ -236,13 +239,19 @@
           ],
           "lastPaidDate": "2026-11-10",
           "lastPaidAmount": 900,
-          "status": "ok",
+          "status": "due-soon",
           "confidence": "high",
-          "note": "First monthly rent installment, typically around day 10. Amount has been R$ 900,00 on all 3 occurrences in the window (Sep-Nov)."
+          "note": {
+            "en": "Stone: R$ 900 around the 10th. Last paid 10/11. Next 10/12. The two rent payments together are R$ 1.600 a month.",
+            "pt": "Stone: R$ 900 por volta do dia 10. Último pago 10/11. Próximo 10/12. Os dois pagamentos de aluguel somam R$ 1.600 por mês."
+          }
         },
         {
           "id": "bar-rent-2",
-          "label": "Aluguel (parcela 2)",
+          "label": {
+            "en": "Landlord: rent part 2",
+            "pt": "Locador: aluguel parte 2"
+          },
           "category": "rent",
           "cadence": "monthly",
           "dueDay": 21,
@@ -251,11 +260,14 @@
             700,
             700
           ],
-          "lastPaidDate": "2026-10-21",
+          "lastPaidDate": "2026-11-23",
           "lastPaidAmount": 700,
-          "status": "due-soon",
-          "confidence": "low",
-          "note": "Second monthly rent installment, typically on day 21. Amount has been R$ 700,00 on both occurrences (Sep and Oct). November installment not yet paid as of 2026-11-18."
+          "status": "ok",
+          "confidence": "high",
+          "note": {
+            "en": "Stone: R$ 700 around the 21st to 23rd. Last paid 23/11. Next about 21/12, after 16/12, so it is not in this Wednesday Pix.",
+            "pt": "Stone: R$ 700 por volta dos dias 21 a 23. Último pago 23/11. Próximo por volta de 21/12, depois de 16/12, então não entra no Pix desta quarta."
+          }
         },
         {
           "id": "bar-energy",
@@ -942,8 +954,8 @@
             "id": "sched-rent",
             "kind": "out",
             "label": {
-              "en": "Rent: Landlord: Jairo (installment 1)",
-              "pt": "Aluguel: Proprietário: Jairo (parcela 1)"
+              "en": "Landlord: rent part 1",
+              "pt": "Locador: aluguel parte 1"
             },
             "amount": -900.0,
             "date": "2026-12-10",
@@ -1654,13 +1666,13 @@
         {
           "id": "bar-rent-1",
           "label": {
-            "en": "Rent: Landlord: Jairo (installment 1, around the 10th)",
-            "pt": "Aluguel: Proprietário: Jairo (parcela 1, por volta do dia 10)"
+            "en": "Landlord: rent part 1",
+            "pt": "Locador: aluguel parte 1"
           },
           "category": "rent",
           "cadence": {
-            "en": "monthly, installment 1 around the 10th",
-            "pt": "mensal, parcela 1 por volta do dia 10"
+            "en": "monthly, around the 10th",
+            "pt": "mensal, por volta do dia 10"
           },
           "typicalAmount": 900.0,
           "amountRange": [
@@ -1676,8 +1688,8 @@
           "confidence": "high",
           "forecastAmountBefore16Dec": 900.0,
           "note": {
-            "en": "R$ 900,00 on all 3 payments (10/09, 11/10, 10/11).",
-            "pt": "R$ 900,00 nos 3 pagamentos (10/09, 11/10, 10/11)."
+            "en": "Stone: R$ 900 around the 10th. Last paid 10/11. Next 10/12. The two rent payments together are R$ 1.600 a month.",
+            "pt": "Stone: R$ 900 por volta do dia 10. Último pago 10/11. Próximo 10/12. Os dois pagamentos de aluguel somam R$ 1.600 por mês."
           },
           "last28DaysTotal": 900.0,
           "avgPerWeek28Days": 225.0
@@ -1685,13 +1697,13 @@
         {
           "id": "bar-rent-2",
           "label": {
-            "en": "Rent: Landlord: Jairo (installment 2, around the 21st)",
-            "pt": "Aluguel: Proprietário: Jairo (parcela 2, por volta do dia 21)"
+            "en": "Landlord: rent part 2",
+            "pt": "Locador: aluguel parte 2"
           },
           "category": "rent",
           "cadence": {
-            "en": "monthly, installment 2 around the 21st",
-            "pt": "mensal, parcela 2 por volta do dia 21"
+            "en": "monthly, around the 21st to 23rd",
+            "pt": "mensal, por volta dos dias 21 a 23"
           },
           "typicalAmount": 700.0,
           "amountRange": [
@@ -1707,8 +1719,8 @@
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "R$ 700,00 on all 3 payments (21/09, 21/10, 23/11). Falls after the 16/12 horizon.",
-            "pt": "R$ 700,00 nos 3 pagamentos (21/09, 21/10, 23/11). Cai depois do horizonte de 16/12."
+            "en": "Stone: R$ 700 around the 21st to 23rd. Last paid 23/11. Next about 21/12, after 16/12, so it is not in this Wednesday Pix.",
+            "pt": "Stone: R$ 700 por volta dos dias 21 a 23. Último pago 23/11. Próximo por volta de 21/12, depois de 16/12, então não entra no Pix desta quarta."
           },
           "last28DaysTotal": 700.0,
           "avgPerWeek28Days": 175.0
@@ -2632,7 +2644,10 @@
         },
         {
           "id": "vila-rent-1",
-          "label": "Aluguel (parcela 1)",
+          "label": {
+            "en": "Landlord: rent part 1",
+            "pt": "Locador: aluguel parte 1"
+          },
           "category": "rent",
           "cadence": "monthly",
           "dueDay": 5,
@@ -2641,15 +2656,21 @@
             750,
             750
           ],
-          "lastPaidDate": "2026-11-05",
+          "lastPaidDate": "2026-12-05",
           "lastPaidAmount": 750,
           "status": "ok",
           "confidence": "high",
-          "note": "First monthly rent installment, always R$ 750,00, paid on day 4 or 5 (Sep 5, Oct 4, Nov 5)."
+          "note": {
+            "en": "Stone: R$ 750 around the 5th. Last paid 05/12. Next about 05/01. The two rent payments together are R$ 1.500 a month.",
+            "pt": "Stone: R$ 750 por volta do dia 5. Último pago 05/12. Próximo por volta de 05/01. Os dois pagamentos de aluguel somam R$ 1.500 por mês."
+          }
         },
         {
           "id": "vila-rent-2",
-          "label": "Aluguel (parcela 2)",
+          "label": {
+            "en": "Landlord: rent part 2",
+            "pt": "Locador: aluguel parte 2"
+          },
           "category": "rent",
           "cadence": "monthly",
           "dueDay": 24,
@@ -2658,11 +2679,14 @@
             750,
             750
           ],
-          "lastPaidDate": "2026-10-24",
+          "lastPaidDate": "2026-11-24",
           "lastPaidAmount": 750,
-          "status": "due-soon",
-          "confidence": "low",
-          "note": "Second monthly rent installment, always R$ 750,00, paid on day 24 (Sep 24, Oct 24). Next is Nov 24, which is inside the 7-day window as of 2026-11-18."
+          "status": "ok",
+          "confidence": "high",
+          "note": {
+            "en": "Stone: R$ 750 around the 24th. Last paid 24/11. Next about 24/12. The two rent payments together are R$ 1.500 a month.",
+            "pt": "Stone: R$ 750 por volta do dia 24. Último pago 24/11. Próximo por volta de 24/12. Os dois pagamentos de aluguel somam R$ 1.500 por mês."
+          }
         },
         {
           "id": "vila-energy",
@@ -3620,23 +3644,54 @@
           "avgPerWeek28Days": 1112.5
         },
         {
-          "id": "vila-rent",
+          "id": "vila-rent-1",
           "label": {
-            "en": "Rent: Landlord: Maria do Socorro (two installments, around the 5th and 24th)",
-            "pt": "Aluguel: Proprietária: Maria do Socorro (duas parcelas, por volta dos dias 5 e 24)"
+            "en": "Landlord: rent part 1",
+            "pt": "Locador: aluguel parte 1"
           },
           "category": "rent",
           "cadence": {
-            "en": "monthly, two installments (around the 5th and the 24th)",
-            "pt": "mensal, duas parcelas (por volta dos dias 5 e 24)"
+            "en": "monthly, around the 5th",
+            "pt": "mensal, por volta do dia 5"
           },
           "typicalAmount": 750.0,
           "amountRange": [
             750.0,
             750.0
           ],
-          "paymentsSeen": 7,
+          "paymentsSeen": 4,
           "lastPaidDate": "2026-12-05",
+          "lastPaidAmount": 750.0,
+          "nextExpectedDate": "2027-01-05",
+          "nextExpectedNote": null,
+          "status": "ok",
+          "confidence": "high",
+          "forecastAmountBefore16Dec": 0.0,
+          "note": {
+            "en": "Stone: R$ 750 around the 5th. Last paid 05/12. Next about 05/01. The two rent payments together are R$ 1.500 a month.",
+            "pt": "Stone: R$ 750 por volta do dia 5. Último pago 05/12. Próximo por volta de 05/01. Os dois pagamentos de aluguel somam R$ 1.500 por mês."
+          },
+          "last28DaysTotal": 750.0,
+          "avgPerWeek28Days": 187.5
+        },
+        {
+          "id": "vila-rent-2",
+          "label": {
+            "en": "Landlord: rent part 2",
+            "pt": "Locador: aluguel parte 2"
+          },
+          "category": "rent",
+          "cadence": {
+            "en": "monthly, around the 24th",
+            "pt": "mensal, por volta do dia 24"
+          },
+          "typicalAmount": 750.0,
+          "amountRange": [
+            750.0,
+            750.0
+          ],
+          "paymentsSeen": 3,
+          "lastPaidDate": "2026-11-24",
           "lastPaidAmount": 750.0,
           "nextExpectedDate": "2026-12-24",
           "nextExpectedNote": null,
@@ -3644,11 +3699,11 @@
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "R$ 750,00 each. Last two: 24/11 and 05/12. Next 24/12, after the horizon.",
-            "pt": "R$ 750,00 cada. Últimas duas: 24/11 e 05/12. Próxima 24/12, depois do horizonte."
+            "en": "Stone: R$ 750 around the 24th. Last paid 24/11. Next about 24/12. The two rent payments together are R$ 1.500 a month.",
+            "pt": "Stone: R$ 750 por volta do dia 24. Último pago 24/11. Próximo por volta de 24/12. Os dois pagamentos de aluguel somam R$ 1.500 por mês."
           },
-          "last28DaysTotal": 1500.0,
-          "avgPerWeek28Days": 375.0
+          "last28DaysTotal": 750.0,
+          "avgPerWeek28Days": 187.5
         },
         {
           "id": "vila-energy",
