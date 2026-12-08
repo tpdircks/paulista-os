@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-07",
+  asOf: "2026-12-08",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9738,22 +9738,20 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-    date: "2026-12-07",
-    source: "Stone reading 07/12/2026, about 21:40 to 21:48 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login.",
-    bar: 5345.49,
-    vila: 4071.13,
+    date: "2026-12-08",
+    source: "Stone reading 08/12/2026, 08:14 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
+    bar: 6220.09,
+    vila: 4175.23,
     moves: [
-      { date: "2026-12-06", store: "bar", type: "out", category: "other", label: "Fornecedor: Atacadao S.A. / Supplier: Atacadao S.A.", amount: 1261.67, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "bar", type: "out", category: "other", label: "Fornecedor de bebidas: Jonas Miranda / Beverage supplier: Jonas Miranda", amount: 900.0, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "bar", type: "out", category: "other", label: "Fornecedor: Moura & Silva Ltda / Supplier: Moura & Silva Ltda", amount: 25.6, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "bar", type: "out", category: "other", label: "Equipe: Ruan / Staff: Ruan", amount: 20.0, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "bar", type: "out", category: "other", label: "Beneficiário sem mapeamento: Gelzelina (papel desconhecido) / Unmapped payee: Gelzelina (role unknown)", amount: 18.0, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "bar", type: "out", category: "other", label: "Beneficiário sem mapeamento: Silana (papel desconhecido) / Unmapped payee: Silana (role unknown)", amount: 17.2, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "bar", type: "out", category: "other", label: "Tarifas Pix Maquininha: Stone (já descontadas da entrada de vendas acima) / Pix Maquininha fees: Stone (already deducted from the sales in above)", amount: 12.55, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "vila", type: "out", category: "other", label: "Fornecedor: Atacadao S.A. / Supplier: Atacadao S.A.", amount: 1000.0, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "vila", type: "out", category: "other", label: "Fornecedor de bebidas: Jonas Miranda / Beverage supplier: Jonas Miranda", amount: 478.0, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "vila", type: "out", category: "other", label: "Fornecedor: Super Central Comercio De Alimentos Ltda / Supplier: Super Central Comercio De Alimentos Ltda", amount: 343.17, source: "Stone extrato 07/12/2026" },
-      { date: "2026-12-06", store: "vila", type: "out", category: "other", label: "Equipe: Kleymyson / Staff: Kleymyson", amount: 78.0, source: "Stone extrato 07/12/2026" }
+      { date: "2026-12-07", store: "bar", type: "out", category: "other", label: "Retirada: Proprietária / Owner: Ana Paula / Owner draw: Proprietária / Owner: Ana Paula", amount: 1700.0, source: "Stone extrato 08/12/2026" },
+      { date: "2026-12-07", store: "bar", type: "out", category: "other", label: "Equipe: Mario / Staff: Mario", amount: 345.0, source: "Stone extrato 08/12/2026" },
+      { date: "2026-12-07", store: "bar", type: "out", category: "other", label: "Equipe: Vanderson / Staff: Vanderson", amount: 280.0, source: "Stone extrato 08/12/2026" },
+      { date: "2026-12-07", store: "bar", type: "out", category: "other", label: "Fornecedor: Mateus Supermercados S.A. / Supplier: Mateus Supermercados S.A.", amount: 261.2, source: "Stone extrato 08/12/2026" },
+      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Gerente: Thiago / Manager: Thiago", amount: 975.0, source: "Stone extrato 08/12/2026" },
+      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Equipe: Artur / Staff: Artur", amount: 300.0, source: "Stone extrato 08/12/2026" },
+      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Beneficiário sem mapeamento: Adan (papel desconhecido) / Unmapped payee: Adan (role unknown)", amount: 267.0, source: "Stone extrato 08/12/2026" },
+      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Equipe: Gustavo / Staff: Gustavo", amount: 160.0, source: "Stone extrato 08/12/2026" },
+      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Equipe: Sibelly / Staff: Sibelly", amount: 70.0, source: "Stone extrato 08/12/2026" }
     ]
   },
   /* bar + vila = Boutique dos Frios only (R$ 32.724). This is what the R$ 1.000/week plan pays down. */
@@ -9781,7 +9779,7 @@ window.PDATA = {
     { k: "sys", store: "both", en: "System fee is due day 10 with rent and products. Amount not given. Stone shows Tuna Pagamentos R$ 279,99 per store around day 10. Probably this.", pt: "A mensalidade do sistema vence dia 10 junto com aluguel e produtos. Valor não informado. A Stone mostra Tuna Pagamentos R$ 279,99 por loja perto do dia 10. Provavelmente é isso." },
     { k: "rent", store: "vila", en: "Locador / Landlord: Seu Valter. Pix payee: Maria do Socorro de Brito. The receiving account changed recently. Confirm it before paying on 04/11.", pt: "Locador / Landlord: Seu Valter. Pix: Maria do Socorro de Brito. A conta que recebe mudou. Confirmar antes de pagar em 04/11." },
     { k: "boutique", store: "both", en: "Boutique got R$ 19.550 in Oct (Bar 13.900 + Vila 5.650) and the debt is still R$ 32.724. The R$ 1.000/week must be on top of weekly purchases.", pt: "A Boutique recebeu R$ 19.550 em outubro (Bar 13.900 + Vila 5.650) e a dívida segue R$ 32.724. Os R$ 1.000/semana têm que ser além das compras da semana." },
-    { k: "caixa", store: "both", en: "Stone reading 07/12/2026. Barcarena balance R$ 5.345,49 at 21:40 BRT. Receivables R$ 518,25. Stone sales received over the last 7 days R$ 13.103,55. Reserva is not activated. Vila balance R$ 4.071,13 at 21:48 BRT. Receivables R$ 183,69. Stone sales received over the last 7 days R$ 7.743,19. Vila Reserva is not visible on the current login. Last known R$ 2.043,97. Source: Stone. Customer Pix payers are not listed.", pt: "Leitura Stone de 07/12/2026. Saldo de Barcarena R$ 5.345,49 às 21h40 BRT. Recebíveis R$ 518,25. Vendas Stone recebidas nos últimos 7 dias R$ 13.103,55. A Reserva não está ativada. Saldo da Vila R$ 4.071,13 às 21h48 BRT. Recebíveis R$ 183,69. Vendas Stone recebidas nos últimos 7 dias R$ 7.743,19. A Reserva da Vila não aparece no login atual. Último valor conhecido R$ 2.043,97. Fonte: Stone. Quem pagou por Pix não aparece." },
+    { k: "caixa", store: "both", en: "Stone reading 08/12/2026, 08:14 BRT. Barcarena balance R$ 6.220,09. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 12.512,64. Reserva is not activated. Vila balance R$ 4.175,23. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 7.268,27. Vila Reserva is not visible on the current login. Last known R$ 2.043,97. Source: Stone. Customer Pix payers are not listed.", pt: "Leitura Stone de 08/12/2026, 08h14 BRT. Saldo de Barcarena R$ 6.220,09. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 12.512,64. A Reserva não está ativada. Saldo da Vila R$ 4.175,23. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 7.268,27. A Reserva da Vila não aparece no login atual. Último valor conhecido R$ 2.043,97. Fonte: Stone. Quem pagou por Pix não aparece." },
     { k: "anota", store: "both", en: "Anota Oct sales on the order CSV are R$ 105.800,01 (cancelled excluded). The 03/11 screenshot total was R$ 100.810 because Barcarena was a partial pull (R$ 71.343,51). Stone credited R$ 78.987,35. Gap vs Stone on the order CSV is R$ 26.812,66, card fees plus cash and Pix outside the machine. Gerente: Lucas / Anota: Fabiana, 03/11: little cash vs card/Pix; most 'cash'-tagged orders are really customer Pix; counter staff also log cash as Pix; real cash goes mostly to pay employees, plus purchases/refrigerante. Cash paid out is not tracked.", pt: "Vendas Anota out no CSV de pedidos: R$ 105.800,01 (sem cancelados). O total do print de 03/11 era R$ 100.810 porque Barcarena estava parcial (R$ 71.343,51). Stone creditado R$ 78.987,35. Diferença contra a Stone no CSV: R$ 26.812,66, taxa de cartão mais dinheiro e Pix fora da maquininha. Gerente: Lucas / Anota: Fabiana, 03/11: pouco dinheiro vivo comparado a cartão/Pix; a maioria dos pedidos marcados como dinheiro é Pix do cliente; balcão também lança dinheiro como Pix; o dinheiro vivo vai principalmente para pagar funcionários, além de compras/refrigerante. Saídas em dinheiro não são registradas." }
   ],
   suppliers: [
