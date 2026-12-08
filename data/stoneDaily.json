@@ -1,77 +1,120 @@
 {
-  "source": "Stone extrato",
+  "source": "Stone extrato CSV 20/11/2026 to 07/12/2026 + Stone home reading 07/12/2026",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-11-20",
-      "asOf": "2026-11-20T05:05:00-03:00",
-      "bankBalance": 4361.22,
+      "date": "2026-12-07",
+      "asOf": "2026-12-07T21:40:00-03:00",
+      "bankBalance": 5345.49,
       "reserva": null,
-      "sales7d": 14367.9,
-      "yesterdayIn": 1724.81,
+      "sales7d": 13103.55,
+      "receivables18m": 518.25,
+      "yesterdayIn": 2949.6,
       "yesterdayInSales": true,
-      "yesterdayOut": 3276.91,
+      "yesterdayOut": 2255.02,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Supplier: Boutique dos Frios",
-            "pt": "Fornecedor: Boutique dos Frios"
+            "en": "Supplier: Atacadao S.A.",
+            "pt": "Fornecedor: Atacadao S.A."
           },
-          "amount": 3200
+          "amount": 1261.67
         },
         {
           "label": {
-            "en": "Unmapped payee: Luiz Felipe Furtado Martins",
-            "pt": "Beneficiário sem mapeamento: Luiz Felipe Furtado Martins"
+            "en": "Beverage supplier: Jonas Miranda",
+            "pt": "Fornecedor de bebidas: Jonas Miranda"
           },
-          "amount": 70
+          "amount": 900.0
         },
         {
           "label": {
-            "en": "Pix fees: Stone",
-            "pt": "Tarifas Pix: Stone"
+            "en": "Supplier: Moura & Silva Ltda",
+            "pt": "Fornecedor: Moura & Silva Ltda"
           },
-          "amount": 6.91
+          "amount": 25.6
+        },
+        {
+          "label": {
+            "en": "Staff: Ruan",
+            "pt": "Equipe: Ruan"
+          },
+          "amount": 20.0
+        },
+        {
+          "label": {
+            "en": "Unmapped payee: Gelzelina (role unknown)",
+            "pt": "Beneficiário sem mapeamento: Gelzelina (papel desconhecido)"
+          },
+          "amount": 18.0
+        },
+        {
+          "label": {
+            "en": "Unmapped payee: Silana (role unknown)",
+            "pt": "Beneficiário sem mapeamento: Silana (papel desconhecido)"
+          },
+          "amount": 17.2
+        },
+        {
+          "label": {
+            "en": "Pix Maquininha fees: Stone (already deducted from the sales in above)",
+            "pt": "Tarifas Pix Maquininha: Stone (já descontadas da entrada de vendas acima)"
+          },
+          "amount": 12.55
         }
-      ]
+      ],
+      "reservaNote": {
+        "en": "Reserva not activated / not shown for this account.",
+        "pt": "Reserva não ativada / não aparece nesta conta."
+      },
+      "earlyPayout": "off"
     },
     {
       "id": "vila",
-      "date": "2026-11-20",
-      "asOf": "2026-11-20T05:05:00-03:00",
-      "bankBalance": 937.06,
-      "reserva": 2043.97,
-      "reservaNote": {
-        "en": "R$ 2,043.97, withdrawal pending; it needs the transaction PIN. R$ 1,500 is earmarked for the Boutique debt, pending a decision from Owner: Troy. Auto-save is stopped: no Dinheiro Guardado debit since 18 Nov.",
-        "pt": "R$ 2.043,97, saque pendente; precisa do PIN da transação. R$ 1.500 destinado à dívida Boutique, aguardando decisão do proprietário: Troy. O guardar automático parou: nenhum débito de Dinheiro Guardado desde 18/11."
-      },
-      "sales7d": 4503.44,
-      "yesterdayIn": 516.73,
+      "date": "2026-12-07",
+      "asOf": "2026-12-07T21:48:00-03:00",
+      "bankBalance": 4071.13,
+      "reserva": null,
+      "sales7d": 7743.19,
+      "receivables18m": 183.69,
+      "yesterdayIn": 3337.58,
       "yesterdayInSales": true,
-      "yesterdayOut": 1296,
+      "yesterdayOut": 1899.17,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Supplier: Boutique dos Frios",
-            "pt": "Fornecedor: Boutique dos Frios"
+            "en": "Supplier: Atacadao S.A.",
+            "pt": "Fornecedor: Atacadao S.A."
           },
-          "amount": 1183
+          "amount": 1000.0
         },
         {
           "label": {
-            "en": "Unmapped payee: Ruan dos Santos da Silva",
-            "pt": "Beneficiário sem mapeamento: Ruan dos Santos da Silva"
+            "en": "Beverage supplier: Jonas Miranda",
+            "pt": "Fornecedor de bebidas: Jonas Miranda"
           },
-          "amount": 70
+          "amount": 478.0
         },
         {
           "label": {
-            "en": "Unmapped payee: Abeylton Aguiar Viana",
-            "pt": "Beneficiário sem mapeamento: Abeylton Aguiar Viana"
+            "en": "Supplier: Super Central Comercio De Alimentos Ltda",
+            "pt": "Fornecedor: Super Central Comercio De Alimentos Ltda"
           },
-          "amount": 43
+          "amount": 343.17
+        },
+        {
+          "label": {
+            "en": "Staff: Kleymyson",
+            "pt": "Equipe: Kleymyson"
+          },
+          "amount": 78.0
         }
-      ]
+      ],
+      "reservaNote": {
+        "en": "Reserva not visible under the team login used on 07/12. Last known R$ 2.043,97, withdrawal pending (needs the transaction PIN).",
+        "pt": "Reserva não aparece no login de equipe usado em 07/12. Último valor conhecido R$ 2.043,97, saque pendente (precisa do PIN da transação)."
+      },
+      "earlyPayout": "on (auto daily payout)"
     }
   ]
 }

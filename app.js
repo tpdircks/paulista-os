@@ -693,6 +693,13 @@
     });
     return when + " Belém";
   }
+  function morningDataStamp(asOf) {
+    const ms = Date.parse(String(asOf || ""));
+    if (!Number.isFinite(ms)) return "";
+    const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "America/Belem", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date(ms));
+    const get = (type) => { const hit = parts.find((p) => p.type === type); return hit ? hit.value : ""; };
+    return get("day") + "/" + get("month") + "/" + get("year") + " " + get("hour") + ":" + get("minute") + " BRT";
+  }
   function morningRank(alert) {
     const s = String(alert && alert.severity || "").toLowerCase();
     if (s === "red") return 0;
@@ -739,11 +746,12 @@
     const stalePill = stale ? ` <span class="pill low">${esc(t("morning_stale"))}</span>` : "";
     return `<article class="card morning-card${stale ? " stale" : ""}" data-store="${esc(id)}" data-asof="${esc(asOf)}" data-stale="${stale ? "1" : "0"}" data-bank="${esc(dpAttr(bank))}" data-sales7="${esc(dpAttr(sales))}" data-in="${esc(dpAttr(yIn))}" data-out="${esc(dpAttr(yOut))}" data-due7="${esc(dpAttr(due7))}" data-extra="${esc(dpAttr(suggested))}" data-debt="${esc(dpAttr(debtLeft))}" data-reserva="${esc(reserva == null ? "" : dpAttr(reserva))}">
       <h2>${esc(t(id))}${stalePill}</h2>
-      <p class="src">${esc(t("morning_asof"))} ${esc(morningStamp(asOf) || t("morning_asof_missing"))}</p>
+      <p class="src">${esc(fill(t("morning_stamp"), { stamp: morningDataStamp(asOf) || morningStamp(asOf) || t("morning_asof_missing") }))}</p>
       <div class="kpis sm">
         ${kpi(t("morning_bank"), bank == null ? esc(t("dp_na")) : dpMoney(bank))}
         ${kpi(t("dp_reserva"), reservaTxt, reservaSub)}
         ${kpi(t("morning_sales7"), sales == null ? esc(t("dp_na")) : dpMoney(sales))}
+        ${dpNum(row.receivables18m) == null ? "" : kpi(t("morning_recv"), dpMoney(row.receivables18m))}
         ${kpi(inLabel, yIn == null ? esc(t("dp_na")) : dpMoney(yIn), esc(inSub))}
         ${kpi(t("morning_out"), yOut == null ? esc(t("dp_na")) : dpMoney(yOut), esc(when))}
         ${kpi(t("morning_due"), due7 == null ? esc(t("dp_na")) : dpMoney(due7), bank == null ? "" : esc(t("morning_vs")) + " " + dpMoney(bank))}
@@ -828,15 +836,20 @@
       const noteTxt = dpPublic(p && p.note);
       return [dpFmt(p && p.date), dpMoney(p && p.amount), noteTxt ? esc(noteTxt) : ""];
     })) : `<p class="hint">${esc(t("dp_no_pays"))}</p>`;
+    const est = debt.estimate && typeof debt.estimate === "object" ? debt.estimate : null;
+    const estHtml = est && dpNum(est.best) != null ? `<p class="flag">${esc(fill(t("dp_est"), { best: dpMoney(est.best), low: dpMoney(est.low), high: dpMoney(est.high) }))}</p>${dpPublic(est.basis) ? `<p class="hint">${esc(dpPublic(est.basis))}</p>` : ""}` : "";
+    const gap = dpPublic(debt.discrepancy);
+    const gapHtml = gap ? `<p class="flag bad">${esc(gap)}</p>` : "";
+    const pace = dpList(store.plan).length ? `<div class="dp-pace">${badge}<span>${esc(t("dp_actual"))} ${dpMoney(m.paidToDate)} · ${esc(t("dp_planned"))} ${dpMoney(m.plannedToDate)}</span></div>` : `<p class="hint">${esc(t("dp_no_active_plan"))}</p>`;
     let hint = fill(t("dp_start_line"), { supplier: m.supplier, start: dpMoney(m.start) });
     if (dpValid(m.startDate)) hint += " " + fill(t("dp_start_on"), { date: fmtStart(m.startDate) });
-    return card(t("dp_debt"), hint, `<div class="kpis">${kpi(t("dp_balance"), dpMoney(m.current), esc(m.supplier))}
+    return card(t("dp_debt"), hint, `<div class="kpis">${kpi(t("dp_balance"), dpMoney(m.current), esc(t("dp_stone_debt")))}
       ${kpi(t("dp_paid"), dpMoney(m.paidAll), "")}
-      ${kpi(t("dp_payoff"), m.payoff ? fmtStart(m.payoff) : esc(t("dp_open")), "")}</div>
+      ${est ? kpi(t("dp_est_label"), dpMoney(est.best), esc(dpMoney(est.low) + " " + t("dp_to") + " " + dpMoney(est.high))) : kpi(t("dp_payoff"), m.payoff ? fmtStart(m.payoff) : esc(t("dp_open")), "")}</div>
       ${bar(m.progress)}
       <p class="hint">${esc(fill(t("dp_progress"), { paid: dpMoney(m.paidAll), start: dpMoney(m.start) }))}</p>
-      <div class="dp-pace">${badge}<span>${esc(t("dp_actual"))} ${dpMoney(m.paidToDate)} · ${esc(t("dp_planned"))} ${dpMoney(m.plannedToDate)}</span></div>
-      ${note}${payHtml}${dpPlan(store.plan)}`);
+      ${pace}
+      ${gapHtml}${estHtml}${note}${payHtml}${dpPlan(store.plan)}${dpProposed(store)}`);
   }
   function dpPlan(plan) {
     const rows = dpList(plan).filter((r) => r && dpValid(r.date));
@@ -853,6 +866,36 @@
       return `<tr data-date="${esc(r.date)}" data-extra="${esc(dpAttr(r.extra))}" data-debt="${esc(dpAttr(r.debtAfter))}" data-bal="${esc(dpAttr(r.balAfter))}" data-floor="${esc(dpAttr(r.floor))}">${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;
     }).join("");
     return `<details class="plan"><summary>${esc(fill(t("dp_plan_n"), { n: int(rows.length) }))}</summary><div class="tw"><table class="num compact"><thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div></details>`;
+  }
+  function dpProposed(store) {
+    const opts = dpList(store.planOptions);
+    if (!opts.length) return "";
+    const room = store.cashGeneration ? dpNum(store.cashGeneration.roomAfterRestock) : null;
+    const cashLine = room == null ? "" : `<p class="hint">${esc(fill(t("dp_cashgen"), { amt: dpMoney(room) }))}</p>`;
+    const blocks = opts.map((opt) => {
+      const name = t("dp_opt_" + (opt.id || "conservative"));
+      const line = fill(t("dp_prop_line"), {
+        name: name,
+        extra: dpMoney(opt.weeklyExtra),
+        restock: dpMoney(opt.weeklyRestockAssumed),
+        total: dpMoney(opt.totalWeeklyBoutiquePix),
+        date: dpValid(opt.payoffDate) ? fmtStart(opt.payoffDate) : "",
+        weeks: String(opt.weeks || "")
+      });
+      return `<p class="hint"><b>${esc(name)}</b> ${esc(line)}</p>${dpPlan(opt.plan)}`;
+    }).join("");
+    return `<h3>${esc(t("dp_proposed"))}</h3><p class="hint">${esc(t("dp_proposed_hint"))}</p>${cashLine}${blocks}`;
+  }
+  function dpExceptions(store) {
+    const rows = dpList(store.anomalies);
+    if (!rows.length) return "";
+    const html = rows.map((a) => {
+      const text = dpPublic(a && a.text);
+      if (!text) return "";
+      const sev = a.severity === "red" ? "bad" : a.severity === "info" ? "info" : "";
+      return `<p class="flag ${sev}">${esc(text)}</p>`;
+    }).filter(Boolean).join("");
+    return card(t("dp_exceptions"), "", html);
   }
   function dpRuleCard(store, m) {
     const cls = m.warnShort || m.warnFloor ? "alert" : "good";
@@ -1395,7 +1438,8 @@
     const m = dpModel(store, meta);
     return `<section class="dp-col ${m.id}" aria-label="${esc(t(m.id))}"${m.attrs}><div class="dp-banner">${esc(t(m.id))}</div>
       ${src(meta.source || "Stone extratos", m.asOf)}
-      ${dpDebtCard(store, m)}${dpDrinks(m.id)}${dpBrowserPays(m.id)}${dpRuleCard(store, m)}${dpObCard(store, m)}${dpProfitCard(store, m)}</section>`;
+      <p class="src">${esc(fill(t("morning_stamp"), { stamp: morningDataStamp(store.asOfTime || store.asOf) || m.asOf }))}</p>
+      ${dpDebtCard(store, m)}${dpDrinks(m.id)}${dpBrowserPays(m.id)}${dpRuleCard(store, m)}${dpExceptions(store)}${dpObCard(store, m)}${dpProfitCard(store, m)}</section>`;
   }
   function dpView(data) {
     const meta = { source: data.source || "Stone extratos", asOf: data.asOf || "", gapWarnAbove: dpNum(data.gapWarnAbove) };
@@ -1405,7 +1449,9 @@
       if (!store) return `<section class="dp-col ${id}" data-store="${id}"><div class="dp-banner">${esc(t(id))}</div><p class="hint">${esc(t("dp_missing"))}</p></section>`;
       return dpColumn(store, meta);
     }).join("");
-    return `<p class="hint">${esc(t("dp_hint"))}</p><div class="dp-stores">${cols}</div>` +
+    const questions = dpList(data.openQuestions);
+    const qCard = questions.length ? card(t("dp_questions"), "", `<ul class="notes">${questions.map((q) => `<li>${esc(dpPublic(q))}</li>`).join("")}</ul>`) : "";
+    return `<p class="hint">${esc(t("dp_hint"))}</p><div class="dp-stores">${cols}</div>` + qCard +
       dpLegacyPlan() +
       card(t("dp_log"), "", `<p class="dp-log">${esc(t("dp_log_help"))}</p><p class="hint"><code>data/debtProfit.json</code> · <code>payments</code> · <code>{ date, amount, note }</code></p>`);
   }
