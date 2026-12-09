@@ -302,19 +302,19 @@
           },
           "category": "utility",
           "cadence": "monthly",
-          "dueDay": 12,
-          "expectedAmount": 150.62,
+          "dueDay": 9,
+          "expectedAmount": 138.9,
           "amountRange": [
             150.62,
             557.76
           ],
-          "lastPaidDate": "2026-11-12",
-          "lastPaidAmount": 150.62,
-          "status": "due-soon-not-yet-paid",
-          "confidence": "low",
+          "lastPaidDate": "2026-12-09",
+          "lastPaidAmount": 138.9,
+          "status": "ok",
+          "confidence": "high",
           "note": {
-            "en": "Water is billed by Águas de São Francisco, not Cosanpa, in this account. Amounts are irregular (range R$ 136,25 to R$ 557,76). Two payments on 2026-09-29 suggest two accounts. No October payment was found after those Sep 29 payments. Only one payment (R$ 150,62) appears on Nov 12. Confidence medium because of the irregular pattern. Last amount R$ 150,62 is more than 25% off the median R$ 269,89. Water is still expected today 09/12, about R$ 150,62, and is not confirmed yet. Energy was paid separately.",
-            "pt": "Água cobrada por Águas de São Francisco. Último pago 12/11, R$ 150,62. A água ainda é esperada hoje 09/12, cerca de R$ 150,62, e ainda não está confirmada. A energia foi paga à parte."
+            "en": "Paid 09/12 by Pix from the Barcarena Stone account, R$ 138,90. Receipt from Manager: Lucas. This replaces the estimate of about R$ 150,62. December is paid, so it is not in the upcoming bills. Next about 09/01.",
+            "pt": "Pago em 09/12 por Pix da conta Stone da Barcarena, R$ 138,90. Recibo do Gerente: Lucas. Substitui a estimativa de cerca de R$ 150,62. Dezembro está pago, então não entra nas contas a vencer. Próxima por volta de 09/01."
           }
         },
         {
@@ -665,8 +665,8 @@
           "date": "2026-12-09",
           "severity": "warn",
           "text": {
-            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), Water: Águas de São Francisco about R$ 150,62 (expected 10/12 to 15/12, last paid 12/11), plus Manager pay R$ 1.080,00 and Owner draw R$ 1.800,00 on 14/12. Scheduled total R$ 5.308,65. Covered by cash plus expected sales, but not by cash this morning above the floor. Energy: Equatorial was paid 09/12, R$ 1.071,32 (receipt from Manager: Lucas). Water: Águas de São Francisco, about R$ 150,62, is still expected today and is not confirmed.",
-            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), Água: Águas de São Francisco cerca de R$ 150,62 (esperadas de 10/12 a 15/12, último pagamento 12/11), mais Gerente R$ 1.080,00 e Retirada R$ 1.800,00 em 14/12. Total programado R$ 5.308,65. Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso. Energia: Equatorial foi paga em 09/12, R$ 1.071,32 (recibo do Gerente: Lucas). Água: Águas de São Francisco, cerca de R$ 150,62, ainda é esperada hoje e não está confirmada."
+            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), plus Manager pay R$ 1.080,00 and Owner draw R$ 1.800,00 on 14/12. Covered by cash plus expected sales, but not by cash this morning above the floor. Energy: Equatorial was paid 09/12, R$ 1.071,32, and Water: Águas de São Francisco was paid 09/12, R$ 138,90 (receipts from Manager: Lucas).",
+            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), mais Gerente R$ 1.080,00 e Retirada R$ 1.800,00 em 14/12. Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso. Energia: Equatorial foi paga em 09/12, R$ 1.071,32, e Água: Águas de São Francisco foi paga em 09/12, R$ 138,90 (recibos do Gerente: Lucas)."
           }
         },
         {
@@ -954,8 +954,8 @@
           "severity": "warn",
           "date": "2026-12-09",
           "text": {
-            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), Water: Águas de São Francisco about R$ 150,62 (expected 10/12 to 15/12, last paid 12/11), plus Manager pay R$ 1.080,00 and Owner draw R$ 1.800,00 on 14/12. Scheduled total R$ 5.308,65. Covered by cash plus expected sales, but not by cash this morning above the floor. Energy: Equatorial was paid 09/12, R$ 1.071,32 (receipt from Manager: Lucas). Water: Águas de São Francisco, about R$ 150,62, is still expected today and is not confirmed.",
-            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), Água: Águas de São Francisco cerca de R$ 150,62 (esperadas de 10/12 a 15/12, último pagamento 12/11), mais Gerente R$ 1.080,00 e Retirada R$ 1.800,00 em 14/12. Total programado R$ 5.308,65. Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso. Energia: Equatorial foi paga em 09/12, R$ 1.071,32 (recibo do Gerente: Lucas). Água: Águas de São Francisco, cerca de R$ 150,62, ainda é esperada hoje e não está confirmada."
+            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), plus Manager pay R$ 1.080,00 and Owner draw R$ 1.800,00 on 14/12. Covered by cash plus expected sales, but not by cash this morning above the floor. Energy: Equatorial was paid 09/12, R$ 1.071,32, and Water: Águas de São Francisco was paid 09/12, R$ 138,90 (receipts from Manager: Lucas).",
+            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), mais Gerente R$ 1.080,00 e Retirada R$ 1.800,00 em 14/12. Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso. Energia: Equatorial foi paga em 09/12, R$ 1.071,32, e Água: Águas de São Francisco foi paga em 09/12, R$ 138,90 (recibos do Gerente: Lucas)."
           }
         },
         {
@@ -1092,12 +1092,12 @@
             "id": "sched-water",
             "kind": "out",
             "label": {
-              "en": "Water: Águas de São Francisco (not paid yet; amount irregular, R$ 136 to R$ 558)",
-              "pt": "Água: Águas de São Francisco (ainda não paga; valor irregular, R$ 136 a R$ 558)"
+              "en": "Water: Águas de São Francisco paid 09/12, R$ 138,90 (receipt from Manager: Lucas). Removed from bills still due.",
+              "pt": "Água: Águas de São Francisco paga em 09/12, R$ 138,90 (recibo do Gerente: Lucas). Fora das contas ainda a vencer."
             },
-            "amount": -150.62,
-            "date": "2026-12-12",
-            "confidence": "low"
+            "amount": -138.9,
+            "date": "2026-12-09",
+            "confidence": "high"
           },
           {
             "id": "sched-gas",
@@ -1848,29 +1848,26 @@
             "en": "monthly but irregular",
             "pt": "mensal, mas irregular"
           },
-          "typicalAmount": 146.28,
+          "typicalAmount": 138.9,
           "amountRange": [
             136.25,
             557.76
           ],
-          "paymentsSeen": 4,
-          "lastPaidDate": "2026-11-12",
-          "lastPaidAmount": 150.62,
-          "nextExpectedDate": "2026-12-12",
-          "nextExpectedNote": {
-            "en": "Date and amount uncertain. Nothing paid in October; two bills on 29/09.",
-            "pt": "Data e valor incertos. Nada pago em outubro; duas contas em 29/09."
-          },
-          "status": "due-soon-not-yet-paid",
-          "confidence": "low",
-          "forecastAmountBefore16Dec": 150.62,
+          "paymentsSeen": 5,
+          "lastPaidDate": "2026-12-09",
+          "lastPaidAmount": 138.9,
+          "nextExpectedDate": "2027-01-09",
+          "nextExpectedNote": null,
+          "status": "ok",
+          "confidence": "high",
+          "forecastAmountBefore16Dec": 0,
           "note": {
-            "en": "Still expected today 09/12, about R$ 150,62. Not confirmed yet. Last paid 12/11.",
-            "pt": "Ainda esperada hoje 09/12, cerca de R$ 150,62. Ainda não confirmada. Último pago 12/11."
+            "en": "Paid 09/12 by Pix from the Barcarena Stone account, R$ 138,90. Receipt from Manager: Lucas. This replaces the estimate of about R$ 150,62. December is paid, so it is not in the upcoming bills. Next about 09/01.",
+            "pt": "Pago em 09/12 por Pix da conta Stone da Barcarena, R$ 138,90. Recibo do Gerente: Lucas. Substitui a estimativa de cerca de R$ 150,62. Dezembro está pago, então não entra nas contas a vencer. Próxima por volta de 09/01."
           },
           "last28DaysTotal": 150.62,
           "avgPerWeek28Days": 37.66,
-          "expectedAmount": 141.93
+          "expectedAmount": 138.9
         },
         {
           "id": "bar-internet",

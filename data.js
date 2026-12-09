@@ -9791,6 +9791,15 @@ window.PDATA = {
       "source": "Receipt from Manager: Lucas, 09/12"
     },
     {
+      "date": "2026-12-09",
+      "store": "bar",
+      "type": "out",
+      "category": "utilities",
+      "label": "Água: Águas de São Francisco / Water: Águas de São Francisco",
+      "amount": 138.90,
+      "source": "Receipt from Manager: Lucas, 09/12"
+    },
+    {
       "date": "2026-12-08",
       "store": "vila",
       "type": "out",
@@ -10143,7 +10152,7 @@ window.PDATA = {
     { k: "elber", store: "bar", en: "Repair: Elber R$ 500,00 on 08/12 is an advance for the masseira repair. Parts are made. It still needs bearings and arm work. More cost is coming. No total quote yet. Manager: Lucas, 09/12.", pt: "Reparo: Elber R$ 500,00 em 08/12 é um adiantamento do conserto da masseira. As peças estão feitas. Ainda faltam rolamentos e o trabalho do braço. Vem mais custo. Ainda não há orçamento total. Gerente: Lucas, 09/12." },
     { k: "emilly", store: "bar", en: "Staff: Emilly R$ 70,00 on 08/12 was a last-minute worker for the Sunday shift. Manager: Lucas, 09/12.", pt: "Equipe: Emilly R$ 70,00 em 08/12 foi uma trabalhadora de última hora no turno de domingo. Gerente: Lucas, 09/12." },
     { k: "gasvila", store: "vila", en: "Gas: Vitinho Gás at Vila is about weekly, about R$ 216. This time it ran out in 6 days. Manager: Lucas, 09/12.", pt: "Gás: Vitinho Gás na Vila é cerca de semanal, cerca de R$ 216. Desta vez acabou em 6 dias. Gerente: Lucas, 09/12." },
-    { k: "utilities09", store: "bar", en: "Energy: Equatorial was paid 09/12 by Pix from the Barcarena Stone account, R$ 1.071,32. Receipt from Manager: Lucas. Water: Águas de São Francisco, about R$ 150,62, is still expected today and is not confirmed. Manager: Lucas will send the updated Boutique balances after today's 09/12 delivery.", pt: "Energia: Equatorial foi paga em 09/12 por Pix da conta Stone da Barcarena, R$ 1.071,32. Recibo do Gerente: Lucas. Água: Águas de São Francisco, cerca de R$ 150,62, ainda é esperada hoje e não está confirmada. O Gerente: Lucas vai enviar os saldos atualizados da Boutique depois da entrega de hoje 09/12." },
+    { k: "utilities09", store: "bar", en: "Energy: Equatorial was paid 09/12 by Pix from the Barcarena Stone account, R$ 1.071,32. Water: Águas de São Francisco was paid 09/12 by Pix from the same account, R$ 138,90. Receipts from Manager: Lucas. Manager: Lucas will send the updated Boutique balances after today's 09/12 delivery.", pt: "Energia: Equatorial foi paga em 09/12 por Pix da conta Stone da Barcarena, R$ 1.071,32. Água: Águas de São Francisco foi paga em 09/12 por Pix da mesma conta, R$ 138,90. Recibos do Gerente: Lucas. O Gerente: Lucas vai enviar os saldos atualizados da Boutique depois da entrega de hoje 09/12." },
     { k: "sales08", store: "bar", en: "Tuesday 08/12 was about 18 orders. Manager: Lucas is checking. Manager: Lucas, 09/12.", pt: "Terça 08/12 teve cerca de 18 pedidos. O Gerente: Lucas está conferindo. Gerente: Lucas, 09/12." },
     { k: "boutique", store: "both", en: "Boutique got R$ 19.550 in Oct (Bar 13.900 + Vila 5.650) and the debt is still R$ 32.724. The R$ 1.000/week must be on top of weekly purchases.", pt: "A Boutique recebeu R$ 19.550 em outubro (Bar 13.900 + Vila 5.650) e a dívida segue R$ 32.724. Os R$ 1.000/semana têm que ser além das compras da semana." },
     { k: "caixa", store: "both", en: "Stone reading 09/12/2026, 07:55 BRT. Barcarena balance R$ 5.751,69. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 12.422,71. Reserva is not activated. Vila balance R$ 4.697,20. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 7.340,26. Vila Reserva is not visible on the current login. Last known R$ 2.043,97. Source: Stone. Customer Pix payers are not listed.", pt: "Leitura Stone de 09/12/2026, 07h55 BRT. Saldo de Barcarena R$ 5.751,69. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 12.422,71. A Reserva não está ativada. Saldo da Vila R$ 4.697,20. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 7.340,26. A Reserva da Vila não aparece no login atual. Último valor conhecido R$ 2.043,97. Fonte: Stone. Quem pagou por Pix não aparece." },
