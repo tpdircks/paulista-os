@@ -332,7 +332,7 @@
         <div class="bline"><span>${esc(t("c_low"))}</span>${moneyCell(s[id].low, p[id].low)}</div>
         <div class="bline"><span>${esc(t("c_cover"))}</span>${moneyCell((s[id].close / D.debt[id] * 100).toFixed(1) + "%")}</div></article>`;
     };
-    const catLabel = (c) => t({ suppliers: "c_sup", rent: "c_rent", utilities: "c_util", drinks: "c_drinks", fees: "c_fees", personal: "c_pers", people: "c_people", gm: "c_gm" }[c] || c);
+    const catLabel = (c) => t({ suppliers: "c_sup", rent: "c_rent", utilities: "c_util", drinks: "c_drinks", fees: "c_fees", personal: "c_pers", people: "c_people", gm: "c_gm", platform: "c_platform" }[c] || c);
     const moves = Array.isArray(D.cashToday.moves) ? D.cashToday.moves : [];
     const moveLines = (id) => moves.filter((m) => m.store === id).map((m) => {
       const cat = catLabel(m.category);
@@ -340,10 +340,18 @@
     }).join("");
     const moveBook = (id) => `<article class="book ${id}"><h3>${esc(t(id))}</h3>${moveLines(id) || `<p class="hint">${esc(t("cash_receipts_none"))}</p>`}</article>`;
     const movesBlock = moves.length ? `<h3 class="sec out">${esc(t("cash_receipts"))}</h3><p class="hint">${esc(t("cash_receipts_hint"))}</p><div class="books expense">${["bar", "vila"].map(moveBook).join("")}</div>` : "";
+    const series = D.cashSeries;
+    const seriesBlock = series ? `<h3 class="sec bal">${esc(t("cash_series"))}</h3><div class="books">${["bar", "vila"].map((id) => {
+      const row = series[id];
+      if (!row) return "";
+      const body = dpList(row.days).map((d) => [fmtD(d.date), brl(d.sales), brl(d.out), brl(d.net), brl(d.close), d.platform ? brl(d.platform) : ""]);
+      return `<article class="book ${id}"><h3>${esc(t(id))}</h3><p class="hint">${esc(row.window || series.window || "")}. ${esc(t("c_platform"))}: ${brl(row.platform || 0)}</p>${table([t("debt_date"), t("c_sales"), t("c_out"), t("dp_net"), t("c_close"), t("c_platform")], body, "num compact")}</article>`;
+    }).join("")}</div>` : "";
     return card(t("cash_title"), t("cash_hint"),
       `<h3 class="sec bal">${esc(t("cash_balances"))}</h3>
       <div class="books balance">${["bar", "vila"].map(bal).join("")}</div>
       ${movesBlock}
+      ${seriesBlock}
       <h3 class="sec in">${esc(t("cash_income"))}</h3><p class="hint">${esc(t("cash_sep_hint"))}</p>
       ${books("income", income)}
       <h3 class="sec out">${esc(t("cash_expenses"))}</h3>
@@ -724,7 +732,7 @@
     const modelExtra = projected.extra;
     const suggested = record != null ? record : modelExtra;
     const debtLeft = m ? m.current : null;
-    const yDate = dpValid(row.date) ? dpAddDays(row.date, -1) : "";
+    const yDate = dpValid(row.yesterdayDate) ? row.yesterdayDate : (dpValid(row.date) ? dpAddDays(row.date, -1) : "");
     const when = yDate ? fmtD(yDate) : t("morning_yesterday");
     const outs = dpList(row.yesterdayOutflows).map((item) => {
       const label = dpPublic(item && item.label);
@@ -750,8 +758,15 @@
     const wed = row.thisWednesday && typeof row.thisWednesday === "object" ? row.thisWednesday : null;
     const wedTotal = wed ? dpNum(wed.recommendedTotalPix) : null;
     const wedSplit = wed && dpNum(wed.restockPix) != null && dpNum(wed.recommendedDebtPix) != null ? dpMoney(wed.restockPix) + " + " + dpMoney(wed.recommendedDebtPix) : "";
-    const sinceLine = since ? `<p class="hint">${esc(t("morning_since"))}: ${esc(dpMoney(since.moneyIn))} in, ${esc(dpMoney(since.moneyOut))} out</p>` : "";
-    const floorLine = id === "bar" && wed ? `<p class="hint">${esc(t("dp_floor_confirmed"))}</p>` : "";
+    const sinceOuts = since ? dpList(since.outflows).map((item) => {
+      const label = dpPublic(item && item.label);
+      const amt = dpNum(item && item.amount);
+      if (!label && amt == null) return "";
+      const when = [item && dpValid(item.date) ? fmtD(item.date) : "", item && item.time ? item.time : ""].filter(Boolean).join(" ");
+      return `<li><span>${esc(when ? when + " · " : "")}${esc(label || "")}</span><b>${dpMoney(amt)}</b></li>`;
+    }).filter(Boolean).join("") : "";
+    const sinceLine = since ? `<p class="hint">${esc(t("morning_since"))}: ${esc(dpMoney(since.moneyIn))} in, ${esc(dpMoney(since.moneyOut))} out</p>${sinceOuts ? `<ul class="mouts">${sinceOuts}</ul>` : ""}` : "";
+    const floorLine = store && wed ? `<p class="hint">${esc(dpFloorBits(store))}</p>` : "";
     const stalePill = stale ? ` <span class="pill low">${esc(t("morning_stale"))}</span>` : "";
     return `<article class="card morning-card${stale ? " stale" : ""}" data-store="${esc(id)}" data-asof="${esc(asOf)}" data-stale="${stale ? "1" : "0"}" data-bank="${esc(dpAttr(bank))}" data-sales7="${esc(dpAttr(sales))}" data-in="${esc(dpAttr(yIn))}" data-out="${esc(dpAttr(yOut))}" data-due7="${esc(dpAttr(due7))}" data-extra="${esc(dpAttr(suggested))}" data-debt="${esc(dpAttr(debtLeft))}" data-reserva="${esc(reserva == null ? "" : dpAttr(reserva))}">
       <h2>${esc(t(id))}${stalePill}</h2>
@@ -938,13 +953,27 @@
     const total = dpNum(w.recommendedTotalPix);
     const maxSafe = dpNum(w.maxSafeDebtPayment);
     const bind = dpPublic(w.bindingConstraint);
-    const floor = store.id === "bar"
-      ? `<p class="hint">${esc(t("dp_floor_confirmed"))}</p>`
-      : (w.inputs && w.inputs.floorReason ? `<p class="hint">${esc(dpPublic(w.inputs.floorReason))}</p>` : "");
+    const floor = `<p class="hint">${esc(dpFloorBits(store))}</p>`;
     const split = restock != null && debtPix != null ? dpMoney(restock) + " + " + dpMoney(debtPix) : "";
     const lines = dpLines(w.breakdown);
     const check = dpLines(w.wednesdayMorningCheck && w.wednesdayMorningCheck.lines);
-    return `<h3>${esc(title)}</h3><div class="kpis sm">${kpi(t("morning_wed"), total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_est"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3><ul class="mouts">${check}</ul>` : ""}${dpPayoffText(w.payoff)}${dpOwnerBlock(store)}${dpPlan(w.payoff && w.payoff.plan)}`;
+    const checkNote = dpPublic(w.wednesdayMorningCheck && w.wednesdayMorningCheck.note);
+    const recNote = dpPublic(w.recommendedNote);
+    return `<h3>${esc(title)}</h3><div class="kpis sm">${kpi(t("morning_wed"), total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_est"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}${recNote ? `<p class="hint">${esc(recNote)}</p>` : ""}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${dpChecks(w)}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3>${checkNote ? `<p class="hint">${esc(checkNote)}</p>` : ""}<ul class="mouts">${check}</ul>` : ""}${dpPayoffText(w.payoff)}${dpOwnerBlock(store)}${dpPlan(w.payoff && w.payoff.plan)}`;
+  }
+  function dpFloorBits(store) {
+    const w = store && store.weeklyPaydown;
+    const reason = w && w.inputs ? dpPublic(w.inputs.floorReason) : "";
+    const alt = w && w.alternatives ? w.alternatives : {};
+    const base = dpNum(alt.baseFloor);
+    const maxDebt = dpNum(alt.maxDebtWithBaseFloor);
+    const ref = store && store.id === "bar" && base != null && maxDebt != null ? " " + fill(t("dp_floor_ref"), { base: dpMoney(base), max: dpMoney(maxDebt) }) : "";
+    return (reason || (store && store.id === "bar" ? t("dp_floor_confirmed") : "")) + ref;
+  }
+  function dpChecks(w) {
+    const c = w && w.checks;
+    if (!c) return "";
+    return `<p class="hint">${esc(t("dp_check_morning"))} ${esc(dpMoney(c.wednesdayMorning))} · ${esc(t("dp_check_low"))} ${esc(dpMoney(c.lowestDayBeforeNextWednesday))} · ${esc(t("dp_check_end"))} ${esc(dpMoney(c.horizonEnd))}</p>`;
   }
   function dpCalendarTable(store) {
     const rows = dpList(store.obligationsCalendar);
