@@ -29,16 +29,20 @@
               "pt": "A Stone confirma R$ 3.319,00 para Fornecedor: Boutique dos Frios. Gerente: Lucas informou recebido R$ 2.319,00, então R$ 1.000,00 abateram a dívida antiga. Dívida de R$ 21.956,00 para R$ 20.956,00."
             },
             "stoneVerified": true
+          },
+          {
+            "date": "2026-12-02",
+            "amount": 1253,
+            "note": {
+              "en": "Supplier statement via Manager: Lucas, 09/12. Week of 02/12: received R$ 2.247,00, prior debt R$ 20.956,00, paid R$ 3.500,00, current debt R$ 19.703,00. The debt portion is R$ 1.253,00. This does not include today's 09/12 Pix (R$ 2.319,00 restock, R$ 0,00 debt).",
+              "pt": "Extrato do fornecedor via Gerente: Lucas, 09/12. Semana de 02/12: recebido R$ 2.247,00, dívida anterior R$ 20.956,00, pagos R$ 3.500,00, dívida atual R$ 19.703,00. A parte da dívida é R$ 1.253,00. Não inclui o Pix de hoje 09/12 (reposição R$ 2.319,00, dívida R$ 0,00)."
+            },
+            "source": "Supplier statement via Manager: Lucas, 09/12"
           }
         ],
-        "estimate": {
-          "best": 19775.0,
-          "low": 17456.0,
-          "high": 20956.0,
-          "basis": {
-            "en": "Best estimate assumes the 02/12 R$ 3.500,00 had the same restock as 25/11 (R$ 2.319,00), so R$ 1.181,00 went to old debt. Low end: the whole R$ 3.500,00 was debt paydown. High end: it was all restock. If restock was the OS median R$ 2.800,00, debt is R$ 20.256,00.",
-            "pt": "A melhor estimativa assume que o pagamento de 02/12 de R$ 3.500,00 teve a mesma reposição de 25/11 (R$ 2.319,00), então R$ 1.181,00 abateram a dívida antiga. Ponta baixa: todo o R$ 3.500,00 abateu a dívida. Ponta alta: foi tudo reposição. Se a reposição foi a mediana do OS de R$ 2.800,00, a dívida é R$ 20.256,00."
-          }
+        "confirmedLabel": {
+          "en": "Supplier statement via Manager: Lucas, 09/12",
+          "pt": "Extrato do fornecedor via Gerente: Lucas, 09/12"
         }
       },
       "rule": {
@@ -53,126 +57,126 @@
         {
           "date": "2026-12-16",
           "extra": 793.34,
-          "debtAfter": 18981.66
+          "debtAfter": 18909.66
         },
         {
           "date": "2026-12-23",
           "extra": 793.34,
-          "debtAfter": 18188.32
+          "debtAfter": 18116.32
         },
         {
           "date": "2026-12-30",
           "extra": 793.34,
-          "debtAfter": 17394.98
+          "debtAfter": 17322.98
         },
         {
           "date": "2027-01-06",
           "extra": 793.34,
-          "debtAfter": 16601.64
+          "debtAfter": 16529.64
         },
         {
           "date": "2027-01-13",
           "extra": 793.34,
-          "debtAfter": 15808.3
+          "debtAfter": 15736.3
         },
         {
           "date": "2027-01-20",
           "extra": 793.34,
-          "debtAfter": 15014.96
+          "debtAfter": 14942.96
         },
         {
           "date": "2027-01-27",
           "extra": 793.34,
-          "debtAfter": 14221.62
+          "debtAfter": 14149.62
         },
         {
           "date": "2027-02-03",
           "extra": 793.34,
-          "debtAfter": 13428.28
+          "debtAfter": 13356.28
         },
         {
           "date": "2027-02-10",
           "extra": 793.34,
-          "debtAfter": 12634.94
+          "debtAfter": 12562.94
         },
         {
           "date": "2027-02-17",
           "extra": 793.34,
-          "debtAfter": 11841.6
+          "debtAfter": 11769.6
         },
         {
           "date": "2027-02-24",
           "extra": 793.34,
-          "debtAfter": 11048.26
+          "debtAfter": 10976.26
         },
         {
           "date": "2027-03-03",
           "extra": 793.34,
-          "debtAfter": 10254.92
+          "debtAfter": 10182.92
         },
         {
           "date": "2027-03-10",
           "extra": 793.34,
-          "debtAfter": 9461.58
+          "debtAfter": 9389.58
         },
         {
           "date": "2027-03-17",
           "extra": 793.34,
-          "debtAfter": 8668.24
+          "debtAfter": 8596.24
         },
         {
           "date": "2027-03-24",
           "extra": 793.34,
-          "debtAfter": 7874.9
+          "debtAfter": 7802.9
         },
         {
           "date": "2027-03-31",
           "extra": 793.34,
-          "debtAfter": 7081.56
+          "debtAfter": 7009.56
         },
         {
           "date": "2027-04-07",
           "extra": 793.34,
-          "debtAfter": 6288.22
+          "debtAfter": 6216.22
         },
         {
           "date": "2027-04-14",
           "extra": 793.34,
-          "debtAfter": 5494.88
+          "debtAfter": 5422.88
         },
         {
           "date": "2027-04-21",
           "extra": 793.34,
-          "debtAfter": 4701.54
+          "debtAfter": 4629.54
         },
         {
           "date": "2027-04-28",
           "extra": 793.34,
-          "debtAfter": 3908.2
+          "debtAfter": 3836.2
         },
         {
           "date": "2027-05-05",
           "extra": 793.34,
-          "debtAfter": 3114.86
+          "debtAfter": 3042.86
         },
         {
           "date": "2027-05-12",
           "extra": 793.34,
-          "debtAfter": 2321.52
+          "debtAfter": 2249.52
         },
         {
           "date": "2027-05-19",
           "extra": 793.34,
-          "debtAfter": 1528.18
+          "debtAfter": 1456.18
         },
         {
           "date": "2027-05-26",
           "extra": 793.34,
-          "debtAfter": 734.84
+          "debtAfter": 662.84
         },
         {
           "date": "2027-06-02",
-          "extra": 734.84,
+          "extra": 662.84,
           "debtAfter": 0.0
         }
       ],
@@ -275,17 +279,20 @@
           },
           "category": "utility",
           "cadence": "monthly",
-          "dueDay": 12,
-          "expectedAmount": 1001.58,
+          "dueDay": 9,
+          "expectedAmount": 1071.32,
           "amountRange": [
             829.14,
-            1055.18
+            1071.32
           ],
-          "lastPaidDate": "2026-11-12",
-          "lastPaidAmount": 1055.18,
-          "status": "due-soon-not-yet-paid",
+          "lastPaidDate": "2026-12-09",
+          "lastPaidAmount": 1071.32,
+          "status": "ok",
           "confidence": "high",
-          "note": "Monthly energy bill. Amounts have been rising: R$ 829,14 (Sep 8), R$ 947,97 (Oct 15), R$ 1.055,18 (Nov 12). Nov 12 energy + water together equal R$ 1.205,80."
+          "note": {
+            "en": "Paid 09/12 by Pix from the Barcarena Stone account, R$ 1.071,32. Receipt from Manager: Lucas. This replaces the estimate of about R$ 1.055,18. December is paid, so it is not in the upcoming bills. Next about 09/01.",
+            "pt": "Pago em 09/12 por Pix da conta Stone da Barcarena, R$ 1.071,32. Recibo do Gerente: Lucas. Substitui a estimativa de cerca de R$ 1.055,18. Dezembro está pago, então não entra nas contas a vencer. Próxima por volta de 09/01."
+          }
         },
         {
           "id": "bar-water",
@@ -295,17 +302,20 @@
           },
           "category": "utility",
           "cadence": "monthly",
-          "dueDay": 12,
-          "expectedAmount": 141.93,
+          "dueDay": 9,
+          "expectedAmount": 138.9,
           "amountRange": [
             150.62,
             557.76
           ],
-          "lastPaidDate": "2026-11-12",
-          "lastPaidAmount": 150.62,
-          "status": "due-soon-not-yet-paid",
-          "confidence": "low",
-          "note": "Water is billed by Águas de São Francisco, not Cosanpa, in this account. Amounts are irregular (range R$ 136,25 to R$ 557,76). Two payments on 2026-09-29 suggest two accounts. No October payment was found after those Sep 29 payments. Only one payment (R$ 150,62) appears on Nov 12. Confidence medium because of the irregular pattern. Last amount R$ 150,62 is more than 25% off the median R$ 269,89."
+          "lastPaidDate": "2026-12-09",
+          "lastPaidAmount": 138.9,
+          "status": "ok",
+          "confidence": "high",
+          "note": {
+            "en": "Paid 09/12 by Pix from the Barcarena Stone account, R$ 138,90. Receipt from Manager: Lucas. This replaces the estimate of about R$ 150,62. December is paid, so it is not in the upcoming bills. Next about 09/01.",
+            "pt": "Pago em 09/12 por Pix da conta Stone da Barcarena, R$ 138,90. Recibo do Gerente: Lucas. Substitui a estimativa de cerca de R$ 150,62. Dezembro está pago, então não entra nas contas a vencer. Próxima por volta de 09/01."
+          }
         },
         {
           "id": "bar-internet",
@@ -623,8 +633,8 @@
           "date": "2026-12-09",
           "severity": "warn",
           "text": {
-            "en": "Stone 09/12 about 07:55 Belém: balance R$ 5.751,69, receivables R$ 0,00, 7-day sales R$ 12.422,71. Max safe debt payment today R$ 0,00; recommended Pix R$ 2.319,00 (R$ 2.319,00 restock plus R$ 0,00 debt). Estimated debt R$ 19.775,00, unchanged since 07/12.",
-            "pt": "Stone 09/12 por volta de 07h55 Belém: saldo R$ 5.751,69, recebíveis R$ 0,00, vendas 7 dias R$ 12.422,71. Pagamento máximo seguro da dívida hoje R$ 0,00; Pix recomendado R$ 2.319,00 (R$ 2.319,00 reposição mais R$ 0,00 dívida). Dívida estimada R$ 19.775,00, sem mudança desde 07/12."
+            "en": "Stone 09/12 about 07:55 Belém: balance R$ 5.751,69, receivables R$ 0,00, 7-day sales R$ 12.422,71. Max safe debt payment today R$ 0,00; recommended Pix R$ 2.319,00 (R$ 2.319,00 restock plus R$ 0,00 debt). Confirmed debt R$ 19.703,00. Supplier statement via Manager: Lucas, 09/12. Does not include today's 09/12 Pix.",
+            "pt": "Stone 09/12 por volta de 07h55 Belém: saldo R$ 5.751,69, recebíveis R$ 0,00, vendas 7 dias R$ 12.422,71. Pagamento máximo seguro da dívida hoje R$ 0,00; Pix recomendado R$ 2.319,00 (R$ 2.319,00 reposição mais R$ 0,00 dívida). Dívida confirmada R$ 19.703,00. Extrato do fornecedor via Gerente: Lucas, 09/12. Não inclui o Pix de hoje 09/12."
           }
         },
         {
@@ -639,24 +649,24 @@
           "date": "2026-12-09",
           "severity": "warn",
           "text": {
-            "en": "Wednesday Pix lower than yesterday's forecast (R$ 2.789,00, R$ 470,00 debt). Yesterday expected about R$ 7.020,73 in the account this morning; actual is R$ 5.751,69. Tuesday 08/12 money in was only R$ 871,33 and R$ 1.236,77 left (Unmapped payee: Elber R$ 500,00, Supplier: Logui R$ 386,78, Platform fee: iFood R$ 279,99, Unmapped payee: Emilly R$ 70,00).",
-            "pt": "Pix de quarta menor que a previsão de ontem (R$ 2.789,00, R$ 470,00 de dívida). Ontem a previsão era cerca de R$ 7.020,73 na conta hoje de manhã; o real é R$ 5.751,69. Na terça 08/12 entraram só R$ 871,33 e saíram R$ 1.236,77 (Beneficiário sem mapeamento: Elber R$ 500,00, Fornecedor: Logui R$ 386,78, Taxa de plataforma: iFood R$ 279,99, Beneficiário sem mapeamento: Emilly R$ 70,00)."
+            "en": "Wednesday Pix lower than yesterday's forecast (R$ 2.789,00, R$ 470,00 debt). Yesterday expected about R$ 7.020,73 in the account this morning; actual is R$ 5.751,69. Tuesday 08/12 money in was only R$ 871,33 and R$ 1.236,77 left (Repair: Elber R$ 500,00, Supplier: Logui R$ 386,78, Platform fee: iFood R$ 279,99, Staff: Emilly R$ 70,00).",
+            "pt": "Pix de quarta menor que a previsão de ontem (R$ 2.789,00, R$ 470,00 de dívida). Ontem a previsão era cerca de R$ 7.020,73 na conta hoje de manhã; o real é R$ 5.751,69. Na terça 08/12 entraram só R$ 871,33 e saíram R$ 1.236,77 (Reparo: Elber R$ 500,00, Fornecedor: Logui R$ 386,78, Taxa de plataforma: iFood R$ 279,99, Equipe: Emilly R$ 70,00)."
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "severity": "info",
+          "text": {
+            "en": "Repair: Elber R$ 500,00 on 08/12 (17:43) is an advance for the Barcarena masseira repair. Parts are made. It still needs bearings and arm work, more cost is coming, and there is no total quote yet. Staff: Emilly R$ 70,00 (11:03) was a last-minute worker for the Sunday shift. Manager: Lucas, 09/12.",
+            "pt": "Reparo: Elber R$ 500,00 em 08/12 (17h43) é um adiantamento do conserto da masseira da Barcarena. As peças estão feitas. Ainda faltam rolamentos e o trabalho do braço, vem mais custo, e ainda não há orçamento total. Equipe: Emilly R$ 70,00 (11h03) foi uma trabalhadora de última hora no turno de domingo. Gerente: Lucas, 09/12."
           }
         },
         {
           "date": "2026-12-09",
           "severity": "warn",
           "text": {
-            "en": "New payees on 08/12, roles unknown: Unmapped payee: Elber R$ 500,00 (17:43) and Unmapped payee: Emilly R$ 70,00 (11:03). Not in the payee map. Ask Manager: Lucas.",
-            "pt": "Novos beneficiários em 08/12, papéis desconhecidos: Beneficiário sem mapeamento: Elber R$ 500,00 (17h43) e Beneficiário sem mapeamento: Emilly R$ 70,00 (11h03). Fora do mapa de beneficiários. Perguntar ao Gerente: Lucas."
-          }
-        },
-        {
-          "date": "2026-12-09",
-          "severity": "warn",
-          "text": {
-            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), Energy: Equatorial about R$ 1.055,18 and Water: Águas de São Francisco about R$ 150,62 (expected 10/12 to 15/12, last paid 12/11), plus Manager pay R$ 1.080,00 and Owner draw R$ 1.800,00 on 14/12. Scheduled total R$ 5.308,65. Covered by cash plus expected sales, but not by cash this morning above the floor.",
-            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), Energia: Equatorial cerca de R$ 1.055,18 e Água: Águas de São Francisco cerca de R$ 150,62 (esperadas de 10/12 a 15/12, último pagamento 12/11), mais Gerente R$ 1.080,00 e Retirada R$ 1.800,00 em 14/12. Total programado R$ 5.308,65. Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso."
+            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), plus Manager pay R$ 1.080,00 and Owner draw R$ 1.800,00 on 14/12. Covered by cash plus expected sales, but not by cash this morning above the floor. Energy: Equatorial was paid 09/12, R$ 1.071,32, and Water: Águas de São Francisco was paid 09/12, R$ 138,90 (receipts from Manager: Lucas).",
+            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), mais Gerente R$ 1.080,00 e Retirada R$ 1.800,00 em 14/12. Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso. Energia: Equatorial foi paga em 09/12, R$ 1.071,32, e Água: Águas de São Francisco foi paga em 09/12, R$ 138,90 (recibos do Gerente: Lucas)."
           }
         },
         {
@@ -744,133 +754,131 @@
             {
               "date": "2026-12-16",
               "extra": 793.34,
-              "debtAfter": 18981.66
+              "debtAfter": 18909.66
             },
             {
               "date": "2026-12-23",
               "extra": 793.34,
-              "debtAfter": 18188.32
+              "debtAfter": 18116.32
             },
             {
               "date": "2026-12-30",
               "extra": 793.34,
-              "debtAfter": 17394.98
+              "debtAfter": 17322.98
             },
             {
               "date": "2027-01-06",
               "extra": 793.34,
-              "debtAfter": 16601.64
+              "debtAfter": 16529.64
             },
             {
               "date": "2027-01-13",
               "extra": 793.34,
-              "debtAfter": 15808.3
+              "debtAfter": 15736.3
             },
             {
               "date": "2027-01-20",
               "extra": 793.34,
-              "debtAfter": 15014.96
+              "debtAfter": 14942.96
             },
             {
               "date": "2027-01-27",
               "extra": 793.34,
-              "debtAfter": 14221.62
+              "debtAfter": 14149.62
             },
             {
               "date": "2027-02-03",
               "extra": 793.34,
-              "debtAfter": 13428.28
+              "debtAfter": 13356.28
             },
             {
               "date": "2027-02-10",
               "extra": 793.34,
-              "debtAfter": 12634.94
+              "debtAfter": 12562.94
             },
             {
               "date": "2027-02-17",
               "extra": 793.34,
-              "debtAfter": 11841.6
+              "debtAfter": 11769.6
             },
             {
               "date": "2027-02-24",
               "extra": 793.34,
-              "debtAfter": 11048.26
+              "debtAfter": 10976.26
             },
             {
               "date": "2027-03-03",
               "extra": 793.34,
-              "debtAfter": 10254.92
+              "debtAfter": 10182.92
             },
             {
               "date": "2027-03-10",
               "extra": 793.34,
-              "debtAfter": 9461.58
+              "debtAfter": 9389.58
             },
             {
               "date": "2027-03-17",
               "extra": 793.34,
-              "debtAfter": 8668.24
+              "debtAfter": 8596.24
             },
             {
               "date": "2027-03-24",
               "extra": 793.34,
-              "debtAfter": 7874.9
+              "debtAfter": 7802.9
             },
             {
               "date": "2027-03-31",
               "extra": 793.34,
-              "debtAfter": 7081.56
+              "debtAfter": 7009.56
             },
             {
               "date": "2027-04-07",
               "extra": 793.34,
-              "debtAfter": 6288.22
+              "debtAfter": 6216.22
             },
             {
               "date": "2027-04-14",
               "extra": 793.34,
-              "debtAfter": 5494.88
+              "debtAfter": 5422.88
             },
             {
               "date": "2027-04-21",
               "extra": 793.34,
-              "debtAfter": 4701.54
+              "debtAfter": 4629.54
             },
             {
               "date": "2027-04-28",
               "extra": 793.34,
-              "debtAfter": 3908.2
+              "debtAfter": 3836.2
             },
             {
               "date": "2027-05-05",
               "extra": 793.34,
-              "debtAfter": 3114.86
+              "debtAfter": 3042.86
             },
             {
               "date": "2027-05-12",
               "extra": 793.34,
-              "debtAfter": 2321.52
+              "debtAfter": 2249.52
             },
             {
               "date": "2027-05-19",
               "extra": 793.34,
-              "debtAfter": 1528.18
+              "debtAfter": 1456.18
             },
             {
               "date": "2027-05-26",
               "extra": 793.34,
-              "debtAfter": 734.84
+              "debtAfter": 662.84
             },
             {
               "date": "2027-06-02",
-              "extra": 734.84,
+              "extra": 662.84,
               "debtAfter": 0.0
             }
           ],
           "sensitivity": {
-            "17456": "2027-05-19",
-            "19775": "2027-06-02",
-            "20956": "2027-06-16"
+            "19703": "2027-06-02"
           },
           "conservative": {
             "basis": {
@@ -895,6 +903,14 @@
       },
       "anomalies": [
         {
+          "date": "2026-12-09",
+          "severity": "warn",
+          "text": {
+            "en": "Masseira repair at Barcarena: remaining cost unknown. Repair: Elber was paid R$ 500,00 on 08/12 as an advance. Parts are made. It still needs bearings and arm work, and more cost is coming. No total quote yet. Manager: Lucas, 09/12.",
+            "pt": "Conserto da masseira na Barcarena: custo restante desconhecido. Reparo: Elber recebeu R$ 500,00 em 08/12 como adiantamento. As peças estão feitas. Ainda faltam rolamentos e o trabalho do braço, e vem mais custo. Ainda não há orçamento total. Gerente: Lucas, 09/12."
+          }
+        },
+        {
           "severity": "red",
           "date": "2026-12-09",
           "text": {
@@ -906,16 +922,16 @@
           "severity": "warn",
           "date": "2026-12-09",
           "text": {
-            "en": "Wednesday Pix lower than yesterday's forecast (R$ 2.789,00, R$ 470,00 debt). Yesterday expected about R$ 7.020,73 in the account this morning; actual is R$ 5.751,69. Tuesday 08/12 money in was only R$ 871,33 and R$ 1.236,77 left (Unmapped payee: Elber R$ 500,00, Supplier: Logui R$ 386,78, Platform fee: iFood R$ 279,99, Unmapped payee: Emilly R$ 70,00).",
-            "pt": "Pix de quarta menor que a previsão de ontem (R$ 2.789,00, R$ 470,00 de dívida). Ontem a previsão era cerca de R$ 7.020,73 na conta hoje de manhã; o real é R$ 5.751,69. Na terça 08/12 entraram só R$ 871,33 e saíram R$ 1.236,77 (Beneficiário sem mapeamento: Elber R$ 500,00, Fornecedor: Logui R$ 386,78, Taxa de plataforma: iFood R$ 279,99, Beneficiário sem mapeamento: Emilly R$ 70,00)."
+            "en": "Wednesday Pix lower than yesterday's forecast (R$ 2.789,00, R$ 470,00 debt). Yesterday expected about R$ 7.020,73 in the account this morning; actual is R$ 5.751,69. Tuesday 08/12 money in was only R$ 871,33 and R$ 1.236,77 left (Repair: Elber R$ 500,00, Supplier: Logui R$ 386,78, Platform fee: iFood R$ 279,99, Staff: Emilly R$ 70,00).",
+            "pt": "Pix de quarta menor que a previsão de ontem (R$ 2.789,00, R$ 470,00 de dívida). Ontem a previsão era cerca de R$ 7.020,73 na conta hoje de manhã; o real é R$ 5.751,69. Na terça 08/12 entraram só R$ 871,33 e saíram R$ 1.236,77 (Reparo: Elber R$ 500,00, Fornecedor: Logui R$ 386,78, Taxa de plataforma: iFood R$ 279,99, Equipe: Emilly R$ 70,00)."
           }
         },
         {
-          "severity": "warn",
+          "severity": "info",
           "date": "2026-12-09",
           "text": {
-            "en": "New payees on 08/12, roles unknown: Unmapped payee: Elber R$ 500,00 (17:43) and Unmapped payee: Emilly R$ 70,00 (11:03). Not in the payee map. Ask Manager: Lucas.",
-            "pt": "Novos beneficiários em 08/12, papéis desconhecidos: Beneficiário sem mapeamento: Elber R$ 500,00 (17h43) e Beneficiário sem mapeamento: Emilly R$ 70,00 (11h03). Fora do mapa de beneficiários. Perguntar ao Gerente: Lucas."
+            "en": "Repair: Elber R$ 500,00 on 08/12 (17:43) is an advance for the Barcarena masseira repair. Parts are made. It still needs bearings and arm work, more cost is coming, and there is no total quote yet. Staff: Emilly R$ 70,00 (11:03) was a last-minute worker for the Sunday shift. Manager: Lucas, 09/12.",
+            "pt": "Reparo: Elber R$ 500,00 em 08/12 (17h43) é um adiantamento do conserto da masseira da Barcarena. As peças estão feitas. Ainda faltam rolamentos e o trabalho do braço, vem mais custo, e ainda não há orçamento total. Equipe: Emilly R$ 70,00 (11h03) foi uma trabalhadora de última hora no turno de domingo. Gerente: Lucas, 09/12."
           }
         },
         {
@@ -938,16 +954,16 @@
           "severity": "warn",
           "date": "2026-12-09",
           "text": {
-            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), Energy: Equatorial about R$ 1.055,18 and Water: Águas de São Francisco about R$ 150,62 (expected 10/12 to 15/12, last paid 12/11), plus Manager pay R$ 1.080,00 and Owner draw R$ 1.800,00 on 14/12. Scheduled total R$ 5.308,65. Covered by cash plus expected sales, but not by cash this morning above the floor.",
-            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), Energia: Equatorial cerca de R$ 1.055,18 e Água: Águas de São Francisco cerca de R$ 150,62 (esperadas de 10/12 a 15/12, último pagamento 12/11), mais Gerente R$ 1.080,00 e Retirada R$ 1.800,00 em 14/12. Total programado R$ 5.308,65. Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso."
+            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), plus Manager pay R$ 1.080,00 and Owner draw R$ 1.800,00 on 14/12. Covered by cash plus expected sales, but not by cash this morning above the floor. Energy: Equatorial was paid 09/12, R$ 1.071,32, and Water: Águas de São Francisco was paid 09/12, R$ 138,90 (receipts from Manager: Lucas).",
+            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), mais Gerente R$ 1.080,00 e Retirada R$ 1.800,00 em 14/12. Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso. Energia: Equatorial foi paga em 09/12, R$ 1.071,32, e Água: Águas de São Francisco foi paga em 09/12, R$ 138,90 (recibos do Gerente: Lucas)."
           }
         },
         {
           "severity": "info",
           "date": "2026-12-09",
           "text": {
-            "en": "Sales: CSV last 7 days (02/12 to 08/12) R$ 13.185,76 vs prior 7 days R$ 16.147,17 = -18,3% (threshold -30%). Stone home 7-day sales R$ 12.422,71 vs R$ 12.512,64 on 08/12. Tuesday 08/12 money in was R$ 871,33, the lowest Tuesday in 4 weeks.",
-            "pt": "Vendas: CSV últimos 7 dias (02/12 a 08/12) R$ 13.185,76 vs 7 dias anteriores R$ 16.147,17 = -18,3% (limite -30%). Home da Stone vendas 7 dias R$ 12.422,71 vs R$ 12.512,64 em 08/12. Terça 08/12 entrou R$ 871,33, a terça mais baixa em 4 semanas."
+            "en": "Sales: CSV last 7 days (02/12 to 08/12) R$ 13.185,76 vs prior 7 days R$ 16.147,17 = -18,3% (threshold -30%). Stone home 7-day sales R$ 12.422,71 vs R$ 12.512,64 on 08/12. Tuesday 08/12 money in was R$ 871,33, the lowest Tuesday in 4 weeks. Manager: Lucas, 09/12: Tuesday 08/12 was about 18 orders, and he is checking.",
+            "pt": "Vendas: CSV últimos 7 dias (02/12 a 08/12) R$ 13.185,76 vs 7 dias anteriores R$ 16.147,17 = -18,3% (limite -30%). Home da Stone vendas 7 dias R$ 12.422,71 vs R$ 12.512,64 em 08/12. Terça 08/12 entrou R$ 871,33, a terça mais baixa em 4 semanas. Gerente: Lucas, 09/12: terça 08/12 teve cerca de 18 pedidos, e ele está conferindo."
           }
         },
         {
@@ -1016,10 +1032,10 @@
             "pt": "Reposição recebida informada pelo Gerente: Lucas em 25/11 (R$ 2.319,00 Barcarena, R$ 627,00 Vila). Usada de novo porque 02/12 não tem divisão. A mediana do OS seria R$ 2.800,00 e R$ 1.100,00."
           },
           "ownerDrawsBefore16Dec": 1800.0,
-          "debtEstimate": 19775.0,
+          "debtEstimate": 19703.0,
           "debtRange": [
-            17456.0,
-            20956.0
+            19703.0,
+            19703.0
           ]
         },
         "breakdown": [
@@ -1065,23 +1081,23 @@
             "id": "sched-energy",
             "kind": "out",
             "label": {
-              "en": "Energy: Equatorial (not paid yet; last paid 12/11 R$ 1.055,18, bill has been rising)",
-              "pt": "Energia: Equatorial (ainda não paga; último pago 12/11 R$ 1.055,18, a conta vem subindo)"
+              "en": "Energy: Equatorial paid 09/12, R$ 1.071,32 (receipt from Manager: Lucas). Removed from bills still due.",
+              "pt": "Energia: Equatorial paga em 09/12, R$ 1.071,32 (recibo do Gerente: Lucas). Fora das contas ainda a vencer."
             },
-            "amount": -1055.18,
-            "date": "2026-12-12",
-            "confidence": "medium"
+            "amount": -1071.32,
+            "date": "2026-12-09",
+            "confidence": "high"
           },
           {
             "id": "sched-water",
             "kind": "out",
             "label": {
-              "en": "Water: Águas de São Francisco (not paid yet; amount irregular, R$ 136 to R$ 558)",
-              "pt": "Água: Águas de São Francisco (ainda não paga; valor irregular, R$ 136 a R$ 558)"
+              "en": "Water: Águas de São Francisco paid 09/12, R$ 138,90 (receipt from Manager: Lucas). Removed from bills still due.",
+              "pt": "Água: Águas de São Francisco paga em 09/12, R$ 138,90 (recibo do Gerente: Lucas). Fora das contas ainda a vencer."
             },
-            "amount": -150.62,
-            "date": "2026-12-12",
-            "confidence": "low"
+            "amount": -138.9,
+            "date": "2026-12-09",
+            "confidence": "high"
           },
           {
             "id": "sched-gas",
@@ -1480,10 +1496,10 @@
         },
         "payoff": {
           "startDate": "2026-12-09",
-          "debtEstimate": 19775.0,
+          "debtEstimate": 19703.0,
           "debtRange": [
-            17456.0,
-            20956.0
+            19703.0,
+            19703.0
           ],
           "firstPayment": 0,
           "weeklyCapacity4WeekAverage": 793.34,
@@ -1493,133 +1509,131 @@
             {
               "date": "2026-12-16",
               "extra": 793.34,
-              "debtAfter": 18981.66
+              "debtAfter": 18909.66
             },
             {
               "date": "2026-12-23",
               "extra": 793.34,
-              "debtAfter": 18188.32
+              "debtAfter": 18116.32
             },
             {
               "date": "2026-12-30",
               "extra": 793.34,
-              "debtAfter": 17394.98
+              "debtAfter": 17322.98
             },
             {
               "date": "2027-01-06",
               "extra": 793.34,
-              "debtAfter": 16601.64
+              "debtAfter": 16529.64
             },
             {
               "date": "2027-01-13",
               "extra": 793.34,
-              "debtAfter": 15808.3
+              "debtAfter": 15736.3
             },
             {
               "date": "2027-01-20",
               "extra": 793.34,
-              "debtAfter": 15014.96
+              "debtAfter": 14942.96
             },
             {
               "date": "2027-01-27",
               "extra": 793.34,
-              "debtAfter": 14221.62
+              "debtAfter": 14149.62
             },
             {
               "date": "2027-02-03",
               "extra": 793.34,
-              "debtAfter": 13428.28
+              "debtAfter": 13356.28
             },
             {
               "date": "2027-02-10",
               "extra": 793.34,
-              "debtAfter": 12634.94
+              "debtAfter": 12562.94
             },
             {
               "date": "2027-02-17",
               "extra": 793.34,
-              "debtAfter": 11841.6
+              "debtAfter": 11769.6
             },
             {
               "date": "2027-02-24",
               "extra": 793.34,
-              "debtAfter": 11048.26
+              "debtAfter": 10976.26
             },
             {
               "date": "2027-03-03",
               "extra": 793.34,
-              "debtAfter": 10254.92
+              "debtAfter": 10182.92
             },
             {
               "date": "2027-03-10",
               "extra": 793.34,
-              "debtAfter": 9461.58
+              "debtAfter": 9389.58
             },
             {
               "date": "2027-03-17",
               "extra": 793.34,
-              "debtAfter": 8668.24
+              "debtAfter": 8596.24
             },
             {
               "date": "2027-03-24",
               "extra": 793.34,
-              "debtAfter": 7874.9
+              "debtAfter": 7802.9
             },
             {
               "date": "2027-03-31",
               "extra": 793.34,
-              "debtAfter": 7081.56
+              "debtAfter": 7009.56
             },
             {
               "date": "2027-04-07",
               "extra": 793.34,
-              "debtAfter": 6288.22
+              "debtAfter": 6216.22
             },
             {
               "date": "2027-04-14",
               "extra": 793.34,
-              "debtAfter": 5494.88
+              "debtAfter": 5422.88
             },
             {
               "date": "2027-04-21",
               "extra": 793.34,
-              "debtAfter": 4701.54
+              "debtAfter": 4629.54
             },
             {
               "date": "2027-04-28",
               "extra": 793.34,
-              "debtAfter": 3908.2
+              "debtAfter": 3836.2
             },
             {
               "date": "2027-05-05",
               "extra": 793.34,
-              "debtAfter": 3114.86
+              "debtAfter": 3042.86
             },
             {
               "date": "2027-05-12",
               "extra": 793.34,
-              "debtAfter": 2321.52
+              "debtAfter": 2249.52
             },
             {
               "date": "2027-05-19",
               "extra": 793.34,
-              "debtAfter": 1528.18
+              "debtAfter": 1456.18
             },
             {
               "date": "2027-05-26",
               "extra": 793.34,
-              "debtAfter": 734.84
+              "debtAfter": 662.84
             },
             {
               "date": "2027-06-02",
-              "extra": 734.84,
+              "extra": 662.84,
               "debtAfter": 0.0
             }
           ],
           "sensitivityByDebt": {
-            "17456": "2027-05-19",
-            "19775": "2027-06-02",
-            "20956": "2027-06-16"
+            "19703": "2027-06-02"
           },
           "conservative": {
             "basis": {
@@ -1683,8 +1697,8 @@
           },
           "ifOwnerDrawsAtOldPace2100": {
             "weeklyCapacity": 493.34,
-            "payoffDate": "2027-09-22",
-            "weeksLater": 16
+            "payoffDate": "2027-09-15",
+            "weeksLater": 15
           }
         },
         "obligationsNotInForecast": {
@@ -1802,28 +1816,26 @@
             "en": "monthly, between the 8th and 15th",
             "pt": "mensal, entre os dias 8 e 15"
           },
-          "typicalAmount": 1001.58,
+          "typicalAmount": 1071.32,
           "amountRange": [
-            947.97,
-            1055.18
+            829.14,
+            1071.32
           ],
-          "paymentsSeen": 2,
-          "lastPaidDate": "2026-11-12",
-          "lastPaidAmount": 1055.18,
-          "nextExpectedDate": "2026-12-12",
-          "nextExpectedNote": {
-            "en": "Estimated 10/12 to 15/12, based on 08/09, 15/10 and 12/11.",
-            "pt": "Estimado 10/12 a 15/12, com base em 08/09, 15/10 e 12/11."
-          },
-          "status": "due-soon-not-yet-paid",
-          "confidence": "medium",
-          "forecastAmountBefore16Dec": 1055.18,
+          "paymentsSeen": 3,
+          "lastPaidDate": "2026-12-09",
+          "lastPaidAmount": 1071.32,
+          "nextExpectedDate": "2027-01-09",
+          "nextExpectedNote": null,
+          "status": "ok",
+          "confidence": "high",
+          "forecastAmountBefore16Dec": 0,
           "note": {
-            "en": "NOT paid as of 09/12 07:55. Last paid 12/11 (27 days ago), not overdue by pattern yet. Bills are rising: R$ 829,14, R$ 947,97, R$ 1.055,18. Forecast uses the last amount.",
-            "pt": "NÃO pago até 09/12 07h55. Último pago 12/11 (há 27 dias), ainda não atrasado pelo padrão. A conta vem subindo: R$ 829,14, R$ 947,97, R$ 1.055,18. A previsão usa o último valor."
+            "en": "Paid 09/12 by Pix from the Barcarena Stone account, R$ 1.071,32. Receipt from Manager: Lucas. This replaces the estimate of about R$ 1.055,18. December is paid, so it is not in the upcoming bills. Next about 09/01.",
+            "pt": "Pago em 09/12 por Pix da conta Stone da Barcarena, R$ 1.071,32. Recibo do Gerente: Lucas. Substitui a estimativa de cerca de R$ 1.055,18. Dezembro está pago, então não entra nas contas a vencer. Próxima por volta de 09/01."
           },
           "last28DaysTotal": 1055.18,
-          "avgPerWeek28Days": 263.8
+          "avgPerWeek28Days": 263.8,
+          "expectedAmount": 1071.32
         },
         {
           "id": "bar-water",
@@ -1836,29 +1848,26 @@
             "en": "monthly but irregular",
             "pt": "mensal, mas irregular"
           },
-          "typicalAmount": 146.28,
+          "typicalAmount": 138.9,
           "amountRange": [
             136.25,
             557.76
           ],
-          "paymentsSeen": 4,
-          "lastPaidDate": "2026-11-12",
-          "lastPaidAmount": 150.62,
-          "nextExpectedDate": "2026-12-12",
-          "nextExpectedNote": {
-            "en": "Date and amount uncertain. Nothing paid in October; two bills on 29/09.",
-            "pt": "Data e valor incertos. Nada pago em outubro; duas contas em 29/09."
-          },
-          "status": "due-soon-not-yet-paid",
-          "confidence": "low",
-          "forecastAmountBefore16Dec": 150.62,
+          "paymentsSeen": 5,
+          "lastPaidDate": "2026-12-09",
+          "lastPaidAmount": 138.9,
+          "nextExpectedDate": "2027-01-09",
+          "nextExpectedNote": null,
+          "status": "ok",
+          "confidence": "high",
+          "forecastAmountBefore16Dec": 0,
           "note": {
-            "en": "NOT paid as of 09/12 07:55. Last paid 12/11 R$ 150,62. Amount range R$ 136,25 to R$ 557,76. This account pays Águas de São Francisco, not Cosanpa. Ask Manager: Lucas for the December bill.",
-            "pt": "NÃO pago até 09/12 07h55. Último pago 12/11 R$ 150,62. Faixa de R$ 136,25 a R$ 557,76. Esta conta paga Águas de São Francisco, não Cosanpa. Perguntar ao Gerente: Lucas sobre a conta de dezembro."
+            "en": "Paid 09/12 by Pix from the Barcarena Stone account, R$ 138,90. Receipt from Manager: Lucas. This replaces the estimate of about R$ 150,62. December is paid, so it is not in the upcoming bills. Next about 09/01.",
+            "pt": "Pago em 09/12 por Pix da conta Stone da Barcarena, R$ 138,90. Recibo do Gerente: Lucas. Substitui a estimativa de cerca de R$ 150,62. Dezembro está pago, então não entra nas contas a vencer. Próxima por volta de 09/01."
           },
           "last28DaysTotal": 150.62,
           "avgPerWeek28Days": 37.66,
-          "expectedAmount": 141.93
+          "expectedAmount": 138.9
         },
         {
           "id": "bar-internet",
@@ -2616,20 +2625,29 @@
               "pt": "Gerente: Lucas informou pagos R$ 1.000,00 (dívida R$ 6.721,00), mas a Stone mostra só R$ 700,00 para Fornecedor: Boutique dos Frios, e nenhum outro Pix de R$ 1.000,00 para a Boutique no período. Com recebido R$ 627,00, só R$ 73,00 abateram a dívida antiga. Dívida de R$ 7.094,00 para R$ 7.021,00."
             },
             "stoneVerified": true
+          },
+          {
+            "date": "2026-12-02",
+            "amount": 620,
+            "source": "Supplier statement via Manager: Lucas, 09/12",
+            "note": {
+              "en": "Supplier statement via Manager: Lucas, 09/12. Week of 02/12: received R$ 780,00, prior debt R$ 6.721,00, paid R$ 1.400,00, current debt R$ 6.101,00. Debt portion of that Pix is R$ 620,00. Does not include today's 09/12 Pix (R$ 627,00 restock + R$ 2.570,00 debt).",
+              "pt": "Extrato do fornecedor via Gerente: Lucas, 09/12. Semana de 02/12: recebido R$ 780,00, dívida anterior R$ 6.721,00, pagos R$ 1.400,00, dívida atual R$ 6.101,00. A parte da dívida nesse Pix é R$ 620,00. Não inclui o Pix de hoje 09/12 (reposição R$ 627,00 + dívida R$ 2.570,00)."
+            }
+          },
+          {
+            "date": "2026-12-02",
+            "amount": 300,
+            "source": "Supplier statement via Manager: Lucas, 09/12",
+            "note": {
+              "en": "The statement's prior debt is R$ 6.721,00, which is R$ 300,00 below the Stone-based balance of R$ 7.021,00 after 25/11 (Stone Pix R$ 700,00, not the R$ 1.000,00 Manager: Lucas reported). Booked so the confirmed balance matches the statement: R$ 6.101,00. This is not a new Pix.",
+              "pt": "A dívida anterior do extrato é R$ 6.721,00, R$ 300,00 abaixo do saldo pela Stone de R$ 7.021,00 depois de 25/11 (Pix Stone R$ 700,00, não os R$ 1.000,00 informados pelo Gerente: Lucas). Lançado para o saldo confirmado bater com o extrato: R$ 6.101,00. Não é um Pix novo."
+            }
           }
         ],
-        "estimate": {
-          "best": 6248.0,
-          "low": 5621.0,
-          "high": 7021.0,
-          "basis": {
-            "en": "Starts from R$ 7.021,00 after 25/11 (Stone R$ 700,00, not the R$ 1.000,00 Lucas reported). Best estimate assumes the 02/12 R$ 1.400,00 went to the same Boutique and had the same restock as 25/11 (R$ 627,00), so R$ 773,00 went to old debt. Low end: all R$ 1.400,00 was debt paydown. High end: all restock, or the different-registration payee is not the Boutique debt holder.",
-            "pt": "Parte de R$ 7.021,00 depois de 25/11 (Stone R$ 700,00, não os R$ 1.000,00 informados pelo Gerente: Lucas). A melhor estimativa assume que o pagamento de 02/12 de R$ 1.400,00 foi para a mesma Boutique e teve a mesma reposição de 25/11 (R$ 627,00), então R$ 773,00 abateram a dívida antiga. Ponta baixa: todo o R$ 1.400,00 abateu a dívida. Ponta alta: tudo reposição, ou o favorecido com cadastro diferente não é o credor da dívida Boutique."
-          }
-        },
-        "discrepancy": {
-          "en": "Discrepancy: Manager: Lucas reported R$ 1.000,00 paid on 25 Nov (debt R$ 6.721,00). Stone shows R$ 700,00 to Supplier: Boutique dos Frios, so the debt after 25 Nov is R$ 7.021,00.",
-          "pt": "Divergência: o Gerente: Lucas informou R$ 1.000,00 pagos em 25/11 (dívida R$ 6.721,00). A Stone mostra R$ 700,00 para Fornecedor: Boutique dos Frios, então a dívida depois de 25/11 é R$ 7.021,00."
+        "confirmedLabel": {
+          "en": "Supplier statement via Manager: Lucas, 09/12",
+          "pt": "Extrato do fornecedor via Gerente: Lucas, 09/12"
         }
       },
       "rule": {
@@ -2644,26 +2662,21 @@
         {
           "date": "2026-12-09",
           "extra": 2570.0,
-          "debtAfter": 3678.0
+          "debtAfter": 3531.0
         },
         {
           "date": "2026-12-16",
           "extra": 1220.04,
-          "debtAfter": 2457.96
+          "debtAfter": 2310.96
         },
         {
           "date": "2026-12-23",
           "extra": 1220.04,
-          "debtAfter": 1237.92
+          "debtAfter": 1090.92
         },
         {
           "date": "2026-12-30",
-          "extra": 1220.04,
-          "debtAfter": 17.88
-        },
-        {
-          "date": "2027-01-06",
-          "extra": 17.88,
+          "extra": 1090.92,
           "debtAfter": 0.0
         }
       ],
@@ -2833,16 +2846,19 @@
           },
           "category": "utility",
           "cadence": "weekly",
-          "expectedAmount": 216.0,
+          "expectedAmount": 216,
           "amountRange": [
             108,
             216
           ],
           "lastPaidDate": "2026-12-08",
           "lastPaidAmount": 216.0,
-          "status": "unusual-frequency",
+          "status": "ok",
           "confidence": "high",
-          "note": "gas vendor, amounts of R$ 108 or R$ 216 (cylinder units). Eight payments from Sep 5 to Nov 7. Intervals range from 2 to 18 days, median 8 days. Cadence is as-needed, not a fixed weekday. Last fill was R$ 216,00 on Nov 7; next estimated around Nov 21 (about two weeks after a two-cylinder fill)."
+          "note": {
+            "en": "Manager: Lucas, 09/12: Vila gas is bought about weekly, about R$ 216. This time it ran out in 6 days (paid 02/12 and again 08/12). Not an unusual frequency.",
+            "pt": "Gerente: Lucas, 09/12: o gás da Vila é comprado cerca de uma vez por semana, cerca de R$ 216. Desta vez acabou em 6 dias (pago em 02/12 e de novo em 08/12). Não é frequência incomum."
+          }
         },
         {
           "id": "vila-manager",
@@ -3059,16 +3075,16 @@
           "date": "2026-12-09",
           "severity": "warn",
           "text": {
-            "en": "Stone 09/12 about 07:55 Belém: balance R$ 4.697,20, receivables R$ 0,00, 7-day sales R$ 7.340,26. Max safe debt payment today R$ 2.570,20; recommended Pix R$ 3.197,00 (R$ 627,00 restock plus R$ 2.570,00 debt). Estimated debt R$ 6.248,00, unchanged since 07/12.",
-            "pt": "Stone 09/12 por volta de 07h55 Belém: saldo R$ 4.697,20, recebíveis R$ 0,00, vendas 7 dias R$ 7.340,26. Pagamento máximo seguro da dívida hoje R$ 2.570,20; Pix recomendado R$ 3.197,00 (R$ 627,00 reposição mais R$ 2.570,00 dívida). Dívida estimada R$ 6.248,00, sem mudança desde 07/12."
+            "en": "Stone 09/12 about 07:55 Belém: balance R$ 4.697,20, receivables R$ 0,00, 7-day sales R$ 7.340,26. Max safe debt payment today R$ 2.570,20; recommended Pix R$ 3.197,00 (R$ 627,00 restock plus R$ 2.570,00 debt). Confirmed debt R$ 6.101,00. Supplier statement via Manager: Lucas, 09/12. Does not include today's 09/12 Pix.",
+            "pt": "Stone 09/12 por volta de 07h55 Belém: saldo R$ 4.697,20, recebíveis R$ 0,00, vendas 7 dias R$ 7.340,26. Pagamento máximo seguro da dívida hoje R$ 2.570,20; Pix recomendado R$ 3.197,00 (R$ 627,00 reposição mais R$ 2.570,00 dívida). Dívida confirmada R$ 6.101,00. Extrato do fornecedor via Gerente: Lucas, 09/12. Não inclui o Pix de hoje 09/12."
           }
         },
         {
           "date": "2026-12-09",
-          "severity": "warn",
+          "severity": "info",
           "text": {
-            "en": "Gas: Vitinho Gás R$ 216,00 on 08/12, only 6 days after the last R$ 216,00 on 02/12 (usual cadence 3 to 4 weeks). Unusual frequency. Ask Manager: Lucas.",
-            "pt": "Gás: Vitinho Gás R$ 216,00 em 08/12, só 6 dias depois do último de R$ 216,00 em 02/12 (cadência usual de 3 a 4 semanas). Frequência incomum. Perguntar ao Gerente: Lucas."
+            "en": "Gas: Vitinho Gás is about weekly at Vila, about R$ 216. Manager: Lucas, 09/12: this time it ran out in 6 days (paid 02/12 and again 08/12). Not an unusual frequency.",
+            "pt": "Gás: Vitinho Gás é cerca de semanal na Vila, cerca de R$ 216. Gerente: Lucas, 09/12: desta vez acabou em 6 dias (pago em 02/12 e de novo em 08/12). Não é frequência incomum."
           }
         },
         {
@@ -3158,39 +3174,32 @@
           "weeklyRestockAssumed": 627.0,
           "totalWeeklyBoutiquePix": 1847.04,
           "startDate": "2026-12-09",
-          "payoffDate": "2027-01-06",
-          "weeks": 5,
+          "payoffDate": "2026-12-30",
+          "weeks": 4,
           "plan": [
             {
               "date": "2026-12-09",
               "extra": 2570.0,
-              "debtAfter": 3678.0
+              "debtAfter": 3531.0
             },
             {
               "date": "2026-12-16",
               "extra": 1220.04,
-              "debtAfter": 2457.96
+              "debtAfter": 2310.96
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 1237.92
+              "debtAfter": 1090.92
             },
             {
               "date": "2026-12-30",
-              "extra": 1220.04,
-              "debtAfter": 17.88
-            },
-            {
-              "date": "2027-01-06",
-              "extra": 17.88,
+              "extra": 1090.92,
               "debtAfter": 0.0
             }
           ],
           "sensitivity": {
-            "5621": "2026-12-30",
-            "6248": "2027-01-06",
-            "7021": "2027-01-06"
+            "6101": "2026-12-30"
           },
           "conservative": {
             "basis": {
@@ -3212,11 +3221,11 @@
       },
       "anomalies": [
         {
-          "severity": "warn",
+          "severity": "info",
           "date": "2026-12-09",
           "text": {
-            "en": "Gas: Vitinho Gás R$ 216,00 on 08/12, only 6 days after the last R$ 216,00 on 02/12 (usual cadence 3 to 4 weeks). Unusual frequency. Ask Manager: Lucas.",
-            "pt": "Gás: Vitinho Gás R$ 216,00 em 08/12, só 6 dias depois do último de R$ 216,00 em 02/12 (cadência usual de 3 a 4 semanas). Frequência incomum. Perguntar ao Gerente: Lucas."
+            "en": "Gas: Vitinho Gás is about weekly at Vila, about R$ 216. Manager: Lucas, 09/12: this time it ran out in 6 days (paid 02/12 and again 08/12). Not an unusual frequency.",
+            "pt": "Gás: Vitinho Gás é cerca de semanal na Vila, cerca de R$ 216. Gerente: Lucas, 09/12: desta vez acabou em 6 dias (pago em 02/12 e de novo em 08/12). Não é frequência incomum."
           }
         },
         {
@@ -3252,11 +3261,11 @@
           }
         },
         {
-          "severity": "warn",
+          "severity": "info",
           "date": "2026-12-08",
           "text": {
-            "en": "Boutique 02/12: R$ 1.400,00 went to Boutique dos Frios LTDA, a different registration from the usual Boutique dos Frios Comércio Atacadista. Confirm with Manager: Lucas that it is the same supplier and the restock vs debt split. The debt estimate depends on it.",
-            "pt": "Boutique 02/12: R$ 1.400,00 foi para Boutique dos Frios LTDA, cadastro diferente da Boutique dos Frios Comércio Atacadista habitual. Confirmar com o Gerente: Lucas se é o mesmo fornecedor e a divisão reposição x dívida. A estimativa da dívida depende disso."
+            "en": "Supplier statement via Manager: Lucas, 09/12 counts the 02/12 Pix of R$ 1.400,00 against this Vila Boutique debt. Received R$ 780,00, debt portion R$ 620,00, current debt R$ 6.101,00. It does not include today's 09/12 Pix.",
+            "pt": "O extrato do fornecedor via Gerente: Lucas, 09/12 conta o Pix de 02/12 de R$ 1.400,00 nesta dívida Boutique da Vila. Recebido R$ 780,00, parte da dívida R$ 620,00, dívida atual R$ 6.101,00. Não inclui o Pix de hoje 09/12."
           }
         },
         {
@@ -3334,10 +3343,10 @@
             "pt": "Reposição recebida informada pelo Gerente: Lucas em 25/11 (R$ 2.319,00 Barcarena, R$ 627,00 Vila). Usada de novo porque 02/12 não tem divisão. A mediana do OS seria R$ 2.800,00 e R$ 1.100,00."
           },
           "ownerDrawsBefore16Dec": 0.0,
-          "debtEstimate": 6248.0,
+          "debtEstimate": 6101.0,
           "debtRange": [
-            5621.0,
-            7021.0
+            6101.0,
+            6101.0
           ]
         },
         "breakdown": [
@@ -3633,46 +3642,39 @@
         },
         "payoff": {
           "startDate": "2026-12-09",
-          "debtEstimate": 6248.0,
+          "debtEstimate": 6101.0,
           "debtRange": [
-            5621.0,
-            7021.0
+            6101.0,
+            6101.0
           ],
           "firstPayment": 2570,
           "weeklyCapacity4WeekAverage": 1220.04,
-          "weeks": 5,
-          "payoffDate": "2027-01-06",
+          "weeks": 4,
+          "payoffDate": "2026-12-30",
           "plan": [
             {
               "date": "2026-12-09",
               "extra": 2570.0,
-              "debtAfter": 3678.0
+              "debtAfter": 3531.0
             },
             {
               "date": "2026-12-16",
               "extra": 1220.04,
-              "debtAfter": 2457.96
+              "debtAfter": 2310.96
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 1237.92
+              "debtAfter": 1090.92
             },
             {
               "date": "2026-12-30",
-              "extra": 1220.04,
-              "debtAfter": 17.88
-            },
-            {
-              "date": "2027-01-06",
-              "extra": 17.88,
+              "extra": 1090.92,
               "debtAfter": 0.0
             }
           ],
           "sensitivityByDebt": {
-            "5621": "2026-12-30",
-            "6248": "2027-01-06",
-            "7021": "2027-01-06"
+            "6101": "2026-12-30"
           },
           "conservative": {
             "basis": {
@@ -3971,8 +3973,8 @@
           },
           "category": "gas",
           "cadence": {
-            "en": "about every 3 to 4 weeks, but two deliveries 6 days apart",
-            "pt": "cerca de a cada 3 a 4 semanas, mas duas entregas com 6 dias de diferença"
+            "en": "weekly, about R$ 216",
+            "pt": "semanal, cerca de R$ 216"
           },
           "typicalAmount": 216.0,
           "amountRange": [
@@ -3982,17 +3984,14 @@
           "paymentsSeen": 10,
           "lastPaidDate": "2026-12-08",
           "lastPaidAmount": 216.0,
-          "nextExpectedDate": null,
-          "nextExpectedNote": {
-            "en": "Unknown. Paid 02/12 and again 08/12 (R$ 216,00 each).",
-            "pt": "Desconhecido. Pago em 02/12 e de novo em 08/12 (R$ 216,00 cada)."
-          },
-          "status": "unusual-frequency",
-          "confidence": "low",
-          "forecastAmountBefore16Dec": 0.0,
+          "nextExpectedDate": "2026-12-15",
+          "nextExpectedNote": null,
+          "status": "ok",
+          "confidence": "high",
+          "forecastAmountBefore16Dec": 216.0,
           "note": {
-            "en": "R$ 216,00 on 07/11, 02/12 and 08/12. Two in 6 days is unusual. Ask Manager: Lucas. Not in the forecast to 16/12.",
-            "pt": "R$ 216,00 em 07/11, 02/12 e 08/12. Dois em 6 dias é incomum. Perguntar ao Gerente: Lucas. Fora da previsão até 16/12."
+            "en": "Manager: Lucas, 09/12: bought about weekly. Last paid 08/12 R$ 216,00. Next about 15/12. It ran out in 6 days this time.",
+            "pt": "Gerente: Lucas, 09/12: compra cerca de semanal. Último pago 08/12 R$ 216,00. Próximo por volta de 15/12. Desta vez acabou em 6 dias."
           },
           "last28DaysTotal": 432.0,
           "avgPerWeek28Days": 108.0
@@ -4460,20 +4459,12 @@
   ],
   "openQuestions": [
     {
-      "en": "Barcarena 02/12 R$ 3.500,00 and Vila 02/12 R$ 1.400,00 to Boutique: how much was restock and how much old debt? Today 09/12: what is the restock amount for each store? Please post \"Recebido hoje / Dívida passada / Pagos / Dívida atual\" for each store after every Wednesday.",
-      "pt": "Barcarena 02/12 R$ 3.500,00 e Vila 02/12 R$ 1.400,00 para a Boutique: quanto foi reposição e quanto foi dívida antiga? Hoje 09/12: qual o valor da reposição de cada loja? Postar \"Recebido hoje / Dívida passada / Pagos / Dívida atual\" de cada loja toda quarta."
+      "en": "This week's restock amounts are still open for both stores. Please post \"Recebido hoje / Dívida passada / Pagos / Dívida atual\" after today's Pix. Barcarena 02/12 is confirmed: received R$ 2.247,00, paid R$ 3.500,00, current debt R$ 19.703,00. Vila 02/12 is confirmed: received R$ 780,00, paid R$ 1.400,00, current debt R$ 6.101,00. Neither figure includes today's 09/12 Pix. Manager: Lucas will send the updated Boutique balances after today's 09/12 delivery.",
+      "pt": "Os valores de reposição desta semana ainda estão em aberto nas duas lojas. Postar \"Recebido hoje / Dívida passada / Pagos / Dívida atual\" depois do Pix de hoje. Barcarena 02/12 está confirmada: recebido R$ 2.247,00, pagos R$ 3.500,00, dívida atual R$ 19.703,00. Vila 02/12 está confirmada: recebido R$ 780,00, pagos R$ 1.400,00, dívida atual R$ 6.101,00. Nenhum dos dois inclui o Pix de hoje 09/12. O Gerente: Lucas vai enviar os saldos atualizados da Boutique depois da entrega de hoje 09/12."
     },
     {
-      "en": "Vila 02/12 went to Boutique dos Frios LTDA, a different registration. Same supplier and same debt?",
-      "pt": "Vila 02/12 foi para Boutique dos Frios LTDA, cadastro diferente. Mesmo fornecedor e mesma dívida?"
-    },
-    {
-      "en": "Vila 25/11: Lucas reported R$ 1.000,00 paid but Stone shows R$ 700,00. Was R$ 300,00 paid another way?",
-      "pt": "Vila 25/11: Lucas informou R$ 1.000,00 pagos mas a Stone mostra R$ 700,00. Os R$ 300,00 foram pagos de outro jeito?"
-    },
-    {
-      "en": "Barcarena energy and water: still not paid as of 09/12 07:55. What are the December amounts and due dates, and why was there no water payment in October? Is there a second water account (two bills on 29/09)?",
-      "pt": "Barcarena energia e água: ainda não pagas em 09/12 07h55. Quais os valores e vencimentos de dezembro, e por que não houve pagamento de água em outubro? Existe uma segunda conta de água (duas contas em 29/09)?"
+      "en": "Vila 25/11: Stone shows R$ 700,00, and Manager: Lucas reported R$ 1.000,00. The 09/12 supplier statement uses prior debt R$ 6.721,00 and confirms current debt R$ 6.101,00. Was the R$ 300,00 difference paid another way?",
+      "pt": "Vila 25/11: a Stone mostra R$ 700,00, e o Gerente: Lucas informou R$ 1.000,00. O extrato de 09/12 usa dívida anterior R$ 6.721,00 e confirma a dívida atual R$ 6.101,00. A diferença de R$ 300,00 foi paga de outro jeito?"
     },
     {
       "en": "Vila energy due date this month, and who pays Vila water and how? No Vila water payment appears anywhere.",
@@ -4496,10 +4487,6 @@
       "pt": "Quem são Adan (Vila, cerca de semanal), Jhony (as duas lojas, R$ 635,00 em 30/11) e Thiago recebendo R$ 230,00 da Barcarena em 02/12? O que são as transferências da Rayane?"
     },
     {
-      "en": "Gas (Vitinho Gás): Vila paid R$ 216,00 on 02/12 and again on 08/12. Two deliveries in 6 days? How often are cylinders delivered at each store?",
-      "pt": "Gás (Vitinho Gás): a Vila pagou R$ 216,00 em 02/12 e de novo em 08/12. Duas entregas em 6 dias? Com que frequência chega o gás em cada loja?"
-    },
-    {
       "en": "Staff diárias: who works which days and what is the fixed amount per person per day, so payroll can be forecast exactly?",
       "pt": "Diárias da equipe: quem trabalha em quais dias e qual o valor fixo por pessoa por dia, para prever a folha com exatidão?"
     },
@@ -4508,8 +4495,8 @@
       "pt": "Fornecedor: M. R. Portugal da Silva (papel não confirmado, R$ 1.103,30 em 04/12) e Fornecedor: Mercurio R$ 1.141,80 em 03/12: compras normais ou pontuais?"
     },
     {
-      "en": "Barcarena 08/12: who are Elber (R$ 500,00) and Emilly (R$ 70,00)? Staff, supplier or one-off?",
-      "pt": "Barcarena 08/12: quem são Elber (R$ 500,00) e Emilly (R$ 70,00)? Equipe, fornecedor ou pontual?"
+      "en": "Barcarena masseira repair: what is the total quote? Parts are made. It still needs bearings and arm work, and more cost is coming. Repair: Elber received R$ 500,00 on 08/12 as an advance.",
+      "pt": "Conserto da masseira na Barcarena: qual o orçamento total? As peças estão feitas. Ainda faltam rolamentos e o trabalho do braço, e vem mais custo. Reparo: Elber recebeu R$ 500,00 em 08/12 como adiantamento."
     }
   ],
   "openQuestionsOwner": [

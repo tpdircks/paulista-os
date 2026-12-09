@@ -18,8 +18,8 @@
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Unmapped payee: Elber (role unknown)",
-            "pt": "Beneficiário sem mapeamento: Elber (papel desconhecido)"
+            "en": "Repair: Elber",
+            "pt": "Reparo: Elber"
           },
           "amount": 500.0
         },
@@ -39,8 +39,8 @@
         },
         {
           "label": {
-            "en": "Unmapped payee: Emilly (role unknown)",
-            "pt": "Beneficiário sem mapeamento: Emilly (papel desconhecido)"
+            "en": "Staff: Emilly",
+            "pt": "Equipe: Emilly"
           },
           "amount": 70.0
         }
@@ -63,8 +63,8 @@
             "date": "2026-12-08",
             "time": "11:03",
             "label": {
-              "en": "Unmapped payee: Emilly (role unknown)",
-              "pt": "Beneficiário sem mapeamento: Emilly (papel desconhecido)"
+              "en": "Staff: Emilly",
+              "pt": "Equipe: Emilly"
             },
             "amount": 70.0
           },
@@ -72,8 +72,8 @@
             "date": "2026-12-08",
             "time": "17:43",
             "label": {
-              "en": "Unmapped payee: Elber (role unknown)",
-              "pt": "Beneficiário sem mapeamento: Elber (papel desconhecido)"
+              "en": "Repair: Elber",
+              "pt": "Reparo: Elber"
             },
             "amount": 500.0
           },

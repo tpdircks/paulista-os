@@ -9750,7 +9750,7 @@ window.PDATA = {
       "store": "bar",
       "type": "out",
       "category": "other",
-      "label": "Beneficiário sem mapeamento: Emilly (papel desconhecido) / Unmapped payee: Emilly (role unknown) (11:03)",
+      "label": "Equipe: Emilly / Staff: Emilly (11:03)",
       "amount": 70.0,
       "source": "Stone extrato 09/12/2026"
     },
@@ -9759,7 +9759,7 @@ window.PDATA = {
       "store": "bar",
       "type": "out",
       "category": "other",
-      "label": "Beneficiário sem mapeamento: Elber (papel desconhecido) / Unmapped payee: Elber (role unknown) (17:43)",
+      "label": "Reparo: Elber / Repair: Elber (17:43)",
       "amount": 500.0,
       "source": "Stone extrato 09/12/2026"
     },
@@ -9780,6 +9780,24 @@ window.PDATA = {
       "label": "Taxa de plataforma: iFood / Tuna / Platform fee: iFood / Tuna (23:48)",
       "amount": 279.99,
       "source": "Stone extrato 09/12/2026"
+    },
+    {
+      "date": "2026-12-09",
+      "store": "bar",
+      "type": "out",
+      "category": "utilities",
+      "label": "Energia: Equatorial / Energy: Equatorial",
+      "amount": 1071.32,
+      "source": "Receipt from Manager: Lucas, 09/12"
+    },
+    {
+      "date": "2026-12-09",
+      "store": "bar",
+      "type": "out",
+      "category": "utilities",
+      "label": "Água: Águas de São Francisco / Water: Águas de São Francisco",
+      "amount": 138.90,
+      "source": "Receipt from Manager: Lucas, 09/12"
     },
     {
       "date": "2026-12-08",
@@ -10129,6 +10147,13 @@ window.PDATA = {
     { k: "mixer", store: "both", en: "Dough mixer is being repaired. The manager: Lucas goes to a parts store in Vila on 04/11 to quote the part. No amount yet.", pt: "Masseira em conserto. O gerente: Lucas vai a uma loja na Vila em 04/11 orçar a peça. Sem valor ainda." },
     { k: "sys", store: "both", en: "System fee is due day 10 with rent and products. Amount not given. Stone shows Tuna Pagamentos R$ 279,99 per store around day 10. Probably this.", pt: "A mensalidade do sistema vence dia 10 junto com aluguel e produtos. Valor não informado. A Stone mostra Tuna Pagamentos R$ 279,99 por loja perto do dia 10. Provavelmente é isso." },
     { k: "rent", store: "vila", en: "Landlord: rent part 1 is R$ 750 around the 5th (last paid 05/12). Landlord: rent part 2 is R$ 750 around the 24th (last paid 24/11, next about 24/12). The receiving account changed. Confirm it before the next payment.", pt: "Locador: aluguel parte 1 é R$ 750 por volta do dia 5 (último pago 05/12). Locador: aluguel parte 2 é R$ 750 por volta do dia 24 (último pago 24/11, próximo por volta de 24/12). A conta que recebe mudou. Confirmar antes do próximo pagamento." },
+    { k: "boutique09", store: "bar", en: "Supplier statement via Manager: Lucas, 09/12. Week of 02/12: received R$ 2.247,00, prior debt R$ 20.956,00, paid R$ 3.500,00, current debt R$ 19.703,00. Does not include today's 09/12 Pix (R$ 2.319,00 restock, R$ 0,00 debt).", pt: "Extrato do fornecedor via Gerente: Lucas, 09/12. Semana de 02/12: recebido R$ 2.247,00, dívida anterior R$ 20.956,00, pagos R$ 3.500,00, dívida atual R$ 19.703,00. Não inclui o Pix de hoje 09/12 (reposição R$ 2.319,00, dívida R$ 0,00)." },
+    { k: "boutique09vila", store: "vila", en: "Supplier statement via Manager: Lucas, 09/12. Week of 02/12: received R$ 780,00, prior debt R$ 6.721,00, paid R$ 1.400,00, current debt R$ 6.101,00. Does not include today's 09/12 Pix (R$ 627,00 restock + R$ 2.570,00 debt).", pt: "Extrato do fornecedor via Gerente: Lucas, 09/12. Semana de 02/12: recebido R$ 780,00, dívida anterior R$ 6.721,00, pagos R$ 1.400,00, dívida atual R$ 6.101,00. Não inclui o Pix de hoje 09/12 (reposição R$ 627,00 + dívida R$ 2.570,00)." },
+    { k: "elber", store: "bar", en: "Repair: Elber R$ 500,00 on 08/12 is an advance for the masseira repair. Parts are made. It still needs bearings and arm work. More cost is coming. No total quote yet. Manager: Lucas, 09/12.", pt: "Reparo: Elber R$ 500,00 em 08/12 é um adiantamento do conserto da masseira. As peças estão feitas. Ainda faltam rolamentos e o trabalho do braço. Vem mais custo. Ainda não há orçamento total. Gerente: Lucas, 09/12." },
+    { k: "emilly", store: "bar", en: "Staff: Emilly R$ 70,00 on 08/12 was a last-minute worker for the Sunday shift. Manager: Lucas, 09/12.", pt: "Equipe: Emilly R$ 70,00 em 08/12 foi uma trabalhadora de última hora no turno de domingo. Gerente: Lucas, 09/12." },
+    { k: "gasvila", store: "vila", en: "Gas: Vitinho Gás at Vila is about weekly, about R$ 216. This time it ran out in 6 days. Manager: Lucas, 09/12.", pt: "Gás: Vitinho Gás na Vila é cerca de semanal, cerca de R$ 216. Desta vez acabou em 6 dias. Gerente: Lucas, 09/12." },
+    { k: "utilities09", store: "bar", en: "Energy: Equatorial was paid 09/12 by Pix from the Barcarena Stone account, R$ 1.071,32. Water: Águas de São Francisco was paid 09/12 by Pix from the same account, R$ 138,90. Receipts from Manager: Lucas. Manager: Lucas will send the updated Boutique balances after today's 09/12 delivery.", pt: "Energia: Equatorial foi paga em 09/12 por Pix da conta Stone da Barcarena, R$ 1.071,32. Água: Águas de São Francisco foi paga em 09/12 por Pix da mesma conta, R$ 138,90. Recibos do Gerente: Lucas. O Gerente: Lucas vai enviar os saldos atualizados da Boutique depois da entrega de hoje 09/12." },
+    { k: "sales08", store: "bar", en: "Tuesday 08/12 was about 18 orders. Manager: Lucas is checking. Manager: Lucas, 09/12.", pt: "Terça 08/12 teve cerca de 18 pedidos. O Gerente: Lucas está conferindo. Gerente: Lucas, 09/12." },
     { k: "boutique", store: "both", en: "Boutique got R$ 19.550 in Oct (Bar 13.900 + Vila 5.650) and the debt is still R$ 32.724. The R$ 1.000/week must be on top of weekly purchases.", pt: "A Boutique recebeu R$ 19.550 em outubro (Bar 13.900 + Vila 5.650) e a dívida segue R$ 32.724. Os R$ 1.000/semana têm que ser além das compras da semana." },
     { k: "caixa", store: "both", en: "Stone reading 09/12/2026, 07:55 BRT. Barcarena balance R$ 5.751,69. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 12.422,71. Reserva is not activated. Vila balance R$ 4.697,20. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 7.340,26. Vila Reserva is not visible on the current login. Last known R$ 2.043,97. Source: Stone. Customer Pix payers are not listed.", pt: "Leitura Stone de 09/12/2026, 07h55 BRT. Saldo de Barcarena R$ 5.751,69. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 12.422,71. A Reserva não está ativada. Saldo da Vila R$ 4.697,20. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 7.340,26. A Reserva da Vila não aparece no login atual. Último valor conhecido R$ 2.043,97. Fonte: Stone. Quem pagou por Pix não aparece." },
     { k: "anota", store: "both", en: "Anota Oct sales on the order CSV are R$ 105.800,01 (cancelled excluded). The 03/11 screenshot total was R$ 100.810 because Barcarena was a partial pull (R$ 71.343,51). Stone credited R$ 78.987,35. Gap vs Stone on the order CSV is R$ 26.812,66, card fees plus cash and Pix outside the machine. Gerente: Lucas / Anota: Fabiana, 03/11: little cash vs card/Pix; most 'cash'-tagged orders are really customer Pix; counter staff also log cash as Pix; real cash goes mostly to pay employees, plus purchases/refrigerante. Cash paid out is not tracked.", pt: "Vendas Anota out no CSV de pedidos: R$ 105.800,01 (sem cancelados). O total do print de 03/11 era R$ 100.810 porque Barcarena estava parcial (R$ 71.343,51). Stone creditado R$ 78.987,35. Diferença contra a Stone no CSV: R$ 26.812,66, taxa de cartão mais dinheiro e Pix fora da maquininha. Gerente: Lucas / Anota: Fabiana, 03/11: pouco dinheiro vivo comparado a cartão/Pix; a maioria dos pedidos marcados como dinheiro é Pix do cliente; balcão também lança dinheiro como Pix; o dinheiro vivo vai principalmente para pagar funcionários, além de compras/refrigerante. Saídas em dinheiro não são registradas." }

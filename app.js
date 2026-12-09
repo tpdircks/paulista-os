@@ -870,7 +870,8 @@
     const pace = store.weeklyPaydown ? "" : (dpList(store.plan).length ? `<div class="dp-pace">${badge}<span>${esc(t("dp_actual"))} ${dpMoney(m.paidToDate)} · ${esc(t("dp_planned"))} ${dpMoney(m.plannedToDate)}</span></div>` : `<p class="hint">${esc(t("dp_no_active_plan"))}</p>`);
     let hint = fill(t("dp_start_line"), { supplier: m.supplier, start: dpMoney(m.start) });
     if (dpValid(m.startDate)) hint += " " + fill(t("dp_start_on"), { date: fmtStart(m.startDate) });
-    return card(t("dp_debt"), hint, `<div class="kpis">${kpi(t("dp_balance"), dpMoney(m.current), esc(t("dp_stone_debt")))}
+    const balSub = est ? t("dp_stone_debt") : (dpPublic(debt.confirmedLabel) || t("dp_stone_debt"));
+    return card(t("dp_debt"), hint, `<div class="kpis">${kpi(t("dp_balance"), dpMoney(m.current), esc(balSub))}
       ${kpi(t("dp_paid"), dpMoney(m.paidAll), "")}
       ${est ? kpi(t("dp_est_label"), dpMoney(est.best), esc(dpMoney(est.low) + " " + t("dp_to") + " " + dpMoney(est.high))) : kpi(t("dp_payoff"), m.payoff ? fmtStart(m.payoff) : esc(t("dp_open")), "")}</div>
       ${bar(m.progress)}
