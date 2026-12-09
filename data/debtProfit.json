@@ -639,26 +639,51 @@
         {
           "id": "bar-masseira",
           "label": {
-            "en": "Masseira repair, balance due",
-            "pt": "Conserto da masseira, saldo a pagar"
+            "en": "Masseira repair, fully paid",
+            "pt": "Conserto da masseira, quitado"
           },
           "category": "repair",
           "cadence": "one-off",
-          "dueDate": "2026-12-10",
+          "dueDate": null,
           "expectedAmount": 250,
           "amountRange": [
             250,
             250
           ],
-          "status": "due-soon",
+          "status": "ok",
           "confidence": "high",
           "note": {
-            "en": "Masseira repair at Barcarena: total R$ 750,00. Repair: Elber was paid R$ 500,00 on 08/12 as an advance. R$ 250,00 remains, due 10/12, when the machine is expected back. Manager: Lucas, Lideres, 09/12.",
-            "pt": "Conserto da masseira na Barcarena: total R$ 750,00. Reparo: Elber recebeu R$ 500,00 em 08/12 como adiantamento. Faltam R$ 250,00, com vencimento em 10/12, quando a máquina deve voltar. Gerente: Lucas, Lideres, 09/12."
+            "en": "Masseira mechanical repair is fully paid. Total R$ 750,00: Repair: Elber received R$ 500,00 on 08/12 and R$ 250,00 on 09/12 at 18:01 BRT, by Pix from the Barcarena Stone account, a day early. Nothing remains due on 10/12.",
+            "pt": "O conserto mecânico da masseira está quitado. Total R$ 750,00: Reparo: Elber recebeu R$ 500,00 em 08/12 e R$ 250,00 em 09/12 às 18h01 BRT, por Pix da conta Stone da Barcarena, um dia antes. Nada fica a pagar em 10/12."
+          },
+          "lastPaidDate": "2026-12-09",
+          "lastPaidAmount": 250
+        },
+        {
+          "id": "bar-masseira-electric",
+          "label": {
+            "en": "Masseira electrical hookup",
+            "pt": "Ligação elétrica da masseira"
+          },
+          "category": "repair",
+          "cadence": "one-off",
+          "status": "awaiting-quote",
+          "confidence": "low",
+          "note": {
+            "en": "Masseira electrical hookup: awaiting quote. The mechanical repair is done. The machine still needs its electrical hookup, a separate problem. Manager: Lucas will ask an electrician friend. Price is not yet known. Owner: Troy asked for the quote before any work.",
+            "pt": "Ligação elétrica da masseira: aguardando orçamento. O conserto mecânico está feito. A máquina ainda precisa da ligação elétrica, um problema à parte. O Gerente: Lucas vai pedir a um eletricista amigo. O preço ainda não é conhecido. Owner: Troy pediu o orçamento antes de qualquer serviço."
           }
         }
       ],
       "alerts": [
+        {
+          "date": "2026-12-09",
+          "severity": "info",
+          "text": {
+            "en": "Operational cash estimate for Barcarena, as of 09/12 18:01 BRT, after the masseira Pix: about R$ 1.970,00 (was about R$ 2.220,00). Tomorrow's Stone pull will confirm.",
+            "pt": "Estimativa operacional de caixa da Barcarena, em 09/12 às 18h01 BRT, depois do Pix da masseira: cerca de R$ 1.970,00 (antes cerca de R$ 2.220,00). A coleta Stone de amanhã confirma."
+          }
+        },
         {
           "date": "2026-12-09",
           "severity": "warn",
@@ -695,8 +720,8 @@
           "date": "2026-12-09",
           "severity": "info",
           "text": {
-            "en": "Repair: Elber R$ 500,00 on 08/12 (17:43) is an advance for the Barcarena masseira repair. The total is R$ 750,00. R$ 250,00 remains, due 10/12, when the machine is expected back. Staff: Emilly R$ 70,00 (11:03) was a last-minute worker for the Sunday shift. Manager: Lucas, 09/12.",
-            "pt": "Reparo: Elber R$ 500,00 em 08/12 (17h43) é um adiantamento do conserto da masseira da Barcarena. O total é R$ 750,00. Faltam R$ 250,00, com vencimento em 10/12, quando a máquina deve voltar. Equipe: Emilly R$ 70,00 (11h03) foi uma trabalhadora de última hora no turno de domingo. Gerente: Lucas, 09/12."
+            "en": "Repair: Elber R$ 500,00 on 08/12 (17:43) is an advance for the Barcarena masseira repair. The mechanical repair is fully paid, R$ 750,00 (R$ 500,00 on 08/12 and R$ 250,00 on 09/12 at 18:01 BRT). Staff: Emilly R$ 70,00 (11:03) was a last-minute worker for the Sunday shift. Manager: Lucas, 09/12.",
+            "pt": "Reparo: Elber R$ 500,00 em 08/12 (17h43) é um adiantamento do conserto da masseira da Barcarena. O conserto mecânico está quitado, R$ 750,00 (R$ 500,00 em 08/12 e R$ 250,00 em 09/12 às 18h01 BRT). Equipe: Emilly R$ 70,00 (11h03) foi uma trabalhadora de última hora no turno de domingo. Gerente: Lucas, 09/12."
           }
         },
         {
@@ -942,6 +967,14 @@
       "anomalies": [
         {
           "date": "2026-12-09",
+          "severity": "info",
+          "text": {
+            "en": "Operational cash estimate for Barcarena, as of 09/12 18:01 BRT, after the masseira Pix: about R$ 1.970,00 (was about R$ 2.220,00). Tomorrow's Stone pull will confirm.",
+            "pt": "Estimativa operacional de caixa da Barcarena, em 09/12 às 18h01 BRT, depois do Pix da masseira: cerca de R$ 1.970,00 (antes cerca de R$ 2.220,00). A coleta Stone de amanhã confirma."
+          }
+        },
+        {
+          "date": "2026-12-09",
           "severity": "warn",
           "text": {
             "en": "R$ 27 diferença a conferir com Lucas. Previous R$ 19.703,00, delivered R$ 1.869,00, paid R$ 2.319,00 gives R$ 19.253,00. Manager: Lucas reports R$ 19.280,00. Official balance is R$ 19.280,00.",
@@ -950,10 +983,10 @@
         },
         {
           "date": "2026-12-09",
-          "severity": "warn",
+          "severity": "info",
           "text": {
-            "en": "Masseira repair at Barcarena: total R$ 750,00. Repair: Elber was paid R$ 500,00 on 08/12 as an advance. R$ 250,00 remains, due 10/12, when the machine is expected back. Manager: Lucas, Lideres, 09/12.",
-            "pt": "Conserto da masseira na Barcarena: total R$ 750,00. Reparo: Elber recebeu R$ 500,00 em 08/12 como adiantamento. Faltam R$ 250,00, com vencimento em 10/12, quando a máquina deve voltar. Gerente: Lucas, Lideres, 09/12."
+            "en": "Masseira mechanical repair is fully paid. Total R$ 750,00: Repair: Elber received R$ 500,00 on 08/12 and R$ 250,00 on 09/12 at 18:01 BRT, by Pix from the Barcarena Stone account, a day early. Nothing remains due on 10/12.",
+            "pt": "O conserto mecânico da masseira está quitado. Total R$ 750,00: Reparo: Elber recebeu R$ 500,00 em 08/12 e R$ 250,00 em 09/12 às 18h01 BRT, por Pix da conta Stone da Barcarena, um dia antes. Nada fica a pagar em 10/12."
           }
         },
         {
@@ -976,8 +1009,8 @@
           "severity": "info",
           "date": "2026-12-09",
           "text": {
-            "en": "Repair: Elber R$ 500,00 on 08/12 (17:43) is an advance for the Barcarena masseira repair. The total is R$ 750,00. R$ 250,00 remains, due 10/12, when the machine is expected back. Staff: Emilly R$ 70,00 (11:03) was a last-minute worker for the Sunday shift. Manager: Lucas, 09/12.",
-            "pt": "Reparo: Elber R$ 500,00 em 08/12 (17h43) é um adiantamento do conserto da masseira da Barcarena. O total é R$ 750,00. Faltam R$ 250,00, com vencimento em 10/12, quando a máquina deve voltar. Equipe: Emilly R$ 70,00 (11h03) foi uma trabalhadora de última hora no turno de domingo. Gerente: Lucas, 09/12."
+            "en": "Repair: Elber R$ 500,00 on 08/12 (17:43) is an advance for the Barcarena masseira repair. The mechanical repair is fully paid, R$ 750,00 (R$ 500,00 on 08/12 and R$ 250,00 on 09/12 at 18:01 BRT). Staff: Emilly R$ 70,00 (11:03) was a last-minute worker for the Sunday shift. Manager: Lucas, 09/12.",
+            "pt": "Reparo: Elber R$ 500,00 em 08/12 (17h43) é um adiantamento do conserto da masseira da Barcarena. O conserto mecânico está quitado, R$ 750,00 (R$ 500,00 em 08/12 e R$ 250,00 em 09/12 às 18h01 BRT). Equipe: Emilly R$ 70,00 (11h03) foi uma trabalhadora de última hora no turno de domingo. Gerente: Lucas, 09/12."
           }
         },
         {
@@ -2646,33 +2679,60 @@
         {
           "id": "bar-masseira",
           "label": {
-            "en": "Masseira repair, balance due",
-            "pt": "Conserto da masseira, saldo a pagar"
+            "en": "Masseira repair, fully paid",
+            "pt": "Conserto da masseira, quitado"
           },
           "category": "repair",
           "cadence": {
-            "en": "one payment, due 10/12",
-            "pt": "um pagamento, vence 10/12"
+            "en": "paid 09/12",
+            "pt": "pago em 09/12"
           },
           "typicalAmount": 250.0,
           "amountRange": [
             250.0,
             250.0
           ],
-          "paymentsSeen": 1,
-          "lastPaidDate": "2026-12-08",
-          "lastPaidAmount": 500.0,
-          "nextExpectedDate": "2026-12-10",
+          "paymentsSeen": 2,
+          "lastPaidDate": "2026-12-09",
+          "lastPaidAmount": 250.0,
+          "nextExpectedDate": null,
           "nextExpectedNote": {
-            "en": "Machine expected back 10/12.",
-            "pt": "A máquina deve voltar em 10/12."
+            "en": "Fully paid. No balance due on 10/12.",
+            "pt": "Quitado. Sem saldo em 10/12."
           },
-          "status": "due-soon",
+          "status": "ok",
           "confidence": "high",
-          "forecastAmountBefore16Dec": 250.0,
+          "forecastAmountBefore16Dec": 0,
           "note": {
-            "en": "Masseira repair at Barcarena: total R$ 750,00. Repair: Elber was paid R$ 500,00 on 08/12 as an advance. R$ 250,00 remains, due 10/12, when the machine is expected back. Manager: Lucas, Lideres, 09/12.",
-            "pt": "Conserto da masseira na Barcarena: total R$ 750,00. Reparo: Elber recebeu R$ 500,00 em 08/12 como adiantamento. Faltam R$ 250,00, com vencimento em 10/12, quando a máquina deve voltar. Gerente: Lucas, Lideres, 09/12."
+            "en": "Masseira mechanical repair is fully paid. Total R$ 750,00: Repair: Elber received R$ 500,00 on 08/12 and R$ 250,00 on 09/12 at 18:01 BRT, by Pix from the Barcarena Stone account, a day early. Nothing remains due on 10/12.",
+            "pt": "O conserto mecânico da masseira está quitado. Total R$ 750,00: Reparo: Elber recebeu R$ 500,00 em 08/12 e R$ 250,00 em 09/12 às 18h01 BRT, por Pix da conta Stone da Barcarena, um dia antes. Nada fica a pagar em 10/12."
+          }
+        },
+        {
+          "id": "bar-masseira-electric",
+          "label": {
+            "en": "Masseira electrical hookup",
+            "pt": "Ligação elétrica da masseira"
+          },
+          "category": "repair",
+          "cadence": {
+            "en": "awaiting quote, no date",
+            "pt": "aguardando orçamento, sem data"
+          },
+          "typicalAmount": null,
+          "lastPaidDate": null,
+          "lastPaidAmount": null,
+          "nextExpectedDate": null,
+          "nextExpectedNote": {
+            "en": "Awaiting quote. No amount and no date.",
+            "pt": "Aguardando orçamento. Sem valor e sem data."
+          },
+          "status": "awaiting-quote",
+          "confidence": "low",
+          "forecastAmountBefore16Dec": 0,
+          "note": {
+            "en": "Masseira electrical hookup: awaiting quote. The mechanical repair is done. The machine still needs its electrical hookup, a separate problem. Manager: Lucas will ask an electrician friend. Price is not yet known. Owner: Troy asked for the quote before any work.",
+            "pt": "Ligação elétrica da masseira: aguardando orçamento. O conserto mecânico está feito. A máquina ainda precisa da ligação elétrica, um problema à parte. O Gerente: Lucas vai pedir a um eletricista amigo. O preço ainda não é conhecido. Owner: Troy pediu o orçamento antes de qualquer serviço."
           }
         }
       ]
@@ -4580,6 +4640,10 @@
     {
       "en": "Supplier: M. R. Portugal da Silva (role not confirmed, R$ 1.103,30 on 04/12) and Supplier: Mercurio R$ 1.141,80 on 03/12: normal purchases or one-offs?",
       "pt": "Fornecedor: M. R. Portugal da Silva (papel não confirmado, R$ 1.103,30 em 04/12) e Fornecedor: Mercurio R$ 1.141,80 em 03/12: compras normais ou pontuais?"
+    },
+    {
+      "en": "Masseira electrical hookup: awaiting quote. The mechanical repair is done. The machine still needs its electrical hookup, a separate problem. Manager: Lucas will ask an electrician friend. Price is not yet known. Owner: Troy asked for the quote before any work.",
+      "pt": "Ligação elétrica da masseira: aguardando orçamento. O conserto mecânico está feito. A máquina ainda precisa da ligação elétrica, um problema à parte. O Gerente: Lucas vai pedir a um eletricista amigo. O preço ainda não é conhecido. Owner: Troy pediu o orçamento antes de qualquer serviço."
     }
   ],
   "openQuestionsOwner": [
