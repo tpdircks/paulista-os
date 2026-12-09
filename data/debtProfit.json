@@ -2630,20 +2630,29 @@
               "pt": "Gerente: Lucas informou pagos R$ 1.000,00 (dívida R$ 6.721,00), mas a Stone mostra só R$ 700,00 para Fornecedor: Boutique dos Frios, e nenhum outro Pix de R$ 1.000,00 para a Boutique no período. Com recebido R$ 627,00, só R$ 73,00 abateram a dívida antiga. Dívida de R$ 7.094,00 para R$ 7.021,00."
             },
             "stoneVerified": true
+          },
+          {
+            "date": "2026-12-02",
+            "amount": 620,
+            "source": "Supplier statement via Manager: Lucas, 09/12",
+            "note": {
+              "en": "Supplier statement via Manager: Lucas, 09/12. Week of 02/12: received R$ 780,00, prior debt R$ 6.721,00, paid R$ 1.400,00, current debt R$ 6.101,00. Debt portion of that Pix is R$ 620,00. Does not include today's 09/12 Pix (R$ 627,00 restock + R$ 2.570,00 debt).",
+              "pt": "Extrato do fornecedor via Gerente: Lucas, 09/12. Semana de 02/12: recebido R$ 780,00, dívida anterior R$ 6.721,00, pagos R$ 1.400,00, dívida atual R$ 6.101,00. A parte da dívida nesse Pix é R$ 620,00. Não inclui o Pix de hoje 09/12 (reposição R$ 627,00 + dívida R$ 2.570,00)."
+            }
+          },
+          {
+            "date": "2026-12-02",
+            "amount": 300,
+            "source": "Supplier statement via Manager: Lucas, 09/12",
+            "note": {
+              "en": "The statement's prior debt is R$ 6.721,00, which is R$ 300,00 below the Stone-based balance of R$ 7.021,00 after 25/11 (Stone Pix R$ 700,00, not the R$ 1.000,00 Manager: Lucas reported). Booked so the confirmed balance matches the statement: R$ 6.101,00. This is not a new Pix.",
+              "pt": "A dívida anterior do extrato é R$ 6.721,00, R$ 300,00 abaixo do saldo pela Stone de R$ 7.021,00 depois de 25/11 (Pix Stone R$ 700,00, não os R$ 1.000,00 informados pelo Gerente: Lucas). Lançado para o saldo confirmado bater com o extrato: R$ 6.101,00. Não é um Pix novo."
+            }
           }
         ],
-        "estimate": {
-          "best": 6248.0,
-          "low": 5621.0,
-          "high": 7021.0,
-          "basis": {
-            "en": "Awaiting supplier statement. Starts from R$ 7.021,00 after 25/11 (Stone R$ 700,00, not the R$ 1.000,00 Lucas reported). Best estimate assumes the 02/12 R$ 1.400,00 went to the same Boutique and had the same restock as 25/11 (R$ 627,00), so R$ 773,00 went to old debt. Low end: all R$ 1.400,00 was debt paydown. High end: all restock, or the different-registration payee is not the Boutique debt holder.",
-            "pt": "Aguardando o extrato do fornecedor. Parte de R$ 7.021,00 depois de 25/11 (Stone R$ 700,00, não os R$ 1.000,00 informados pelo Gerente: Lucas). A melhor estimativa assume que o pagamento de 02/12 de R$ 1.400,00 foi para a mesma Boutique e teve a mesma reposição de 25/11 (R$ 627,00), então R$ 773,00 abateram a dívida antiga. Ponta baixa: todo o R$ 1.400,00 abateu a dívida. Ponta alta: tudo reposição, ou o favorecido com cadastro diferente não é o credor da dívida Boutique."
-          }
-        },
-        "discrepancy": {
-          "en": "Discrepancy: Manager: Lucas reported R$ 1.000,00 paid on 25 Nov (debt R$ 6.721,00). Stone shows R$ 700,00 to Supplier: Boutique dos Frios, so the debt after 25 Nov is R$ 7.021,00.",
-          "pt": "Divergência: o Gerente: Lucas informou R$ 1.000,00 pagos em 25/11 (dívida R$ 6.721,00). A Stone mostra R$ 700,00 para Fornecedor: Boutique dos Frios, então a dívida depois de 25/11 é R$ 7.021,00."
+        "confirmedLabel": {
+          "en": "Supplier statement via Manager: Lucas, 09/12",
+          "pt": "Extrato do fornecedor via Gerente: Lucas, 09/12"
         }
       },
       "rule": {
@@ -2658,26 +2667,21 @@
         {
           "date": "2026-12-09",
           "extra": 2570.0,
-          "debtAfter": 3678.0
+          "debtAfter": 3531.0
         },
         {
           "date": "2026-12-16",
           "extra": 1220.04,
-          "debtAfter": 2457.96
+          "debtAfter": 2310.96
         },
         {
           "date": "2026-12-23",
           "extra": 1220.04,
-          "debtAfter": 1237.92
+          "debtAfter": 1090.92
         },
         {
           "date": "2026-12-30",
-          "extra": 1220.04,
-          "debtAfter": 17.88
-        },
-        {
-          "date": "2027-01-06",
-          "extra": 17.88,
+          "extra": 1090.92,
           "debtAfter": 0.0
         }
       ],
@@ -3076,8 +3080,8 @@
           "date": "2026-12-09",
           "severity": "warn",
           "text": {
-            "en": "Stone 09/12 about 07:55 Belém: balance R$ 4.697,20, receivables R$ 0,00, 7-day sales R$ 7.340,26. Max safe debt payment today R$ 2.570,20; recommended Pix R$ 3.197,00 (R$ 627,00 restock plus R$ 2.570,00 debt). Estimated debt R$ 6.248,00, unchanged since 07/12.",
-            "pt": "Stone 09/12 por volta de 07h55 Belém: saldo R$ 4.697,20, recebíveis R$ 0,00, vendas 7 dias R$ 7.340,26. Pagamento máximo seguro da dívida hoje R$ 2.570,20; Pix recomendado R$ 3.197,00 (R$ 627,00 reposição mais R$ 2.570,00 dívida). Dívida estimada R$ 6.248,00, sem mudança desde 07/12."
+            "en": "Stone 09/12 about 07:55 Belém: balance R$ 4.697,20, receivables R$ 0,00, 7-day sales R$ 7.340,26. Max safe debt payment today R$ 2.570,20; recommended Pix R$ 3.197,00 (R$ 627,00 restock plus R$ 2.570,00 debt). Confirmed debt R$ 6.101,00. Supplier statement via Manager: Lucas, 09/12. Does not include today's 09/12 Pix.",
+            "pt": "Stone 09/12 por volta de 07h55 Belém: saldo R$ 4.697,20, recebíveis R$ 0,00, vendas 7 dias R$ 7.340,26. Pagamento máximo seguro da dívida hoje R$ 2.570,20; Pix recomendado R$ 3.197,00 (R$ 627,00 reposição mais R$ 2.570,00 dívida). Dívida confirmada R$ 6.101,00. Extrato do fornecedor via Gerente: Lucas, 09/12. Não inclui o Pix de hoje 09/12."
           }
         },
         {
@@ -3175,39 +3179,32 @@
           "weeklyRestockAssumed": 627.0,
           "totalWeeklyBoutiquePix": 1847.04,
           "startDate": "2026-12-09",
-          "payoffDate": "2027-01-06",
-          "weeks": 5,
+          "payoffDate": "2026-12-30",
+          "weeks": 4,
           "plan": [
             {
               "date": "2026-12-09",
               "extra": 2570.0,
-              "debtAfter": 3678.0
+              "debtAfter": 3531.0
             },
             {
               "date": "2026-12-16",
               "extra": 1220.04,
-              "debtAfter": 2457.96
+              "debtAfter": 2310.96
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 1237.92
+              "debtAfter": 1090.92
             },
             {
               "date": "2026-12-30",
-              "extra": 1220.04,
-              "debtAfter": 17.88
-            },
-            {
-              "date": "2027-01-06",
-              "extra": 17.88,
+              "extra": 1090.92,
               "debtAfter": 0.0
             }
           ],
           "sensitivity": {
-            "5621": "2026-12-30",
-            "6248": "2027-01-06",
-            "7021": "2027-01-06"
+            "6101": "2026-12-30"
           },
           "conservative": {
             "basis": {
@@ -3269,11 +3266,11 @@
           }
         },
         {
-          "severity": "warn",
+          "severity": "info",
           "date": "2026-12-08",
           "text": {
-            "en": "Boutique 02/12: R$ 1.400,00 went to Boutique dos Frios LTDA, a different registration from the usual Boutique dos Frios Comércio Atacadista. Confirm with Manager: Lucas that it is the same supplier and the restock vs debt split. The debt estimate depends on it.",
-            "pt": "Boutique 02/12: R$ 1.400,00 foi para Boutique dos Frios LTDA, cadastro diferente da Boutique dos Frios Comércio Atacadista habitual. Confirmar com o Gerente: Lucas se é o mesmo fornecedor e a divisão reposição x dívida. A estimativa da dívida depende disso."
+            "en": "Supplier statement via Manager: Lucas, 09/12 counts the 02/12 Pix of R$ 1.400,00 against this Vila Boutique debt. Received R$ 780,00, debt portion R$ 620,00, current debt R$ 6.101,00. It does not include today's 09/12 Pix.",
+            "pt": "O extrato do fornecedor via Gerente: Lucas, 09/12 conta o Pix de 02/12 de R$ 1.400,00 nesta dívida Boutique da Vila. Recebido R$ 780,00, parte da dívida R$ 620,00, dívida atual R$ 6.101,00. Não inclui o Pix de hoje 09/12."
           }
         },
         {
@@ -3351,10 +3348,10 @@
             "pt": "Reposição recebida informada pelo Gerente: Lucas em 25/11 (R$ 2.319,00 Barcarena, R$ 627,00 Vila). Usada de novo porque 02/12 não tem divisão. A mediana do OS seria R$ 2.800,00 e R$ 1.100,00."
           },
           "ownerDrawsBefore16Dec": 0.0,
-          "debtEstimate": 6248.0,
+          "debtEstimate": 6101.0,
           "debtRange": [
-            5621.0,
-            7021.0
+            6101.0,
+            6101.0
           ]
         },
         "breakdown": [
@@ -3650,46 +3647,39 @@
         },
         "payoff": {
           "startDate": "2026-12-09",
-          "debtEstimate": 6248.0,
+          "debtEstimate": 6101.0,
           "debtRange": [
-            5621.0,
-            7021.0
+            6101.0,
+            6101.0
           ],
           "firstPayment": 2570,
           "weeklyCapacity4WeekAverage": 1220.04,
-          "weeks": 5,
-          "payoffDate": "2027-01-06",
+          "weeks": 4,
+          "payoffDate": "2026-12-30",
           "plan": [
             {
               "date": "2026-12-09",
               "extra": 2570.0,
-              "debtAfter": 3678.0
+              "debtAfter": 3531.0
             },
             {
               "date": "2026-12-16",
               "extra": 1220.04,
-              "debtAfter": 2457.96
+              "debtAfter": 2310.96
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 1237.92
+              "debtAfter": 1090.92
             },
             {
               "date": "2026-12-30",
-              "extra": 1220.04,
-              "debtAfter": 17.88
-            },
-            {
-              "date": "2027-01-06",
-              "extra": 17.88,
+              "extra": 1090.92,
               "debtAfter": 0.0
             }
           ],
           "sensitivityByDebt": {
-            "5621": "2026-12-30",
-            "6248": "2027-01-06",
-            "7021": "2027-01-06"
+            "6101": "2026-12-30"
           },
           "conservative": {
             "basis": {
@@ -4474,16 +4464,12 @@
   ],
   "openQuestions": [
     {
-      "en": "This week's restock amounts are still open. Vila 02/12 R$ 1.400,00 to Boutique: how much was restock and how much old debt? Please post \"Recebido hoje / Dívida passada / Pagos / Dívida atual\" for each store after every Wednesday. Barcarena 02/12 is now confirmed: received R$ 2.247,00, paid R$ 3.500,00, current debt R$ 19.703,00.",
-      "pt": "Os valores de reposição desta semana ainda estão em aberto. Vila 02/12 R$ 1.400,00 para a Boutique: quanto foi reposição e quanto foi dívida antiga? Postar \"Recebido hoje / Dívida passada / Pagos / Dívida atual\" de cada loja toda quarta. Barcarena 02/12 está confirmada: recebido R$ 2.247,00, pagos R$ 3.500,00, dívida atual R$ 19.703,00."
+      "en": "This week's restock amounts are still open for both stores. Please post \"Recebido hoje / Dívida passada / Pagos / Dívida atual\" after today's Pix. Barcarena 02/12 is confirmed: received R$ 2.247,00, paid R$ 3.500,00, current debt R$ 19.703,00. Vila 02/12 is confirmed: received R$ 780,00, paid R$ 1.400,00, current debt R$ 6.101,00. Neither figure includes today's 09/12 Pix.",
+      "pt": "Os valores de reposição desta semana ainda estão em aberto nas duas lojas. Postar \"Recebido hoje / Dívida passada / Pagos / Dívida atual\" depois do Pix de hoje. Barcarena 02/12 está confirmada: recebido R$ 2.247,00, pagos R$ 3.500,00, dívida atual R$ 19.703,00. Vila 02/12 está confirmada: recebido R$ 780,00, pagos R$ 1.400,00, dívida atual R$ 6.101,00. Nenhum dos dois inclui o Pix de hoje 09/12."
     },
     {
-      "en": "Vila 02/12 went to Boutique dos Frios LTDA, a different registration. Same supplier and same debt?",
-      "pt": "Vila 02/12 foi para Boutique dos Frios LTDA, cadastro diferente. Mesmo fornecedor e mesma dívida?"
-    },
-    {
-      "en": "Vila 25/11: Lucas reported R$ 1.000,00 paid but Stone shows R$ 700,00. Was R$ 300,00 paid another way?",
-      "pt": "Vila 25/11: Lucas informou R$ 1.000,00 pagos mas a Stone mostra R$ 700,00. Os R$ 300,00 foram pagos de outro jeito?"
+      "en": "Vila 25/11: Stone shows R$ 700,00, and Manager: Lucas reported R$ 1.000,00. The 09/12 supplier statement uses prior debt R$ 6.721,00 and confirms current debt R$ 6.101,00. Was the R$ 300,00 difference paid another way?",
+      "pt": "Vila 25/11: a Stone mostra R$ 700,00, e o Gerente: Lucas informou R$ 1.000,00. O extrato de 09/12 usa dívida anterior R$ 6.721,00 e confirma a dívida atual R$ 6.101,00. A diferença de R$ 300,00 foi paga de outro jeito?"
     },
     {
       "en": "Vila energy due date this month, and who pays Vila water and how? No Vila water payment appears anywhere.",
@@ -4516,10 +4502,6 @@
     {
       "en": "Barcarena masseira repair: what is the total quote? Parts are made. It still needs bearings and arm work, and more cost is coming. Repair: Elber received R$ 500,00 on 08/12 as an advance.",
       "pt": "Conserto da masseira na Barcarena: qual o orçamento total? As peças estão feitas. Ainda faltam rolamentos e o trabalho do braço, e vem mais custo. Reparo: Elber recebeu R$ 500,00 em 08/12 como adiantamento."
-    },
-    {
-      "en": "Vila Boutique debt is still an estimate, awaiting the supplier statement.",
-      "pt": "A dívida Boutique da Vila ainda é uma estimativa, aguardando o extrato do fornecedor."
     }
   ],
   "openQuestionsOwner": [
