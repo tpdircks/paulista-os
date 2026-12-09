@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-08",
+  asOf: "2026-12-09",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,23 +9740,372 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-    date: "2026-12-08",
-    source: "Stone reading 08/12/2026, 08:14 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
-    bar: 6220.09,
-    vila: 4175.23,
-    moves: [
-      { date: "2026-12-07", store: "bar", type: "out", category: "other", label: "Retirada: Proprietária / Owner: Ana Paula / Owner draw: Proprietária / Owner: Ana Paula", amount: 1700.0, source: "Stone extrato 08/12/2026" },
-      { date: "2026-12-07", store: "bar", type: "out", category: "other", label: "Equipe: Mario / Staff: Mario", amount: 345.0, source: "Stone extrato 08/12/2026" },
-      { date: "2026-12-07", store: "bar", type: "out", category: "other", label: "Equipe: Vanderson / Staff: Vanderson", amount: 280.0, source: "Stone extrato 08/12/2026" },
-      { date: "2026-12-07", store: "bar", type: "out", category: "other", label: "Fornecedor: Mateus Supermercados S.A. / Supplier: Mateus Supermercados S.A.", amount: 261.2, source: "Stone extrato 08/12/2026" },
-      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Gerente: Thiago / Manager: Thiago", amount: 975.0, source: "Stone extrato 08/12/2026" },
-      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Equipe: Artur / Staff: Artur", amount: 300.0, source: "Stone extrato 08/12/2026" },
-      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Beneficiário sem mapeamento: Adan (papel desconhecido) / Unmapped payee: Adan (role unknown)", amount: 267.0, source: "Stone extrato 08/12/2026" },
-      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Equipe: Gustavo / Staff: Gustavo", amount: 160.0, source: "Stone extrato 08/12/2026" },
-      { date: "2026-12-07", store: "vila", type: "out", category: "other", label: "Equipe: Sibelly / Staff: Sibelly", amount: 70.0, source: "Stone extrato 08/12/2026" }
+  "date": "2026-12-09",
+  "source": "Stone reading 09/12/2026, 07:55 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
+  "bar": 5751.69,
+  "vila": 4697.2,
+  "moves": [
+    {
+      "date": "2026-12-08",
+      "store": "bar",
+      "type": "out",
+      "category": "other",
+      "label": "Beneficiário sem mapeamento: Emilly (papel desconhecido) / Unmapped payee: Emilly (role unknown) (11:03)",
+      "amount": 70.0,
+      "source": "Stone extrato 09/12/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "store": "bar",
+      "type": "out",
+      "category": "other",
+      "label": "Beneficiário sem mapeamento: Elber (papel desconhecido) / Unmapped payee: Elber (role unknown) (17:43)",
+      "amount": 500.0,
+      "source": "Stone extrato 09/12/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "store": "bar",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor: Logui Distribuicao Ltda / Supplier: Logui Distribuicao Ltda (18:32)",
+      "amount": 386.78,
+      "source": "Stone extrato 09/12/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "store": "bar",
+      "type": "out",
+      "category": "platform",
+      "label": "Taxa de plataforma: iFood / Tuna / Platform fee: iFood / Tuna (23:48)",
+      "amount": 279.99,
+      "source": "Stone extrato 09/12/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "store": "vila",
+      "type": "out",
+      "category": "other",
+      "label": "Gás: Vitinho Gás / Gas: Vitinho Gás (16:11)",
+      "amount": 216.0,
+      "source": "Stone extrato 09/12/2026"
+    }
+  ]
+},
+  cashSeries: {
+  "window": "2026-11-21 to 2026-12-08 (full days; no entries yet on 09/12)",
+  "bar": {
+    "window": "2026-11-21 to 2026-12-08 (full days; no entries yet on 09/12)",
+    "opening": 5794.27,
+    "closing": 5751.69,
+    "sales": 37611.06,
+    "out": 38087.99,
+    "net": -42.58,
+    "platform": 279.99,
+    "days": [
+      {
+        "date": "2026-11-21",
+        "sales": 2182.72,
+        "out": 591.5,
+        "net": 1591.22,
+        "close": 7385.49,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-22",
+        "sales": 4098.5,
+        "out": 2439.92,
+        "net": 1658.58,
+        "close": 9044.07,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-23",
+        "sales": 872.47,
+        "out": 4196.0,
+        "net": -3323.53,
+        "close": 5720.54,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-24",
+        "sales": 1124.44,
+        "out": 772.1,
+        "net": 352.34,
+        "close": 6072.88,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-25",
+        "sales": 1165.98,
+        "out": 3831.63,
+        "net": -2665.65,
+        "close": 3407.23,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-26",
+        "sales": 1109.48,
+        "out": 500.01,
+        "net": 709.47,
+        "close": 4116.7,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-27",
+        "sales": 2397.57,
+        "out": 3188.83,
+        "net": -599.91,
+        "close": 3516.79,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-28",
+        "sales": 3374.69,
+        "out": 989.04,
+        "net": 2385.65,
+        "close": 5902.44,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-29",
+        "sales": 5061.78,
+        "out": 1470.52,
+        "net": 3724.26,
+        "close": 9626.7,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-30",
+        "sales": 1680.8,
+        "out": 3945.53,
+        "net": -2264.73,
+        "close": 7361.97,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-01",
+        "sales": 1356.87,
+        "out": 192.97,
+        "net": 1163.9,
+        "close": 8525.87,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-02",
+        "sales": 974.33,
+        "out": 4334.0,
+        "net": -3359.67,
+        "close": 5166.2,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-03",
+        "sales": 1357.23,
+        "out": 1575.6,
+        "net": -218.37,
+        "close": 4947.83,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-04",
+        "sales": 2268.67,
+        "out": 2607.9,
+        "net": -339.23,
+        "close": 4608.6,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-05",
+        "sales": 2798.57,
+        "out": 1387.0,
+        "net": 1411.57,
+        "close": 6020.17,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-06",
+        "sales": 2949.6,
+        "out": 2242.47,
+        "net": 707.13,
+        "close": 6727.3,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-07",
+        "sales": 1966.03,
+        "out": 2586.2,
+        "net": -610.17,
+        "close": 6117.13,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-08",
+        "sales": 871.33,
+        "out": 1236.77,
+        "net": -365.44,
+        "close": 5751.69,
+        "platform": 279.99
+      }
     ]
   },
-  /* bar + vila = Boutique dos Frios only (R$ 32.724). This is what the R$ 1.000/week plan pays down. */
+  "vila": {
+    "window": "2026-11-21 to 2026-12-08 (full days; no entries yet on 09/12)",
+    "opening": 1824.22,
+    "closing": 4697.2,
+    "sales": 17409.45,
+    "out": 14536.47,
+    "net": 2872.98,
+    "platform": 0,
+    "days": [
+      {
+        "date": "2026-11-21",
+        "sales": 837.02,
+        "out": 1610.0,
+        "net": -772.98,
+        "close": 1051.24,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-22",
+        "sales": 1492.26,
+        "out": 548.5,
+        "net": 943.76,
+        "close": 1995.0,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-23",
+        "sales": 0.0,
+        "out": 715.0,
+        "net": -715.0,
+        "close": 1280.0,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-24",
+        "sales": 462.12,
+        "out": 765.0,
+        "net": -302.88,
+        "close": 977.12,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-25",
+        "sales": 578.54,
+        "out": 700.0,
+        "net": -121.46,
+        "close": 855.66,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-26",
+        "sales": 831.48,
+        "out": 0.0,
+        "net": 831.48,
+        "close": 1687.14,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-27",
+        "sales": 893.0,
+        "out": 1178.8,
+        "net": -285.8,
+        "close": 1401.34,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-28",
+        "sales": 1170.85,
+        "out": 140.0,
+        "net": 1030.85,
+        "close": 2432.19,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-29",
+        "sales": 1965.36,
+        "out": 0.0,
+        "net": 1965.36,
+        "close": 4397.55,
+        "platform": 0
+      },
+      {
+        "date": "2026-11-30",
+        "sales": 0.0,
+        "out": 2121.0,
+        "net": -2121.0,
+        "close": 2276.55,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-01",
+        "sales": 624.32,
+        "out": 0.0,
+        "net": 624.32,
+        "close": 2900.87,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-02",
+        "sales": 720.02,
+        "out": 1701.0,
+        "net": -980.98,
+        "close": 1919.89,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-03",
+        "sales": 955.91,
+        "out": 100.0,
+        "net": 855.91,
+        "close": 2775.8,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-04",
+        "sales": 817.23,
+        "out": 180.0,
+        "net": 637.23,
+        "close": 3413.03,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-05",
+        "sales": 1562.02,
+        "out": 890.0,
+        "net": 672.02,
+        "close": 4085.05,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-06",
+        "sales": 3337.58,
+        "out": 1899.17,
+        "net": 1438.41,
+        "close": 5523.46,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-07",
+        "sales": 423.77,
+        "out": 1772.0,
+        "net": -1348.23,
+        "close": 4175.23,
+        "platform": 0
+      },
+      {
+        "date": "2026-12-08",
+        "sales": 737.97,
+        "out": 216.0,
+        "net": 521.97,
+        "close": 4697.2,
+        "platform": 0
+      }
+    ]
+  }
+},
+    /* bar + vila = Boutique dos Frios only (R$ 32.724). This is what the R$ 1.000/week plan pays down. */
   debt: { asOf: "2026-11-03", source: "Manager: Lucas, WhatsApp 2026-11-02/03", boutique: 32724, bar: 24325, vila: 8399, loans: 0,
     weekly: 1000, start: "2026-11-10",
     drinks: { name: "Fornecedor de bebidas / Beverage supplier: Jonas Miranda", amount: 1752, store: "both", vila: 450, bar: 1302, range: "Vila about R$ 400 to 500, Barcarena the rest (about R$ 1.252 to 1.352); split approximate (manager: Lucas, 03/11)", terms: "paid weekly; outside the Boutique R$ 32.724. Unknown: does Friday Pix pay down this balance or only weekly purchases?" },
@@ -9781,7 +10130,7 @@ window.PDATA = {
     { k: "sys", store: "both", en: "System fee is due day 10 with rent and products. Amount not given. Stone shows Tuna Pagamentos R$ 279,99 per store around day 10. Probably this.", pt: "A mensalidade do sistema vence dia 10 junto com aluguel e produtos. Valor não informado. A Stone mostra Tuna Pagamentos R$ 279,99 por loja perto do dia 10. Provavelmente é isso." },
     { k: "rent", store: "vila", en: "Landlord: rent part 1 is R$ 750 around the 5th (last paid 05/12). Landlord: rent part 2 is R$ 750 around the 24th (last paid 24/11, next about 24/12). The receiving account changed. Confirm it before the next payment.", pt: "Locador: aluguel parte 1 é R$ 750 por volta do dia 5 (último pago 05/12). Locador: aluguel parte 2 é R$ 750 por volta do dia 24 (último pago 24/11, próximo por volta de 24/12). A conta que recebe mudou. Confirmar antes do próximo pagamento." },
     { k: "boutique", store: "both", en: "Boutique got R$ 19.550 in Oct (Bar 13.900 + Vila 5.650) and the debt is still R$ 32.724. The R$ 1.000/week must be on top of weekly purchases.", pt: "A Boutique recebeu R$ 19.550 em outubro (Bar 13.900 + Vila 5.650) e a dívida segue R$ 32.724. Os R$ 1.000/semana têm que ser além das compras da semana." },
-    { k: "caixa", store: "both", en: "Stone reading 08/12/2026, 08:14 BRT. Barcarena balance R$ 6.220,09. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 12.512,64. Reserva is not activated. Vila balance R$ 4.175,23. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 7.268,27. Vila Reserva is not visible on the current login. Last known R$ 2.043,97. Source: Stone. Customer Pix payers are not listed.", pt: "Leitura Stone de 08/12/2026, 08h14 BRT. Saldo de Barcarena R$ 6.220,09. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 12.512,64. A Reserva não está ativada. Saldo da Vila R$ 4.175,23. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 7.268,27. A Reserva da Vila não aparece no login atual. Último valor conhecido R$ 2.043,97. Fonte: Stone. Quem pagou por Pix não aparece." },
+    { k: "caixa", store: "both", en: "Stone reading 09/12/2026, 07:55 BRT. Barcarena balance R$ 5.751,69. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 12.422,71. Reserva is not activated. Vila balance R$ 4.697,20. Receivables R$ 0,00. Stone sales received over the last 7 days R$ 7.340,26. Vila Reserva is not visible on the current login. Last known R$ 2.043,97. Source: Stone. Customer Pix payers are not listed.", pt: "Leitura Stone de 09/12/2026, 07h55 BRT. Saldo de Barcarena R$ 5.751,69. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 12.422,71. A Reserva não está ativada. Saldo da Vila R$ 4.697,20. Recebíveis R$ 0,00. Vendas Stone recebidas nos últimos 7 dias R$ 7.340,26. A Reserva da Vila não aparece no login atual. Último valor conhecido R$ 2.043,97. Fonte: Stone. Quem pagou por Pix não aparece." },
     { k: "anota", store: "both", en: "Anota Oct sales on the order CSV are R$ 105.800,01 (cancelled excluded). The 03/11 screenshot total was R$ 100.810 because Barcarena was a partial pull (R$ 71.343,51). Stone credited R$ 78.987,35. Gap vs Stone on the order CSV is R$ 26.812,66, card fees plus cash and Pix outside the machine. Gerente: Lucas / Anota: Fabiana, 03/11: little cash vs card/Pix; most 'cash'-tagged orders are really customer Pix; counter staff also log cash as Pix; real cash goes mostly to pay employees, plus purchases/refrigerante. Cash paid out is not tracked.", pt: "Vendas Anota out no CSV de pedidos: R$ 105.800,01 (sem cancelados). O total do print de 03/11 era R$ 100.810 porque Barcarena estava parcial (R$ 71.343,51). Stone creditado R$ 78.987,35. Diferença contra a Stone no CSV: R$ 26.812,66, taxa de cartão mais dinheiro e Pix fora da maquininha. Gerente: Lucas / Anota: Fabiana, 03/11: pouco dinheiro vivo comparado a cartão/Pix; a maioria dos pedidos marcados como dinheiro é Pix do cliente; balcão também lança dinheiro como Pix; o dinheiro vivo vai principalmente para pagar funcionários, além de compras/refrigerante. Saídas em dinheiro não são registradas." }
   ],
   suppliers: [
