@@ -152,8 +152,8 @@
         "recommendedTotalPix": 2319,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 3.044,62 does not cover the restock R$ 2.319,00 plus the R$ 2.000,00 floor (short R$ 1.274,38). Driver: Monday 14/12 owner draw R$ 1.800,00 plus manager pay R$ 1.080,00, rent R$ 900,00 today, and weak sales (09/12 only R$ 500,67).",
-          "pt": "O caixa projetado na manhã de quarta 16/12 de R$ 3.044,62 não cobre a reposição de R$ 2.319,00 mais o piso de R$ 2.000,00 (faltam R$ 1.274,38). Causa: retirada de segunda 14/12 R$ 1.800,00 mais pagamento do gerente R$ 1.080,00, aluguel R$ 900,00 hoje, e vendas fracas (09/12 só R$ 500,67)."
+          "en": "Projected cash Wednesday 16/12 morning is about R$ 4.344,62 after Owner: Troy cut this week's draw to R$ 500,00 (R$ 1.300,00 more than the R$ 1.800,00 cap). After restock R$ 2.319,00 and the R$ 2.000,00 floor, about R$ 25,62 is left. That is forecast noise, so the cash-safe debt payment is R$ 0,00.",
+          "pt": "O caixa projetado na manhã de quarta 16/12 fica em cerca de R$ 4.344,62 depois que Owner: Troy limitou a retirada desta semana a R$ 500,00 (R$ 1.300,00 a mais que o limite de R$ 1.800,00). Depois da reposição de R$ 2.319,00 e do piso de R$ 2.000,00, sobram cerca de R$ 25,62. Isso é ruído da previsão, então o pagamento seguro da dívida é R$ 0,00."
         }
       },
       "debtRemaining": 19280,
