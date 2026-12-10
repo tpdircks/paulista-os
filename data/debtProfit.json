@@ -31,25 +31,27 @@
             "stoneVerified": true
           },
           {
-            "date": "2026-12-09",
-            "amount": 0,
-            "pixAmount": 2319,
-            "estimated": true,
-            "source": "Stone 10/12",
+            "date": "2026-12-02",
+            "amount": 1253,
+            "source": "Supplier statement via Manager: Lucas, 09/12",
             "note": {
-              "en": "Stone confirms R$ 2.319,00 to Supplier: Boutique dos Frios on 09/12. Treated as restock only, debt portion R$ 0,00, estimated until Manager: Lucas confirms. Debt estimate stays R$ 19.775,00.",
-              "pt": "A Stone confirma R$ 2.319,00 para Fornecedor: Boutique dos Frios em 09/12. Tratado como só reposição, parte da dívida R$ 0,00, estimado até o Gerente: Lucas confirmar. A estimativa da dívida segue R$ 19.775,00."
+              "en": "Supplier statement via Manager: Lucas, 09/12. Week of 02/12: received R$ 2.247,00, prior debt R$ 20.956,00, paid R$ 3.500,00, current debt R$ 19.703,00. Debt portion R$ 1.253,00.",
+              "pt": "Extrato do fornecedor via Gerente: Lucas, 09/12. Semana de 02/12: recebido R$ 2.247,00, dívida anterior R$ 20.956,00, pagos R$ 3.500,00, dívida atual R$ 19.703,00. Parte da dívida R$ 1.253,00."
+            }
+          },
+          {
+            "date": "2026-12-09",
+            "amount": 423,
+            "source": "Manager: Lucas, Lideres, 09/12",
+            "note": {
+              "en": "Manager: Lucas, Lideres, 09/12. Previous debt R$ 19.703,00, delivered today R$ 1.869,00, paid today R$ 2.319,00. Our arithmetic gives R$ 19.253,00. Lucas's figure is R$ 19.280,00. R$ 27 diferença a conferir com Lucas. Official balance used: R$ 19.280,00.",
+              "pt": "Gerente: Lucas, Lideres, 09/12. Dívida anterior R$ 19.703,00, entregue hoje R$ 1.869,00, pago hoje R$ 2.319,00. Nossa conta dá R$ 19.253,00. O valor do Lucas é R$ 19.280,00. R$ 27 diferença a conferir com Lucas. Saldo oficial: R$ 19.280,00."
             }
           }
         ],
-        "estimate": {
-          "best": 19775.0,
-          "low": 17456.0,
-          "high": 20956.0,
-          "basis": {
-            "en": "Best estimate assumes the 02/12 R$ 3.500,00 had the same restock as 25/11 (R$ 2.319,00), so R$ 1.181,00 went to old debt. Low end: the whole R$ 3.500,00 was debt paydown. High end: it was all restock. If restock was the OS median R$ 2.800,00, debt is R$ 20.256,00.",
-            "pt": "A melhor estimativa assume que o pagamento de 02/12 de R$ 3.500,00 teve a mesma reposição de 25/11 (R$ 2.319,00), então R$ 1.181,00 abateram a dívida antiga. Ponta baixa: todo o R$ 3.500,00 abateu a dívida. Ponta alta: foi tudo reposição. Se a reposição foi a mediana do OS de R$ 2.800,00, a dívida é R$ 20.256,00."
-          }
+        "confirmedLabel": {
+          "en": "Manager: Lucas, Lideres, 09/12",
+          "pt": "Gerente: Lucas, Lideres, 09/12"
         }
       },
       "rule": {
@@ -63,132 +65,127 @@
       "plan": [
         {
           "date": "2026-12-16",
-          "extra": 0.0,
-          "debtAfter": 19775.0
+          "extra": 793.34,
+          "debtAfter": 18486.66
         },
         {
           "date": "2026-12-23",
           "extra": 793.34,
-          "debtAfter": 18981.66
+          "debtAfter": 17693.32
         },
         {
           "date": "2026-12-30",
           "extra": 793.34,
-          "debtAfter": 18188.32
+          "debtAfter": 16899.98
         },
         {
           "date": "2027-01-06",
           "extra": 793.34,
-          "debtAfter": 17394.98
+          "debtAfter": 16106.64
         },
         {
           "date": "2027-01-13",
           "extra": 793.34,
-          "debtAfter": 16601.64
+          "debtAfter": 15313.3
         },
         {
           "date": "2027-01-20",
           "extra": 793.34,
-          "debtAfter": 15808.3
+          "debtAfter": 14519.96
         },
         {
           "date": "2027-01-27",
           "extra": 793.34,
-          "debtAfter": 15014.96
+          "debtAfter": 13726.62
         },
         {
           "date": "2027-02-03",
           "extra": 793.34,
-          "debtAfter": 14221.62
+          "debtAfter": 12933.28
         },
         {
           "date": "2027-02-10",
           "extra": 793.34,
-          "debtAfter": 13428.28
+          "debtAfter": 12139.94
         },
         {
           "date": "2027-02-17",
           "extra": 793.34,
-          "debtAfter": 12634.94
+          "debtAfter": 11346.6
         },
         {
           "date": "2027-02-24",
           "extra": 793.34,
-          "debtAfter": 11841.6
+          "debtAfter": 10553.26
         },
         {
           "date": "2027-03-03",
           "extra": 793.34,
-          "debtAfter": 11048.26
+          "debtAfter": 9759.92
         },
         {
           "date": "2027-03-10",
           "extra": 793.34,
-          "debtAfter": 10254.92
+          "debtAfter": 8966.58
         },
         {
           "date": "2027-03-17",
           "extra": 793.34,
-          "debtAfter": 9461.58
+          "debtAfter": 8173.24
         },
         {
           "date": "2027-03-24",
           "extra": 793.34,
-          "debtAfter": 8668.24
+          "debtAfter": 7379.9
         },
         {
           "date": "2027-03-31",
           "extra": 793.34,
-          "debtAfter": 7874.9
+          "debtAfter": 6586.56
         },
         {
           "date": "2027-04-07",
           "extra": 793.34,
-          "debtAfter": 7081.56
+          "debtAfter": 5793.22
         },
         {
           "date": "2027-04-14",
           "extra": 793.34,
-          "debtAfter": 6288.22
+          "debtAfter": 4999.88
         },
         {
           "date": "2027-04-21",
           "extra": 793.34,
-          "debtAfter": 5494.88
+          "debtAfter": 4206.54
         },
         {
           "date": "2027-04-28",
           "extra": 793.34,
-          "debtAfter": 4701.54
+          "debtAfter": 3413.2
         },
         {
           "date": "2027-05-05",
           "extra": 793.34,
-          "debtAfter": 3908.2
+          "debtAfter": 2619.86
         },
         {
           "date": "2027-05-12",
           "extra": 793.34,
-          "debtAfter": 3114.86
+          "debtAfter": 1826.52
         },
         {
           "date": "2027-05-19",
           "extra": 793.34,
-          "debtAfter": 2321.52
+          "debtAfter": 1033.18
         },
         {
           "date": "2027-05-26",
           "extra": 793.34,
-          "debtAfter": 1528.18
+          "debtAfter": 239.84
         },
         {
           "date": "2027-06-02",
-          "extra": 793.34,
-          "debtAfter": 734.84
-        },
-        {
-          "date": "2027-06-09",
-          "extra": 734.84,
+          "extra": 239.84,
           "debtAfter": 0.0
         }
       ],
@@ -683,8 +680,8 @@
           "date": "2026-12-10",
           "severity": "warn",
           "text": {
-            "en": "Stone 10/12 about 07:55 Belém: balance R$ 2.187,54, receivables R$ 0,00, 7-day sales R$ 11.533,92. 09/12 Boutique Pix R$ 2.319,00 (R$ 0,00 debt, estimated). Debt now R$ 19.775,00. Next Wednesday 16/12 max safe debt payment R$ 0,00 (projected); planned Pix R$ 2.319,00.",
-            "pt": "Stone 10/12 por volta de 07h55 Belém: saldo R$ 2.187,54, recebíveis R$ 0,00, vendas 7 dias R$ 11.533,92. Pix da Boutique de 09/12 R$ 2.319,00 (R$ 0,00 de dívida, estimado). Dívida agora R$ 19.775,00. Próxima quarta 16/12 pagamento máximo seguro R$ 0,00 (projetado); Pix planejado R$ 2.319,00."
+            "en": "Stone 10/12 about 07:55 Belém: balance R$ 2.187,54, receivables R$ 0,00, 7-day sales R$ 11.533,92. 09/12 Boutique Pix R$ 2.319,00 is confirmed by Manager: Lucas. Official debt R$ 19.280,00 (R$ 27 diferença a conferir com Lucas). Next Wednesday 16/12 cash-safe debt payment R$ 0,00; payoff pace is R$ 793,34 a week.",
+            "pt": "Stone 10/12 por volta de 07h55 Belém: saldo R$ 2.187,54, recebíveis R$ 0,00, vendas 7 dias R$ 11.533,92. Pix da Boutique de 09/12 R$ 2.319,00 confirmado pelo Gerente: Lucas. Dívida oficial R$ 19.280,00 (R$ 27 diferença a conferir com Lucas). Próxima quarta 16/12 pagamento seguro pelo caixa R$ 0,00; ritmo de quitação R$ 793,34 por semana."
           }
         },
         {
@@ -855,152 +852,145 @@
           },
           "approvedBy": "Owner: Troy",
           "approvedOn": "2026-12-08",
-          "thisWeekDebtPayment": 0.0,
+          "thisWeekDebtPayment": 793.34,
           "thisWeekMaxSafeExact": 0.0,
           "thisWeekTotalBoutiquePix": 2319.0,
           "thisWeekDate": "2026-12-16",
           "weeklyExtra": 793.34,
-          "weeklyRestockAssumed": 2319.0,
+          "weeklyRestockAssumed": 2319,
           "totalWeeklyBoutiquePix": 3112.34,
           "startDate": "2026-12-16",
-          "payoffDate": "2027-06-09",
+          "payoffDate": "2027-06-02",
           "weeks": 25,
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 0.0,
-              "debtAfter": 19775.0
+              "extra": 793.34,
+              "debtAfter": 18486.66
             },
             {
               "date": "2026-12-23",
               "extra": 793.34,
-              "debtAfter": 18981.66
+              "debtAfter": 17693.32
             },
             {
               "date": "2026-12-30",
               "extra": 793.34,
-              "debtAfter": 18188.32
+              "debtAfter": 16899.98
             },
             {
               "date": "2027-01-06",
               "extra": 793.34,
-              "debtAfter": 17394.98
+              "debtAfter": 16106.64
             },
             {
               "date": "2027-01-13",
               "extra": 793.34,
-              "debtAfter": 16601.64
+              "debtAfter": 15313.3
             },
             {
               "date": "2027-01-20",
               "extra": 793.34,
-              "debtAfter": 15808.3
+              "debtAfter": 14519.96
             },
             {
               "date": "2027-01-27",
               "extra": 793.34,
-              "debtAfter": 15014.96
+              "debtAfter": 13726.62
             },
             {
               "date": "2027-02-03",
               "extra": 793.34,
-              "debtAfter": 14221.62
+              "debtAfter": 12933.28
             },
             {
               "date": "2027-02-10",
               "extra": 793.34,
-              "debtAfter": 13428.28
+              "debtAfter": 12139.94
             },
             {
               "date": "2027-02-17",
               "extra": 793.34,
-              "debtAfter": 12634.94
+              "debtAfter": 11346.6
             },
             {
               "date": "2027-02-24",
               "extra": 793.34,
-              "debtAfter": 11841.6
+              "debtAfter": 10553.26
             },
             {
               "date": "2027-03-03",
               "extra": 793.34,
-              "debtAfter": 11048.26
+              "debtAfter": 9759.92
             },
             {
               "date": "2027-03-10",
               "extra": 793.34,
-              "debtAfter": 10254.92
+              "debtAfter": 8966.58
             },
             {
               "date": "2027-03-17",
               "extra": 793.34,
-              "debtAfter": 9461.58
+              "debtAfter": 8173.24
             },
             {
               "date": "2027-03-24",
               "extra": 793.34,
-              "debtAfter": 8668.24
+              "debtAfter": 7379.9
             },
             {
               "date": "2027-03-31",
               "extra": 793.34,
-              "debtAfter": 7874.9
+              "debtAfter": 6586.56
             },
             {
               "date": "2027-04-07",
               "extra": 793.34,
-              "debtAfter": 7081.56
+              "debtAfter": 5793.22
             },
             {
               "date": "2027-04-14",
               "extra": 793.34,
-              "debtAfter": 6288.22
+              "debtAfter": 4999.88
             },
             {
               "date": "2027-04-21",
               "extra": 793.34,
-              "debtAfter": 5494.88
+              "debtAfter": 4206.54
             },
             {
               "date": "2027-04-28",
               "extra": 793.34,
-              "debtAfter": 4701.54
+              "debtAfter": 3413.2
             },
             {
               "date": "2027-05-05",
               "extra": 793.34,
-              "debtAfter": 3908.2
+              "debtAfter": 2619.86
             },
             {
               "date": "2027-05-12",
               "extra": 793.34,
-              "debtAfter": 3114.86
+              "debtAfter": 1826.52
             },
             {
               "date": "2027-05-19",
               "extra": 793.34,
-              "debtAfter": 2321.52
+              "debtAfter": 1033.18
             },
             {
               "date": "2027-05-26",
               "extra": 793.34,
-              "debtAfter": 1528.18
+              "debtAfter": 239.84
             },
             {
               "date": "2027-06-02",
-              "extra": 793.34,
-              "debtAfter": 734.84
-            },
-            {
-              "date": "2027-06-09",
-              "extra": 734.84,
+              "extra": 239.84,
               "debtAfter": 0.0
             }
           ],
           "sensitivity": {
-            "17456": "2027-05-26",
-            "19775": "2027-06-09",
-            "20956": "2027-06-23"
+            "19280": "2027-06-02"
           },
           "conservative": {
             "basis": {
@@ -1123,10 +1113,10 @@
             "pt": "Reposição recebida informada pelo Gerente: Lucas em 25/11 (R$ 2.319,00 Barcarena, R$ 627,00 Vila). Usada de novo porque 02/12 não tem divisão. A mediana do OS seria R$ 2.800,00 e R$ 1.100,00."
           },
           "ownerDrawsBefore16Dec": 1800.0,
-          "debtEstimate": 19775.0,
+          "debtEstimate": 19280.0,
           "debtRange": [
-            17456.0,
-            20956.0
+            19280.0,
+            19280.0
           ]
         },
         "breakdown": [
@@ -1394,13 +1384,13 @@
           "en": "Projected cash Wednesday 16/12 morning R$ 3.044,62 does not cover the restock R$ 2.319,00 plus the R$ 2.000,00 floor (short R$ 1.274,38). Driver: Monday 14/12 owner draw R$ 1.800,00 plus manager pay R$ 1.080,00, rent R$ 900,00 today, and weak sales (09/12 only R$ 500,67).",
           "pt": "O caixa projetado na manhã de quarta 16/12 de R$ 3.044,62 não cobre a reposição de R$ 2.319,00 mais o piso de R$ 2.000,00 (faltam R$ 1.274,38). Causa: retirada de segunda 14/12 R$ 1.800,00 mais pagamento do gerente R$ 1.080,00, aluguel R$ 900,00 hoje, e vendas fracas (09/12 só R$ 500,67)."
         },
-        "maxSafeDebtPayment": 0.0,
+        "maxSafeDebtPayment": 0,
         "recommendedDebtPix": 0.0,
-        "restockPix": 2319.0,
+        "restockPix": 2319,
         "recommendedTotalPix": 2319.0,
         "recommendedNote": {
-          "en": "Plan for Wednesday 16/12: pay R$ 2.319,00 to Boutique: R$ 2.319,00 restock only, R$ 0,00 on the old debt. Even the restock alone is projected to leave about R$ 725,62, under the R$ 2.000,00 floor. Recheck each morning; if sales recover or the owner draw is lower, room may open.",
-          "pt": "Plano para quarta 16/12: pagar R$ 2.319,00 para a Boutique: R$ 2.319,00 de reposição apenas, R$ 0,00 da dívida antiga. Só a reposição já deixaria cerca de R$ 725,62, abaixo do piso de R$ 2.000,00. Reavaliar toda manhã; se as vendas melhorarem ou a retirada for menor, pode abrir espaço."
+          "en": "Payoff pace for Wednesday 16/12 is R$ 793,34 of debt plus R$ 2.319,00 restock. Projected cash that morning does not cover a debt payment after the restock and the R$ 2.000 floor (short R$ 1.274,38), so the cash-safe Pix is R$ 2.319,00 restock and R$ 0,00 debt. Official debt is R$ 19.280,00. Recheck on the morning of 16/12.",
+          "pt": "O ritmo de quitação para quarta 16/12 é R$ 793,34 de dívida mais R$ 2.319,00 de reposição. O caixa projetado nessa manhã não cobre pagamento de dívida depois da reposição e do piso de R$ 2.000 (faltam R$ 1.274,38), então o Pix seguro pelo caixa é R$ 2.319,00 de reposição e R$ 0,00 de dívida. Dívida oficial R$ 19.280,00. Conferir na manhã de 16/12."
         },
         "alternatives": {
           "maxDebtWithPreRentFloor": 0.0,
@@ -1559,151 +1549,144 @@
         },
         "payoff": {
           "startDate": "2026-12-16",
-          "debtEstimate": 19775.0,
+          "debtEstimate": 19280.0,
           "debtRange": [
-            17456.0,
-            20956.0
+            19280.0,
+            19280.0
           ],
-          "firstPayment": 0,
+          "firstPayment": 793.34,
           "weeklyCapacity4WeekAverage": 793.34,
           "weeks": 25,
-          "payoffDate": "2027-06-09",
+          "payoffDate": "2027-06-02",
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 0.0,
-              "debtAfter": 19775.0
+              "extra": 793.34,
+              "debtAfter": 18486.66
             },
             {
               "date": "2026-12-23",
               "extra": 793.34,
-              "debtAfter": 18981.66
+              "debtAfter": 17693.32
             },
             {
               "date": "2026-12-30",
               "extra": 793.34,
-              "debtAfter": 18188.32
+              "debtAfter": 16899.98
             },
             {
               "date": "2027-01-06",
               "extra": 793.34,
-              "debtAfter": 17394.98
+              "debtAfter": 16106.64
             },
             {
               "date": "2027-01-13",
               "extra": 793.34,
-              "debtAfter": 16601.64
+              "debtAfter": 15313.3
             },
             {
               "date": "2027-01-20",
               "extra": 793.34,
-              "debtAfter": 15808.3
+              "debtAfter": 14519.96
             },
             {
               "date": "2027-01-27",
               "extra": 793.34,
-              "debtAfter": 15014.96
+              "debtAfter": 13726.62
             },
             {
               "date": "2027-02-03",
               "extra": 793.34,
-              "debtAfter": 14221.62
+              "debtAfter": 12933.28
             },
             {
               "date": "2027-02-10",
               "extra": 793.34,
-              "debtAfter": 13428.28
+              "debtAfter": 12139.94
             },
             {
               "date": "2027-02-17",
               "extra": 793.34,
-              "debtAfter": 12634.94
+              "debtAfter": 11346.6
             },
             {
               "date": "2027-02-24",
               "extra": 793.34,
-              "debtAfter": 11841.6
+              "debtAfter": 10553.26
             },
             {
               "date": "2027-03-03",
               "extra": 793.34,
-              "debtAfter": 11048.26
+              "debtAfter": 9759.92
             },
             {
               "date": "2027-03-10",
               "extra": 793.34,
-              "debtAfter": 10254.92
+              "debtAfter": 8966.58
             },
             {
               "date": "2027-03-17",
               "extra": 793.34,
-              "debtAfter": 9461.58
+              "debtAfter": 8173.24
             },
             {
               "date": "2027-03-24",
               "extra": 793.34,
-              "debtAfter": 8668.24
+              "debtAfter": 7379.9
             },
             {
               "date": "2027-03-31",
               "extra": 793.34,
-              "debtAfter": 7874.9
+              "debtAfter": 6586.56
             },
             {
               "date": "2027-04-07",
               "extra": 793.34,
-              "debtAfter": 7081.56
+              "debtAfter": 5793.22
             },
             {
               "date": "2027-04-14",
               "extra": 793.34,
-              "debtAfter": 6288.22
+              "debtAfter": 4999.88
             },
             {
               "date": "2027-04-21",
               "extra": 793.34,
-              "debtAfter": 5494.88
+              "debtAfter": 4206.54
             },
             {
               "date": "2027-04-28",
               "extra": 793.34,
-              "debtAfter": 4701.54
+              "debtAfter": 3413.2
             },
             {
               "date": "2027-05-05",
               "extra": 793.34,
-              "debtAfter": 3908.2
+              "debtAfter": 2619.86
             },
             {
               "date": "2027-05-12",
               "extra": 793.34,
-              "debtAfter": 3114.86
+              "debtAfter": 1826.52
             },
             {
               "date": "2027-05-19",
               "extra": 793.34,
-              "debtAfter": 2321.52
+              "debtAfter": 1033.18
             },
             {
               "date": "2027-05-26",
               "extra": 793.34,
-              "debtAfter": 1528.18
+              "debtAfter": 239.84
             },
             {
               "date": "2027-06-02",
-              "extra": 793.34,
-              "debtAfter": 734.84
-            },
-            {
-              "date": "2027-06-09",
-              "extra": 734.84,
+              "extra": 239.84,
               "debtAfter": 0.0
             }
           ],
           "sensitivityByDebt": {
-            "17456": "2027-05-26",
-            "19775": "2027-06-09",
-            "20956": "2027-06-23"
+            "19280": "2027-06-02"
           },
           "conservative": {
             "basis": {
@@ -1718,7 +1701,7 @@
             }
           },
           "twoWeekAverageCapacity": 1109.38,
-          "payoffAtTwoWeekCapacity": "2027-04-21",
+          "payoffAtTwoWeekCapacity": "2027-04-14",
           "fourWeeks": [
             {
               "week": "10/11-16/11",
@@ -2765,25 +2748,36 @@
             "stoneVerified": true
           },
           {
-            "date": "2026-12-09",
-            "amount": 2570,
-            "pixAmount": 3197,
-            "estimated": true,
-            "source": "Stone 10/12",
+            "date": "2026-12-02",
+            "amount": 620,
+            "source": "Supplier statement via Manager: Lucas, 09/12",
             "note": {
-              "en": "Stone confirms R$ 3.197,00 to Supplier: Boutique dos Frios LTDA on 09/12. Split estimated until Manager: Lucas confirms: R$ 627,00 restock + R$ 2.570,00 debt. Estimate moves from R$ 6.248,00 to R$ 3.678,00 (range R$ 3.051,00 to R$ 4.451,00).",
-              "pt": "A Stone confirma R$ 3.197,00 para Fornecedor: Boutique dos Frios LTDA em 09/12. Divisão estimada até o Gerente: Lucas confirmar: R$ 627,00 reposição + R$ 2.570,00 dívida. A estimativa vai de R$ 6.248,00 para R$ 3.678,00 (faixa R$ 3.051,00 a R$ 4.451,00)."
+              "en": "Supplier statement via Manager: Lucas, 09/12. Week of 02/12: received R$ 780,00, prior debt R$ 6.721,00, paid R$ 1.400,00. Debt portion R$ 620,00.",
+              "pt": "Extrato do fornecedor via Gerente: Lucas, 09/12. Semana de 02/12: recebido R$ 780,00, dívida anterior R$ 6.721,00, pagos R$ 1.400,00. Parte da dívida R$ 620,00."
+            }
+          },
+          {
+            "date": "2026-12-02",
+            "amount": 300,
+            "source": "Supplier statement via Manager: Lucas, 09/12",
+            "note": {
+              "en": "The statement's prior debt is R$ 6.721,00, R$ 300,00 below the Stone-based R$ 7.021,00 after 25/11. Booked so the balance matches the statement. Not a new Pix.",
+              "pt": "A dívida anterior do extrato é R$ 6.721,00, R$ 300,00 abaixo do saldo pela Stone de R$ 7.021,00 depois de 25/11. Lançado para o saldo bater com o extrato. Não é um Pix novo."
+            }
+          },
+          {
+            "date": "2026-12-09",
+            "amount": 2586,
+            "source": "Manager: Lucas, Lideres, 09/12",
+            "note": {
+              "en": "Manager: Lucas, Lideres, 09/12. Previous debt R$ 6.101,00, paid today R$ 3.197,00, current debt R$ 3.515,00. Delivered today R$ 611,00, so the debt portion is R$ 2.586,00.",
+              "pt": "Gerente: Lucas, Lideres, 09/12. Dívida anterior R$ 6.101,00, pago hoje R$ 3.197,00, dívida atual R$ 3.515,00. Entregue hoje R$ 611,00, então a parte da dívida é R$ 2.586,00."
             }
           }
         ],
-        "estimate": {
-          "best": 3678.0,
-          "low": 3051.0,
-          "high": 4451.0,
-          "basis": {
-            "en": "Starts from R$ 7.021,00 after 25/11 (Stone R$ 700,00, not the R$ 1.000,00 Lucas reported). Best estimate assumes the 02/12 R$ 1.400,00 went to the same Boutique and had the same restock as 25/11 (R$ 627,00), so R$ 773,00 went to old debt. Low end: all R$ 1.400,00 was debt paydown. High end: all restock, or the different-registration payee is not the Boutique debt holder.",
-            "pt": "Parte de R$ 7.021,00 depois de 25/11 (Stone R$ 700,00, não os R$ 1.000,00 informados pelo Gerente: Lucas). A melhor estimativa assume que o pagamento de 02/12 de R$ 1.400,00 foi para a mesma Boutique e teve a mesma reposição de 25/11 (R$ 627,00), então R$ 773,00 abateram a dívida antiga. Ponta baixa: todo o R$ 1.400,00 abateu a dívida. Ponta alta: tudo reposição, ou o favorecido com cadastro diferente não é o credor da dívida Boutique."
-          }
+        "confirmedLabel": {
+          "en": "Manager: Lucas, Lideres, 09/12",
+          "pt": "Gerente: Lucas, Lideres, 09/12"
         }
       },
       "rule": {
@@ -2797,17 +2791,17 @@
       "plan": [
         {
           "date": "2026-12-16",
-          "extra": 1290,
-          "debtAfter": 2388.0
+          "extra": 1220.04,
+          "debtAfter": 2294.96
         },
         {
           "date": "2026-12-23",
           "extra": 1220.04,
-          "debtAfter": 1167.96
+          "debtAfter": 1074.92
         },
         {
           "date": "2026-12-30",
-          "extra": 1167.96,
+          "extra": 1074.92,
           "debtAfter": 0.0
         }
       ],
@@ -3209,8 +3203,8 @@
           "date": "2026-12-10",
           "severity": "warn",
           "text": {
-            "en": "Stone 10/12 about 07:55 Belém: balance R$ 1.246,02, receivables R$ 0,00, 7-day sales R$ 7.015,35. 09/12 Boutique Pix R$ 3.197,00 (R$ 2.570,00 debt, estimated). Debt now R$ 3.678,00. Next Wednesday 16/12 max safe debt payment R$ 1.299,31 (projected); planned Pix R$ 1.917,00.",
-            "pt": "Stone 10/12 por volta de 07h55 Belém: saldo R$ 1.246,02, recebíveis R$ 0,00, vendas 7 dias R$ 7.015,35. Pix da Boutique de 09/12 R$ 3.197,00 (R$ 2.570,00 de dívida, estimado). Dívida agora R$ 3.678,00. Próxima quarta 16/12 pagamento máximo seguro R$ 1.299,31 (projetado); Pix planejado R$ 1.917,00."
+            "en": "Stone 10/12 about 07:55 Belém: balance R$ 1.246,02, receivables R$ 0,00, 7-day sales R$ 7.015,35. 09/12 Boutique Pix R$ 3.197,00 is confirmed by Manager: Lucas. Current debt R$ 3.515,00. Next Wednesday 16/12 payoff pace is R$ 1.220,04 debt plus R$ 627,00 restock, Pix R$ 1.847,04.",
+            "pt": "Stone 10/12 por volta de 07h55 Belém: saldo R$ 1.246,02, recebíveis R$ 0,00, vendas 7 dias R$ 7.015,35. Pix da Boutique de 09/12 R$ 3.197,00 confirmado pelo Gerente: Lucas. Dívida atual R$ 3.515,00. Próxima quarta 16/12 no ritmo de quitação: R$ 1.220,04 de dívida mais R$ 627,00 de reposição, Pix R$ 1.847,04."
           }
         },
         {
@@ -3349,12 +3343,12 @@
           },
           "approvedBy": "Owner: Troy",
           "approvedOn": "2026-12-08",
-          "thisWeekDebtPayment": 1290.0,
+          "thisWeekDebtPayment": 1220.04,
           "thisWeekMaxSafeExact": 1299.31,
           "thisWeekTotalBoutiquePix": 1917.0,
           "thisWeekDate": "2026-12-16",
           "weeklyExtra": 1220.04,
-          "weeklyRestockAssumed": 627.0,
+          "weeklyRestockAssumed": 627,
           "totalWeeklyBoutiquePix": 1847.04,
           "startDate": "2026-12-16",
           "payoffDate": "2026-12-30",
@@ -3362,24 +3356,22 @@
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 1290,
-              "debtAfter": 2388.0
+              "extra": 1220.04,
+              "debtAfter": 2294.96
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 1167.96
+              "debtAfter": 1074.92
             },
             {
               "date": "2026-12-30",
-              "extra": 1167.96,
+              "extra": 1074.92,
               "debtAfter": 0.0
             }
           ],
           "sensitivity": {
-            "3051": "2026-12-30",
-            "3678": "2026-12-30",
-            "4451": "2027-01-06"
+            "3515": "2026-12-30"
           },
           "conservative": {
             "basis": {
@@ -3387,7 +3379,7 @@
               "pt": "Igual, com vendas 10% menores em toda semana"
             },
             "weeklyCapacity": 643.07,
-            "payoffDate": "2027-01-13",
+            "payoffDate": "2027-01-20",
             "note": null
           },
           "note": {
@@ -3484,10 +3476,10 @@
             "pt": "Reposição recebida informada pelo Gerente: Lucas em 25/11 (R$ 2.319,00 Barcarena, R$ 627,00 Vila). Usada de novo porque 02/12 não tem divisão. A mediana do OS seria R$ 2.800,00 e R$ 1.100,00."
           },
           "ownerDrawsBefore16Dec": 0.0,
-          "debtEstimate": 3678.0,
+          "debtEstimate": 3515.0,
           "debtRange": [
-            3051.0,
-            4451.0
+            3515.0,
+            3515.0
           ]
         },
         "breakdown": [
@@ -3745,12 +3737,12 @@
           "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.926,31 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 1.299,31."
         },
         "maxSafeDebtPayment": 1299.31,
-        "recommendedDebtPix": 1290.0,
-        "restockPix": 627.0,
-        "recommendedTotalPix": 1917.0,
+        "recommendedDebtPix": 1220.04,
+        "restockPix": 627,
+        "recommendedTotalPix": 1847.04,
         "recommendedNote": {
-          "en": "Plan for Wednesday 16/12: pay R$ 1.917,00 to Boutique: R$ 627,00 restock plus R$ 1.290,00 on the old debt (rounded down to R$ 10,00). Projection only; recompute on the morning of 16/12 with the real balance.",
-          "pt": "Plano para quarta 16/12: pagar R$ 1.917,00 para a Boutique: R$ 627,00 de reposição mais R$ 1.290,00 da dívida antiga (arredondado para baixo em R$ 10,00). Só projeção; recalcular na manhã de 16/12 com o saldo real."
+          "en": "Payoff pace for Wednesday 16/12 is R$ 1.220,04 of debt plus R$ 627,00 restock, Pix R$ 1.847,04. That debt payment is inside the projected cash room of R$ 1.299,31. Official debt is R$ 3.515,00. Projection only; recheck on the morning of 16/12.",
+          "pt": "O ritmo de quitação para quarta 16/12 é R$ 1.220,04 de dívida mais R$ 627,00 de reposição, Pix R$ 1.847,04. Esse pagamento de dívida cabe no caixa projetado de R$ 1.299,31. Dívida oficial R$ 3.515,00. Só projeção; conferir na manhã de 16/12."
         },
         "alternatives": {
           "maxDebtWithPreRentFloor": 799.31,
@@ -3777,36 +3769,34 @@
         },
         "payoff": {
           "startDate": "2026-12-16",
-          "debtEstimate": 3678.0,
+          "debtEstimate": 3515.0,
           "debtRange": [
-            3051.0,
-            4451.0
+            3515.0,
+            3515.0
           ],
-          "firstPayment": 1290,
+          "firstPayment": 1220.04,
           "weeklyCapacity4WeekAverage": 1220.04,
           "weeks": 3,
           "payoffDate": "2026-12-30",
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 1290,
-              "debtAfter": 2388.0
+              "extra": 1220.04,
+              "debtAfter": 2294.96
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 1167.96
+              "debtAfter": 1074.92
             },
             {
               "date": "2026-12-30",
-              "extra": 1167.96,
+              "extra": 1074.92,
               "debtAfter": 0.0
             }
           ],
           "sensitivityByDebt": {
-            "3051": "2026-12-30",
-            "3678": "2026-12-30",
-            "4451": "2027-01-06"
+            "3515": "2026-12-30"
           },
           "conservative": {
             "basis": {
@@ -3814,11 +3804,11 @@
               "pt": "Igual, com vendas 10% menores em toda semana"
             },
             "weeklyCapacity": 643.07,
-            "payoffDate": "2027-01-13",
+            "payoffDate": "2027-01-20",
             "note": null
           },
           "twoWeekAverageCapacity": 1920.61,
-          "payoffAtTwoWeekCapacity": "2026-12-30",
+          "payoffAtTwoWeekCapacity": "2026-12-23",
           "fourWeeks": [
             {
               "week": "10/11-16/11",
@@ -3900,8 +3890,8 @@
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Paid 09/12 15:28: R$ 3.197,00 to Boutique dos Frios LTDA (the second registration, same as 02/12). Matches the recommended R$ 627,00 restock plus R$ 2.570,00 debt; split estimated until Manager: Lucas confirms.",
-            "pt": "Pago em 09/12 15h28: R$ 3.197,00 para Boutique dos Frios LTDA (o segundo cadastro, igual a 02/12). Bate com a reposição recomendada de R$ 627,00 mais R$ 2.570,00 de dívida; divisão estimada até o Gerente: Lucas confirmar."
+            "en": "Paid 09/12 15:28: R$ 3.197,00. Manager: Lucas, Lideres: previous debt R$ 6.101,00, current debt R$ 3.515,00.",
+            "pt": "Pago em 09/12 15h28: R$ 3.197,00. Gerente: Lucas, Lideres: dívida anterior R$ 6.101,00, dívida atual R$ 3.515,00."
           },
           "last28DaysTotal": 6480.0,
           "avgPerWeek28Days": 1620.0
