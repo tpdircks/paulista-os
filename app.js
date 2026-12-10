@@ -756,6 +756,7 @@
     const yOther = dpNum(row.yesterdayNonSalesIn);
     const since = row.sinceLastPull && typeof row.sinceLastPull === "object" ? row.sinceLastPull : null;
     const wed = row.thisWednesday && typeof row.thisWednesday === "object" ? row.thisWednesday : null;
+    const wedLabel = wed && wed.projected ? t("morning_wed_projected") : t("morning_wed");
     const wedTotal = wed ? dpNum(wed.recommendedTotalPix) : null;
     const wedSplit = wed && dpNum(wed.restockPix) != null && dpNum(wed.recommendedDebtPix) != null ? dpMoney(wed.restockPix) + " + " + dpMoney(wed.recommendedDebtPix) : "";
     const sinceOuts = since ? dpList(since.outflows).map((item) => {
@@ -782,7 +783,7 @@
         ${yOther ? kpi(t("morning_nonsales"), dpMoney(yOther), esc(when)) : ""}
         ${kpi(t("morning_due"), due7 == null ? esc(t("dp_na")) : dpMoney(due7), bank == null ? "" : esc(t("morning_vs")) + " " + dpMoney(bank))}
         ${kpi(t("morning_debt"), debtLeft == null ? esc(t("dp_na")) : dpMoney(debtLeft))}
-        ${wedTotal != null ? kpi(t("morning_wed"), dpMoney(wedTotal), esc(wedSplit)) : kpi(record != null ? t("dp_approved") : t("morning_extra"), suggested == null ? esc(t("dp_na")) : dpMoney(suggested), esc(record != null ? fill(t(store && store.restockBasis === "cap" ? "dp_approved_cap" : "dp_approved_restock"), { date: projected.payDate ? fmtStartLong(projected.payDate) : "", restock: dpMoney(dpRestockAmt(store)) }) : (projected.payDate ? fmtStartLong(projected.payDate) : "")))}
+        ${wedTotal != null ? kpi(wedLabel, dpMoney(wedTotal), esc(wedSplit)) : kpi(record != null ? t("dp_approved") : t("morning_extra"), suggested == null ? esc(t("dp_na")) : dpMoney(suggested), esc(record != null ? fill(t(store && store.restockBasis === "cap" ? "dp_approved_cap" : "dp_approved_restock"), { date: projected.payDate ? fmtStartLong(projected.payDate) : "", restock: dpMoney(dpRestockAmt(store)) }) : (projected.payDate ? fmtStartLong(projected.payDate) : "")))}
       </div>
       <p class="hint">${esc(t("morning_room"))}</p>
       ${floorLine}${sinceLine}
@@ -956,11 +957,12 @@
     const bind = dpPublic(w.bindingConstraint);
     const floor = `<p class="hint">${esc(dpFloorBits(store))}</p>`;
     const split = restock != null && debtPix != null ? dpMoney(restock) + " + " + dpMoney(debtPix) : "";
+    const wedLabel = w.paymentDate && String(w.asOf || "").slice(0, 10) && w.paymentDate > String(w.asOf).slice(0, 10) ? t("morning_wed_projected") : t("morning_wed");
     const lines = dpLines(w.breakdown);
     const check = dpLines(w.wednesdayMorningCheck && w.wednesdayMorningCheck.lines);
     const checkNote = dpPublic(w.wednesdayMorningCheck && w.wednesdayMorningCheck.note);
     const recNote = dpPublic(w.recommendedNote);
-    return `<h3>${esc(title)}</h3><div class="kpis sm">${kpi(t("morning_wed"), total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_est"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}${recNote ? `<p class="hint">${esc(recNote)}</p>` : ""}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${dpChecks(w)}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3>${checkNote ? `<p class="hint">${esc(checkNote)}</p>` : ""}<ul class="mouts">${check}</ul>` : ""}${dpPayoffText(w.payoff)}${dpOwnerBlock(store)}${dpPlan(w.payoff && w.payoff.plan)}`;
+    return `<h3>${esc(title)}</h3><div class="kpis sm">${kpi(wedLabel, total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_est"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}${recNote ? `<p class="hint">${esc(recNote)}</p>` : ""}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${dpChecks(w)}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3>${checkNote ? `<p class="hint">${esc(checkNote)}</p>` : ""}<ul class="mouts">${check}</ul>` : ""}${dpPayoffText(w.payoff)}${dpOwnerBlock(store)}${dpPlan(w.payoff && w.payoff.plan)}`;
   }
   function dpFloorBits(store) {
     const w = store && store.weeklyPaydown;
