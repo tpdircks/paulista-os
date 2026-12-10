@@ -65,127 +65,127 @@
       "plan": [
         {
           "date": "2026-12-16",
-          "extra": 793.34,
-          "debtAfter": 18486.66
+          "extra": 525,
+          "debtAfter": 18755
         },
         {
           "date": "2026-12-23",
           "extra": 793.34,
-          "debtAfter": 17693.32
+          "debtAfter": 17961.66
         },
         {
           "date": "2026-12-30",
           "extra": 793.34,
-          "debtAfter": 16899.98
+          "debtAfter": 17168.32
         },
         {
           "date": "2027-01-06",
           "extra": 793.34,
-          "debtAfter": 16106.64
+          "debtAfter": 16374.98
         },
         {
           "date": "2027-01-13",
           "extra": 793.34,
-          "debtAfter": 15313.3
+          "debtAfter": 15581.64
         },
         {
           "date": "2027-01-20",
           "extra": 793.34,
-          "debtAfter": 14519.96
+          "debtAfter": 14788.3
         },
         {
           "date": "2027-01-27",
           "extra": 793.34,
-          "debtAfter": 13726.62
+          "debtAfter": 13994.96
         },
         {
           "date": "2027-02-03",
           "extra": 793.34,
-          "debtAfter": 12933.28
+          "debtAfter": 13201.62
         },
         {
           "date": "2027-02-10",
           "extra": 793.34,
-          "debtAfter": 12139.94
+          "debtAfter": 12408.28
         },
         {
           "date": "2027-02-17",
           "extra": 793.34,
-          "debtAfter": 11346.6
+          "debtAfter": 11614.94
         },
         {
           "date": "2027-02-24",
           "extra": 793.34,
-          "debtAfter": 10553.26
+          "debtAfter": 10821.6
         },
         {
           "date": "2027-03-03",
           "extra": 793.34,
-          "debtAfter": 9759.92
+          "debtAfter": 10028.26
         },
         {
           "date": "2027-03-10",
           "extra": 793.34,
-          "debtAfter": 8966.58
+          "debtAfter": 9234.92
         },
         {
           "date": "2027-03-17",
           "extra": 793.34,
-          "debtAfter": 8173.24
+          "debtAfter": 8441.58
         },
         {
           "date": "2027-03-24",
           "extra": 793.34,
-          "debtAfter": 7379.9
+          "debtAfter": 7648.24
         },
         {
           "date": "2027-03-31",
           "extra": 793.34,
-          "debtAfter": 6586.56
+          "debtAfter": 6854.9
         },
         {
           "date": "2027-04-07",
           "extra": 793.34,
-          "debtAfter": 5793.22
+          "debtAfter": 6061.56
         },
         {
           "date": "2027-04-14",
           "extra": 793.34,
-          "debtAfter": 4999.88
+          "debtAfter": 5268.22
         },
         {
           "date": "2027-04-21",
           "extra": 793.34,
-          "debtAfter": 4206.54
+          "debtAfter": 4474.88
         },
         {
           "date": "2027-04-28",
           "extra": 793.34,
-          "debtAfter": 3413.2
+          "debtAfter": 3681.54
         },
         {
           "date": "2027-05-05",
           "extra": 793.34,
-          "debtAfter": 2619.86
+          "debtAfter": 2888.2
         },
         {
           "date": "2027-05-12",
           "extra": 793.34,
-          "debtAfter": 1826.52
+          "debtAfter": 2094.86
         },
         {
           "date": "2027-05-19",
           "extra": 793.34,
-          "debtAfter": 1033.18
+          "debtAfter": 1301.52
         },
         {
           "date": "2027-05-26",
           "extra": 793.34,
-          "debtAfter": 239.84
+          "debtAfter": 508.18
         },
         {
           "date": "2027-06-02",
-          "extra": 239.84,
+          "extra": 508.18,
           "debtAfter": 0.0
         }
       ],
@@ -414,7 +414,7 @@
           "category": "other",
           "cadence": "weekly",
           "dueWeekday": "Monday",
-          "expectedAmount": 500,
+          "expectedAmount": 0,
           "amountRange": [
             1800,
             2800
@@ -423,7 +423,7 @@
           "lastPaidAmount": 1700.0,
           "status": "rule",
           "confidence": "high",
-          "note": "Recurring Monday owner draw, typically R$ 2.000,00 (last was an owner transfer of R$ 1.800,00 on Nov 16 to Proprietária / Owner: Ana Paula Maia Dircks, already paid. That Pix is a transfer, not a separate bill). Some weeks have smaller extra mid-week draws. Weekly totals including extras range R$ 1.800,00 to R$ 2.800,00, median R$ 2.040,00. Discretionary, but regular enough that excluding it would understate cash needs. Owner: Troy reduced this week's draw to R$ 500,00 on Monday 14/12. The R$ 1.800/week cap stays."
+          "note": "Recurring Monday owner draw, typically R$ 2.000,00 (last was an owner transfer of R$ 1.800,00 on Nov 16 to Proprietária / Owner: Ana Paula Maia Dircks, already paid. That Pix is a transfer, not a separate bill). Some weeks have smaller extra mid-week draws. Weekly totals including extras range R$ 1.800,00 to R$ 2.800,00, median R$ 2.040,00. Discretionary, but regular enough that excluding it would understate cash needs. Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. The R$ 1.800/week cap stays for other weeks."
         },
         {
           "id": "bar-beverages",
@@ -688,8 +688,8 @@
           "date": "2026-12-10",
           "severity": "red",
           "text": {
-            "en": "No room for a debt payment next Wednesday 16/12: projected cash that morning R$ 4.344,62 minus restock R$ 2.319,00 minus the R$ 2.000,00 floor is about R$ 25,62, treated as R$ 0,00. Plan is restock only (R$ 2.319,00).",
-            "pt": "Sem espaço para pagar dívida na próxima quarta 16/12: caixa projetado naquela manhã R$ 4.344,62 menos reposição R$ 2.319,00 menos piso de R$ 2.000,00 dá cerca de R$ 25,62, tratado como R$ 0,00. Plano é só a reposição (R$ 2.319,00)."
+            "en": "Wednesday 16/12 has about R$ 525,62 of debt room: projected cash that morning R$ 4.844,62 minus restock R$ 2.319,00 minus the R$ 2.000,00 floor. Shown as R$ 525,00. Cash-safe Pix is R$ 2.319,00 restock plus R$ 525,00 debt, R$ 2.844,00. This depends on sales recovering: 09/12 was the weakest day in 28 days.",
+            "pt": "A quarta 16/12 tem cerca de R$ 525,62 de espaço para a dívida: caixa projetado naquela manhã R$ 4.844,62 menos reposição R$ 2.319,00 menos piso de R$ 2.000,00. Mostrado como R$ 525,00. O Pix seguro pelo caixa é R$ 2.319,00 de reposição mais R$ 525,00 de dívida, R$ 2.844,00. Depende das vendas se recuperarem: 09/12 foi o dia mais fraco em 28 dias."
           }
         },
         {
@@ -776,8 +776,8 @@
           "date": "2026-12-09",
           "severity": "warn",
           "text": {
-            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), plus Manager pay R$ 1.080,00 and Owner draw R$ 500,00 on 14/12 (Owner: Troy reduced this week's draw). Covered by cash plus expected sales, but not by cash this morning above the floor. Energy: Equatorial was paid 09/12, R$ 1.071,32, and Water: Águas de São Francisco was paid 09/12, R$ 138,90 (receipts from Manager: Lucas).",
-            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), mais Gerente R$ 1.080,00 e Retirada R$ 500,00 em 14/12 (Owner: Troy reduziu a retirada desta semana). Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso. Energia: Equatorial foi paga em 09/12, R$ 1.071,32, e Água: Águas de São Francisco foi paga em 09/12, R$ 138,90 (recibos do Gerente: Lucas)."
+            "en": "Bills due in the next 7 days and not paid yet: Landlord: rent part 1 R$ 900,00 (10/12), plus Manager pay R$ 1.080,00 and Owner draw R$ 0,00 on 14/12 (Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt.). Covered by cash plus expected sales, but not by cash this morning above the floor. Energy: Equatorial was paid 09/12, R$ 1.071,32, and Water: Águas de São Francisco was paid 09/12, R$ 138,90 (receipts from Manager: Lucas).",
+            "pt": "Contas dos próximos 7 dias ainda não pagas: Proprietário: aluguel parte 1 R$ 900,00 (10/12), mais Gerente R$ 1.080,00 e Retirada R$ 0,00 em 14/12 (Owner: Troy e Owner: Paula não fazem retirada esta semana para acelerar a dívida.). Coberto pelo caixa mais as vendas esperadas, mas não pelo caixa desta manhã acima do piso. Energia: Equatorial foi paga em 09/12, R$ 1.071,32, e Água: Águas de São Francisco foi paga em 09/12, R$ 138,90 (recibos do Gerente: Lucas)."
           }
         },
         {
@@ -852,140 +852,140 @@
           },
           "approvedBy": "Owner: Troy",
           "approvedOn": "2026-12-08",
-          "thisWeekDebtPayment": 793.34,
+          "thisWeekDebtPayment": 525,
           "thisWeekMaxSafeExact": 0.0,
           "thisWeekTotalBoutiquePix": 2319.0,
           "thisWeekDate": "2026-12-16",
           "weeklyExtra": 793.34,
           "weeklyRestockAssumed": 2319,
-          "totalWeeklyBoutiquePix": 3112.34,
+          "totalWeeklyBoutiquePix": 2844,
           "startDate": "2026-12-16",
           "payoffDate": "2027-06-02",
           "weeks": 25,
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 793.34,
-              "debtAfter": 18486.66
+              "extra": 525,
+              "debtAfter": 18755
             },
             {
               "date": "2026-12-23",
               "extra": 793.34,
-              "debtAfter": 17693.32
+              "debtAfter": 17961.66
             },
             {
               "date": "2026-12-30",
               "extra": 793.34,
-              "debtAfter": 16899.98
+              "debtAfter": 17168.32
             },
             {
               "date": "2027-01-06",
               "extra": 793.34,
-              "debtAfter": 16106.64
+              "debtAfter": 16374.98
             },
             {
               "date": "2027-01-13",
               "extra": 793.34,
-              "debtAfter": 15313.3
+              "debtAfter": 15581.64
             },
             {
               "date": "2027-01-20",
               "extra": 793.34,
-              "debtAfter": 14519.96
+              "debtAfter": 14788.3
             },
             {
               "date": "2027-01-27",
               "extra": 793.34,
-              "debtAfter": 13726.62
+              "debtAfter": 13994.96
             },
             {
               "date": "2027-02-03",
               "extra": 793.34,
-              "debtAfter": 12933.28
+              "debtAfter": 13201.62
             },
             {
               "date": "2027-02-10",
               "extra": 793.34,
-              "debtAfter": 12139.94
+              "debtAfter": 12408.28
             },
             {
               "date": "2027-02-17",
               "extra": 793.34,
-              "debtAfter": 11346.6
+              "debtAfter": 11614.94
             },
             {
               "date": "2027-02-24",
               "extra": 793.34,
-              "debtAfter": 10553.26
+              "debtAfter": 10821.6
             },
             {
               "date": "2027-03-03",
               "extra": 793.34,
-              "debtAfter": 9759.92
+              "debtAfter": 10028.26
             },
             {
               "date": "2027-03-10",
               "extra": 793.34,
-              "debtAfter": 8966.58
+              "debtAfter": 9234.92
             },
             {
               "date": "2027-03-17",
               "extra": 793.34,
-              "debtAfter": 8173.24
+              "debtAfter": 8441.58
             },
             {
               "date": "2027-03-24",
               "extra": 793.34,
-              "debtAfter": 7379.9
+              "debtAfter": 7648.24
             },
             {
               "date": "2027-03-31",
               "extra": 793.34,
-              "debtAfter": 6586.56
+              "debtAfter": 6854.9
             },
             {
               "date": "2027-04-07",
               "extra": 793.34,
-              "debtAfter": 5793.22
+              "debtAfter": 6061.56
             },
             {
               "date": "2027-04-14",
               "extra": 793.34,
-              "debtAfter": 4999.88
+              "debtAfter": 5268.22
             },
             {
               "date": "2027-04-21",
               "extra": 793.34,
-              "debtAfter": 4206.54
+              "debtAfter": 4474.88
             },
             {
               "date": "2027-04-28",
               "extra": 793.34,
-              "debtAfter": 3413.2
+              "debtAfter": 3681.54
             },
             {
               "date": "2027-05-05",
               "extra": 793.34,
-              "debtAfter": 2619.86
+              "debtAfter": 2888.2
             },
             {
               "date": "2027-05-12",
               "extra": 793.34,
-              "debtAfter": 1826.52
+              "debtAfter": 2094.86
             },
             {
               "date": "2027-05-19",
               "extra": 793.34,
-              "debtAfter": 1033.18
+              "debtAfter": 1301.52
             },
             {
               "date": "2027-05-26",
               "extra": 793.34,
-              "debtAfter": 239.84
+              "debtAfter": 508.18
             },
             {
               "date": "2027-06-02",
-              "extra": 239.84,
+              "extra": 508.18,
               "debtAfter": 0.0
             }
           ],
@@ -1018,8 +1018,8 @@
           "severity": "red",
           "date": "2026-12-10",
           "text": {
-            "en": "No room for a debt payment next Wednesday 16/12: projected cash that morning R$ 4.344,62 minus restock R$ 2.319,00 minus the R$ 2.000,00 floor is about R$ 25,62, treated as R$ 0,00. Plan is restock only (R$ 2.319,00).",
-            "pt": "Sem espaço para pagar dívida na próxima quarta 16/12: caixa projetado naquela manhã R$ 4.344,62 menos reposição R$ 2.319,00 menos piso de R$ 2.000,00 dá cerca de R$ 25,62, tratado como R$ 0,00. Plano é só a reposição (R$ 2.319,00)."
+            "en": "Wednesday 16/12 has about R$ 525,62 of debt room: projected cash that morning R$ 4.844,62 minus restock R$ 2.319,00 minus the R$ 2.000,00 floor. Shown as R$ 525,00. Cash-safe Pix is R$ 2.319,00 restock plus R$ 525,00 debt, R$ 2.844,00. This depends on sales recovering: 09/12 was the weakest day in 28 days.",
+            "pt": "A quarta 16/12 tem cerca de R$ 525,62 de espaço para a dívida: caixa projetado naquela manhã R$ 4.844,62 menos reposição R$ 2.319,00 menos piso de R$ 2.000,00. Mostrado como R$ 525,00. O Pix seguro pelo caixa é R$ 2.319,00 de reposição mais R$ 525,00 de dívida, R$ 2.844,00. Depende das vendas se recuperarem: 09/12 foi o dia mais fraco em 28 dias."
           }
         },
         {
@@ -1112,7 +1112,7 @@
             "en": "Restock received reported by Manager: Lucas on 25/11 (R$ 2.319,00 Barcarena, R$ 627,00 Vila). Used again because 02/12 has no split. OS median would be R$ 2.800,00 and R$ 1.100,00.",
             "pt": "Reposição recebida informada pelo Gerente: Lucas em 25/11 (R$ 2.319,00 Barcarena, R$ 627,00 Vila). Usada de novo porque 02/12 não tem divisão. A mediana do OS seria R$ 2.800,00 e R$ 1.100,00."
           },
-          "ownerDrawsBefore16Dec": 500.0,
+          "ownerDrawsBefore16Dec": 0,
           "debtEstimate": 19280.0,
           "debtRange": [
             19280.0,
@@ -1195,10 +1195,10 @@
             "id": "sched-owner",
             "kind": "out",
             "label": {
-              "en": "Owner draw: Proprietária / Owner: Ana Paula, R$ 500,00 this Monday 14/12. Owner: Troy reduced this week's draw to R$ 500,00 on Monday 14/12. The R$ 1.800/week cap stays.",
-              "pt": "Retirada: Proprietária / Owner: Ana Paula, R$ 500,00 nesta segunda 14/12. Owner: Troy reduziu a retirada desta semana para R$ 500,00 na segunda 14/12. O limite de R$ 1.800/semana continua."
+              "en": "Owner draw: Proprietária / Owner: Ana Paula, R$ 0,00 this Monday 14/12. Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt.",
+              "pt": "Retirada: Proprietária / Owner: Ana Paula, R$ 0,00 nesta segunda 14/12. Owner: Troy e Owner: Paula não fazem retirada esta semana para acelerar a dívida."
             },
-            "amount": -500.0,
+            "amount": 0,
             "date": "2026-12-14",
             "confidence": "rule"
           },
@@ -1245,7 +1245,7 @@
               "en": "Projected cash on Wednesday 16/12 morning (cap)",
               "pt": "Caixa projetado na manhã de quarta 16/12 (limite)"
             },
-            "amount": 4344.62
+            "amount": 4844.62
           },
           {
             "id": "restock",
@@ -1269,33 +1269,33 @@
             "id": "subtotal",
             "kind": "subtotal",
             "label": {
-              "en": "Room after restock R$ 2.319,00 and the R$ 2.000 floor",
-              "pt": "Espaço depois da reposição de R$ 2.319,00 e do piso de R$ 2.000"
+              "en": "Room after restock R$ 2.319,00 and the R$ 2.000 floor: about R$ 525,62",
+              "pt": "Espaço depois da reposição de R$ 2.319,00 e do piso de R$ 2.000: cerca de R$ 525,62"
             },
-            "amount": 25.62
+            "amount": 525.62
           },
           {
             "id": "zeroFloor",
             "kind": "timing",
             "label": {
-              "en": "R$ 25,62 of room is forecast noise, so the cash-safe debt payment is R$ 0,00",
-              "pt": "R$ 25,62 de espaço é ruído da previsão, então o pagamento seguro da dívida é R$ 0,00"
+              "en": "Round the R$ 525,62 room down to R$ 525,00",
+              "pt": "Arredondar os R$ 525,62 de espaço para baixo, para R$ 525,00"
             },
-            "amount": -25.62
+            "amount": -0.62
           },
           {
             "id": "result",
             "kind": "result",
             "label": {
-              "en": "Max safe debt payment next Wednesday 16/12, never below 0",
-              "pt": "Pagamento máximo seguro da dívida na próxima quarta 16/12, nunca abaixo de 0"
+              "en": "Cash-safe debt payment next Wednesday 16/12, rounded down to R$ 525,00",
+              "pt": "Pagamento seguro da dívida na próxima quarta 16/12, arredondado para baixo em R$ 525,00"
             },
-            "amount": 0.0
+            "amount": 525.0
           }
         ],
         "wednesdayMorningCheck": {
-          "cashOnWednesdayMorning": 4344.62,
-          "maxDebtByThisCheck": 25.62,
+          "cashOnWednesdayMorning": 4844.62,
+          "maxDebtByThisCheck": 525.62,
           "projected": true,
           "lines": [
             {
@@ -1305,7 +1305,7 @@
                 "en": "Projected Stone balance Wednesday 16/12 morning",
                 "pt": "Saldo Stone projetado na manhã de quarta 16/12"
               },
-              "amount": 4344.62
+              "amount": 4844.62
             },
             {
               "id": "restock",
@@ -1332,20 +1332,20 @@
                 "en": "Max debt payment allowed by projected Wednesday cash",
                 "pt": "Pagamento máximo permitido pelo caixa projetado de quarta"
               },
-              "amount": 25.62
+              "amount": 525.62
             }
           ],
           "note": {
-            "en": "Projection made Thursday 10/12, with this week's owner draw at R$ 500,00. The R$ 25,62 room is not used. On 16/12 this is replaced by the real Stone balance.",
-            "pt": "Projeção feita na quinta 10/12, com a retirada desta semana em R$ 500,00. Os R$ 25,62 de espaço não são usados. Em 16/12 entra o saldo real da Stone."
+            "en": "Projection made Thursday 10/12, with no owner draw this week. Depends on sales recovering: 09/12 was the weakest day in 28 days. On 16/12 this is replaced by the real Stone balance.",
+            "pt": "Projeção feita na quinta 10/12, sem retirada nesta semana. Depende das vendas se recuperarem: 09/12 foi o dia mais fraco em 28 dias. Em 16/12 entra o saldo real da Stone."
           }
         },
         "checks": {
-          "horizonEnd": 25.62,
-          "wednesdayMorning": 25.62,
+          "horizonEnd": 525.62,
+          "wednesdayMorning": 525.62,
           "lowestDayBeforeNextWednesday": 122.81,
-          "projectedCashWednesdayMorning": 4344.62,
-          "maxDebtByWednesdayCash": 25.62,
+          "projectedCashWednesdayMorning": 4844.62,
+          "maxDebtByWednesdayCash": 525.62,
           "lowestProjectedDayEnd": 2122.81,
           "lowestDay": "2026-12-10",
           "dayEndBalancesBeforePix": [
@@ -1367,11 +1367,11 @@
             },
             {
               "date": "2026-12-14",
-              "balance": 3626.54
+              "balance": 4126.54
             },
             {
               "date": "2026-12-15",
-              "balance": 4344.62
+              "balance": 4844.62
             }
           ],
           "note": {
@@ -1381,16 +1381,16 @@
         },
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning is about R$ 4.344,62 after Owner: Troy cut this week's draw to R$ 500,00 (R$ 1.300,00 more than the R$ 1.800,00 cap). After restock R$ 2.319,00 and the R$ 2.000,00 floor, about R$ 25,62 is left. That is forecast noise, so the cash-safe debt payment is R$ 0,00.",
-          "pt": "O caixa projetado na manhã de quarta 16/12 fica em cerca de R$ 4.344,62 depois que Owner: Troy limitou a retirada desta semana a R$ 500,00 (R$ 1.300,00 a mais que o limite de R$ 1.800,00). Depois da reposição de R$ 2.319,00 e do piso de R$ 2.000,00, sobram cerca de R$ 25,62. Isso é ruído da previsão, então o pagamento seguro da dívida é R$ 0,00."
+          "en": "Projected cash Wednesday 16/12 morning is about R$ 4.844,62 with no owner draw this week. Minus restock R$ 2.319,00 and the R$ 2.000 floor leaves about R$ 525,62. Cash-safe Pix is R$ 2.319,00 restock plus R$ 525,00 debt, R$ 2.844,00. This depends on sales recovering: 09/12 was the weakest day in 28 days. Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt.",
+          "pt": "O caixa projetado na manhã de quarta 16/12 fica em cerca de R$ 4.844,62 sem retirada nesta semana. Menos reposição R$ 2.319,00 e o piso de R$ 2.000 deixam cerca de R$ 525,62. O Pix seguro pelo caixa é R$ 2.319,00 de reposição mais R$ 525,00 de dívida, R$ 2.844,00. Isso depende das vendas se recuperarem: 09/12 foi o dia mais fraco em 28 dias. Owner: Troy e Owner: Paula não fazem retirada esta semana para acelerar a dívida."
         },
-        "maxSafeDebtPayment": 0,
-        "recommendedDebtPix": 0,
+        "maxSafeDebtPayment": 525.62,
+        "recommendedDebtPix": 525,
         "restockPix": 2319,
-        "recommendedTotalPix": 2319.0,
+        "recommendedTotalPix": 2844,
         "recommendedNote": {
-          "en": "Cash-safe Pix for Wednesday 16/12 is R$ 2.319,00 restock and R$ 0,00 debt. The R$ 25,62 room after restock and the R$ 2.000 floor is forecast noise, so it is not used. The payoff pace of R$ 793,34 a week still stands for later Wednesdays. The R$ 1.800/week cap stays; only Monday 14/12 is R$ 500,00.",
-          "pt": "O Pix seguro pelo caixa na quarta 16/12 é R$ 2.319,00 de reposição e R$ 0,00 de dívida. Os R$ 25,62 depois da reposição e do piso de R$ 2.000 são ruído da previsão, então não são usados. O ritmo de R$ 793,34 por semana segue nas quartas seguintes. O limite de R$ 1.800/semana continua; só a segunda 14/12 fica em R$ 500,00."
+          "en": "Cash-safe Pix for Wednesday 16/12 is R$ 2.319,00 restock plus R$ 525,00 debt, R$ 2.844,00. The R$ 525,62 room is rounded down to R$ 525,00. It depends on sales recovering: 09/12 was the weakest day in 28 days. Later Wednesdays stay on the R$ 793,34 pace. Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. The R$ 1.800/week cap stays for other weeks.",
+          "pt": "O Pix seguro pelo caixa na quarta 16/12 é R$ 2.319,00 de reposição mais R$ 525,00 de dívida, R$ 2.844,00. Os R$ 525,62 de espaço são arredondados para baixo, para R$ 525,00. Depende das vendas se recuperarem: 09/12 foi o dia mais fraco em 28 dias. As quartas seguintes seguem o ritmo de R$ 793,34. Owner: Troy e Owner: Paula não fazem retirada esta semana para acelerar a dívida. O limite de R$ 1.800/semana continua nas outras semanas."
         },
         "alternatives": {
           "maxDebtWithPreRentFloor": 0.0,
@@ -1409,7 +1409,7 @@
           },
           "capPerWeek": 1800.0,
           "chargedTo": "bar",
-          "usedInForecast": 500.0,
+          "usedInForecast": 0,
           "vilaOwnerDraws": {
             "en": "Vila: none in the data. Only a R$ 1,00 test Pix to Owner: Ana Paula on 06/11. Vila owner draws counted as R$ 0,00.",
             "pt": "Vila: nenhuma nos dados. Só um Pix de teste de R$ 1,00 para Owner: Ana Paula em 06/11. Retiradas da Vila contadas como R$ 0,00."
@@ -1526,11 +1526,11 @@
             "vsLastFourWeeks": 0.0
           },
           "thisWeek": {
-            "week": "07/12 to 13/12 then Monday 14/12",
-            "amount": 500.0,
+            "week": "Monday 14/12",
+            "amount": 0,
             "note": {
-              "en": "Owner: Troy reduced this week's draw to R$ 500,00 on Monday 14/12. The R$ 1.800/week cap stays.",
-              "pt": "Owner: Troy reduziu a retirada desta semana para R$ 500,00 na segunda 14/12. O limite de R$ 1.800/semana continua."
+              "en": "Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. The R$ 1.800/week cap stays for other weeks.",
+              "pt": "Owner: Troy e Owner: Paula não fazem retirada esta semana para acelerar a dívida. O limite de R$ 1.800/semana continua nas outras semanas."
             }
           },
           "note": {
@@ -1544,139 +1544,139 @@
         },
         "payoff": {
           "startDate": "2026-12-16",
-          "debtEstimate": 19280.0,
+          "debtEstimate": 19280,
           "debtRange": [
             19280.0,
             19280.0
           ],
-          "firstPayment": 793.34,
+          "firstPayment": 525,
           "weeklyCapacity4WeekAverage": 793.34,
           "weeks": 25,
           "payoffDate": "2027-06-02",
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 793.34,
-              "debtAfter": 18486.66
+              "extra": 525,
+              "debtAfter": 18755
             },
             {
               "date": "2026-12-23",
               "extra": 793.34,
-              "debtAfter": 17693.32
+              "debtAfter": 17961.66
             },
             {
               "date": "2026-12-30",
               "extra": 793.34,
-              "debtAfter": 16899.98
+              "debtAfter": 17168.32
             },
             {
               "date": "2027-01-06",
               "extra": 793.34,
-              "debtAfter": 16106.64
+              "debtAfter": 16374.98
             },
             {
               "date": "2027-01-13",
               "extra": 793.34,
-              "debtAfter": 15313.3
+              "debtAfter": 15581.64
             },
             {
               "date": "2027-01-20",
               "extra": 793.34,
-              "debtAfter": 14519.96
+              "debtAfter": 14788.3
             },
             {
               "date": "2027-01-27",
               "extra": 793.34,
-              "debtAfter": 13726.62
+              "debtAfter": 13994.96
             },
             {
               "date": "2027-02-03",
               "extra": 793.34,
-              "debtAfter": 12933.28
+              "debtAfter": 13201.62
             },
             {
               "date": "2027-02-10",
               "extra": 793.34,
-              "debtAfter": 12139.94
+              "debtAfter": 12408.28
             },
             {
               "date": "2027-02-17",
               "extra": 793.34,
-              "debtAfter": 11346.6
+              "debtAfter": 11614.94
             },
             {
               "date": "2027-02-24",
               "extra": 793.34,
-              "debtAfter": 10553.26
+              "debtAfter": 10821.6
             },
             {
               "date": "2027-03-03",
               "extra": 793.34,
-              "debtAfter": 9759.92
+              "debtAfter": 10028.26
             },
             {
               "date": "2027-03-10",
               "extra": 793.34,
-              "debtAfter": 8966.58
+              "debtAfter": 9234.92
             },
             {
               "date": "2027-03-17",
               "extra": 793.34,
-              "debtAfter": 8173.24
+              "debtAfter": 8441.58
             },
             {
               "date": "2027-03-24",
               "extra": 793.34,
-              "debtAfter": 7379.9
+              "debtAfter": 7648.24
             },
             {
               "date": "2027-03-31",
               "extra": 793.34,
-              "debtAfter": 6586.56
+              "debtAfter": 6854.9
             },
             {
               "date": "2027-04-07",
               "extra": 793.34,
-              "debtAfter": 5793.22
+              "debtAfter": 6061.56
             },
             {
               "date": "2027-04-14",
               "extra": 793.34,
-              "debtAfter": 4999.88
+              "debtAfter": 5268.22
             },
             {
               "date": "2027-04-21",
               "extra": 793.34,
-              "debtAfter": 4206.54
+              "debtAfter": 4474.88
             },
             {
               "date": "2027-04-28",
               "extra": 793.34,
-              "debtAfter": 3413.2
+              "debtAfter": 3681.54
             },
             {
               "date": "2027-05-05",
               "extra": 793.34,
-              "debtAfter": 2619.86
+              "debtAfter": 2888.2
             },
             {
               "date": "2027-05-12",
               "extra": 793.34,
-              "debtAfter": 1826.52
+              "debtAfter": 2094.86
             },
             {
               "date": "2027-05-19",
               "extra": 793.34,
-              "debtAfter": 1033.18
+              "debtAfter": 1301.52
             },
             {
               "date": "2027-05-26",
               "extra": 793.34,
-              "debtAfter": 239.84
+              "debtAfter": 508.18
             },
             {
               "date": "2027-06-02",
-              "extra": 239.84,
+              "extra": 508.18,
               "debtAfter": 0.0
             }
           ],
@@ -2086,10 +2086,10 @@
           "nextExpectedNote": null,
           "status": "rule",
           "confidence": "high",
-          "forecastAmountBefore16Dec": 500.0,
+          "forecastAmountBefore16Dec": 0,
           "note": {
-            "en": "The general cap stays R$ 1.800,00/week (Owner: Troy, 08/12). Owner: Troy reduced this week's draw to R$ 500,00 on Monday 14/12. The R$ 1.800/week cap stays.",
-            "pt": "O limite geral segue R$ 1.800,00/semana (Owner: Troy, 08/12). Owner: Troy reduziu a retirada desta semana para R$ 500,00 na segunda 14/12. O limite de R$ 1.800/semana continua."
+            "en": "Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. The R$ 1.800/week cap stays for other weeks. Monday 14/12 is R$ 0,00.",
+            "pt": "Owner: Troy e Owner: Paula não fazem retirada esta semana para acelerar a dívida. O limite de R$ 1.800/semana continua nas outras semanas. Segunda 14/12 é R$ 0,00."
           },
           "last28DaysTotal": 7200.0,
           "avgPerWeek28Days": 1800.0
