@@ -1,12 +1,12 @@
 {
-  "source": "Stone extrato CSV (Barcarena to 11/12 03:28, Vila to 10/12 21:50) + Stone home reading 11/12 about 08:12",
-  "asOf": "2026-12-11",
+  "source": "Stone extrato CSV (Barcarena to 12/12 03:09, Vila to 11/12 22:57) + Stone home reading 12/12 about 07:49",
+  "asOf": "2026-12-12",
   "gapWarnAbove": 0.05,
   "stores": [
     {
       "id": "bar",
-      "asOf": "2026-12-11",
-      "bankBalance": 3720.45,
+      "asOf": "2026-12-12",
+      "bankBalance": 2572.58,
       "reserva": null,
       "debt": {
         "supplier": "Boutique",
@@ -64,7 +64,7 @@
           19280.0
         ],
         "osShownNow": 19280.0,
-        "updatedOn": "2026-12-11",
+        "updatedOn": "2026-12-12",
         "estimateBasis": {
           "en": "Manager: Lucas, 09/12 evening: debt before R$ 19.703,00, received R$ 1.869,00, paid R$ 2.319,00, debt now R$ 19.280,00. Owner: Troy arithmetic gives R$ 19.253,00 (R$ 27 lower); Lucas has not confirmed it, so R$ 19.280,00 is kept and R$ 19.253,00 is the low end. No Boutique payment since 09/12.",
           "pt": "Gerente: Lucas, noite de 09/12: dívida antes R$ 19.703,00, recebido R$ 1.869,00, pago R$ 2.319,00, dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (R$ 27 a menos); o Lucas não confirmou, então fica R$ 19.280,00 e R$ 19.253,00 é a ponta baixa. Nenhum pagamento à Boutique desde 09/12."
@@ -107,122 +107,132 @@
       "plan": [
         {
           "date": "2026-12-16",
-          "extra": 1400,
-          "debtAfter": 17880.0
+          "extra": 0.0,
+          "debtAfter": 19280.0
         },
         {
           "date": "2026-12-23",
           "extra": 793.34,
-          "debtAfter": 17086.66
+          "debtAfter": 18486.66
         },
         {
           "date": "2026-12-30",
           "extra": 793.34,
-          "debtAfter": 16293.32
+          "debtAfter": 17693.32
         },
         {
           "date": "2027-01-06",
           "extra": 793.34,
-          "debtAfter": 15499.98
+          "debtAfter": 16899.98
         },
         {
           "date": "2027-01-13",
           "extra": 793.34,
-          "debtAfter": 14706.64
+          "debtAfter": 16106.64
         },
         {
           "date": "2027-01-20",
           "extra": 793.34,
-          "debtAfter": 13913.3
+          "debtAfter": 15313.3
         },
         {
           "date": "2027-01-27",
           "extra": 793.34,
-          "debtAfter": 13119.96
+          "debtAfter": 14519.96
         },
         {
           "date": "2027-02-03",
           "extra": 793.34,
-          "debtAfter": 12326.62
+          "debtAfter": 13726.62
         },
         {
           "date": "2027-02-10",
           "extra": 793.34,
-          "debtAfter": 11533.28
+          "debtAfter": 12933.28
         },
         {
           "date": "2027-02-17",
           "extra": 793.34,
-          "debtAfter": 10739.94
+          "debtAfter": 12139.94
         },
         {
           "date": "2027-02-24",
           "extra": 793.34,
-          "debtAfter": 9946.6
+          "debtAfter": 11346.6
         },
         {
           "date": "2027-03-03",
           "extra": 793.34,
-          "debtAfter": 9153.26
+          "debtAfter": 10553.26
         },
         {
           "date": "2027-03-10",
           "extra": 793.34,
-          "debtAfter": 8359.92
+          "debtAfter": 9759.92
         },
         {
           "date": "2027-03-17",
           "extra": 793.34,
-          "debtAfter": 7566.58
+          "debtAfter": 8966.58
         },
         {
           "date": "2027-03-24",
           "extra": 793.34,
-          "debtAfter": 6773.24
+          "debtAfter": 8173.24
         },
         {
           "date": "2027-03-31",
           "extra": 793.34,
-          "debtAfter": 5979.9
+          "debtAfter": 7379.9
         },
         {
           "date": "2027-04-07",
           "extra": 793.34,
-          "debtAfter": 5186.56
+          "debtAfter": 6586.56
         },
         {
           "date": "2027-04-14",
           "extra": 793.34,
-          "debtAfter": 4393.22
+          "debtAfter": 5793.22
         },
         {
           "date": "2027-04-21",
           "extra": 793.34,
-          "debtAfter": 3599.88
+          "debtAfter": 4999.88
         },
         {
           "date": "2027-04-28",
           "extra": 793.34,
-          "debtAfter": 2806.54
+          "debtAfter": 4206.54
         },
         {
           "date": "2027-05-05",
           "extra": 793.34,
-          "debtAfter": 2013.2
+          "debtAfter": 3413.2
         },
         {
           "date": "2027-05-12",
           "extra": 793.34,
-          "debtAfter": 1219.86
+          "debtAfter": 2619.86
         },
         {
           "date": "2027-05-19",
           "extra": 793.34,
-          "debtAfter": 426.52
+          "debtAfter": 1826.52
         },
         {
           "date": "2027-05-26",
-          "extra": 426.52,
+          "extra": 793.34,
+          "debtAfter": 1033.18
+        },
+        {
+          "date": "2027-06-02",
+          "extra": 793.34,
+          "debtAfter": 239.84
+        },
+        {
+          "date": "2027-06-09",
+          "extra": 239.84,
           "debtAfter": 0.0
         }
       ],
@@ -285,15 +295,15 @@
             900.0,
             900.0
           ],
-          "lastPaidDate": "2026-11-10",
+          "lastPaidDate": "2026-12-11",
           "lastPaidAmount": 900.0,
-          "status": "overdue",
+          "status": "ok",
           "confidence": "high",
           "note": {
-            "en": "R$ 900,00 on all 3 payments (10/09, 11/10, 10/11). Manager: Lucas said \"Aluguel\" on 10/12 as the payment he was about to make, but no rent debit appears in Stone through 11/12 08:12. It may have been paid in cash or from another account, or is still pending: ask Manager: Lucas. The forecast still assumes R$ 900,00 leaves this account.",
-            "pt": "R$ 900,00 nos 3 pagamentos (10/09, 11/10, 10/11). O Gerente: Lucas disse \"Aluguel\" em 10/12 como o pagamento que ia fazer, mas nenhum débito de aluguel aparece na Stone até 11/12 08h12. Pode ter sido pago em dinheiro ou de outra conta, ou ainda está pendente: perguntar ao Gerente: Lucas. A previsão ainda assume que R$ 900,00 saem desta conta."
+            "en": "Paid 11/12 14:40, R$ 900,00 (one day late; Manager: Lucas said on 11/12 he forgot to pay it on 10/12). Same amount as the 3 earlier payments.",
+            "pt": "Pago em 11/12 14h40, R$ 900,00 (um dia de atraso; o Gerente: Lucas disse em 11/12 que esqueceu de pagar em 10/12). Mesmo valor dos 3 pagamentos anteriores."
           },
-          "nextExpectedDate": "2026-12-11"
+          "nextExpectedDate": "2027-01-10"
         },
         {
           "id": "bar-rent-2",
@@ -316,7 +326,8 @@
           "note": {
             "en": "Stone: R$ 700 around the 21st to 23rd. Last paid 23/11. Next about 21/12, after 16/12, so it is not in this Wednesday Pix.",
             "pt": "Stone: R$ 700 por volta dos dias 21 a 23. Último pago 23/11. Próximo por volta de 21/12, depois de 16/12, então não entra no Pix desta quarta."
-          }
+          },
+          "nextExpectedDate": "2026-12-21"
         },
         {
           "id": "bar-energy",
@@ -339,7 +350,8 @@
           "note": {
             "en": "Paid 09/12 by Pix from the Barcarena Stone account, R$ 1.071,32. Receipt from Manager: Lucas. This replaces the estimate of about R$ 1.055,18. December is paid, so it is not in the upcoming bills. Next about 09/01.",
             "pt": "Pago em 09/12 por Pix da conta Stone da Barcarena, R$ 1.071,32. Recibo do Gerente: Lucas. Substitui a estimativa de cerca de R$ 1.055,18. Dezembro está pago, então não entra nas contas a vencer. Próxima por volta de 09/01."
-          }
+          },
+          "nextExpectedDate": "2027-01-12"
         },
         {
           "id": "bar-water",
@@ -362,7 +374,8 @@
           "note": {
             "en": "Paid 09/12 by Pix from the Barcarena Stone account, R$ 138,90. Receipt from Manager: Lucas. This replaces the estimate of about R$ 150,62. December is paid, so it is not in the upcoming bills. Next about 09/01.",
             "pt": "Pago em 09/12 por Pix da conta Stone da Barcarena, R$ 138,90. Recibo do Gerente: Lucas. Substitui a estimativa de cerca de R$ 150,62. Dezembro está pago, então não entra nas contas a vencer. Próxima por volta de 09/01."
-          }
+          },
+          "nextExpectedDate": "2027-01-12"
         },
         {
           "id": "bar-internet",
@@ -382,7 +395,8 @@
           "lastPaidAmount": 106.85,
           "status": "due-soon",
           "confidence": "high",
-          "note": "Monthly internet ~R$ 102-107. Paid to IBL Banda Larga in Aug-Oct (last Oct 10), then to RA Telecom on Nov 6 for a similar amount. Treated as one obligation after a likely provider change. IBL itself is not treated as overdue."
+          "note": "Monthly internet ~R$ 102-107. Paid to IBL Banda Larga in Aug-Oct (last Oct 10), then to RA Telecom on Nov 6 for a similar amount. Treated as one obligation after a likely provider change. IBL itself is not treated as overdue.",
+          "nextExpectedDate": "2026-12-15"
         },
         {
           "id": "bar-gas",
@@ -402,7 +416,8 @@
           "lastPaidAmount": 216.0,
           "status": "due-soon",
           "confidence": "low",
-          "note": "Two gas vendor payments in the window (R$ 216,00 on Oct 7 and R$ 108,00 on Oct 31), multiples of R$ 108 (one or two cylinders). Earlier September payments to another gas vendor were smaller and did not continue. Cadence is as-needed, roughly every 3 weeks. Next estimated around Nov 24. dueDay 24 is an estimate from the last interval, not a contracted date. As of 2026-11-18 the estimated date (Nov 24) is inside the 7-day window, so status is due-soon. The last fill of R$ 108,00 is one cylinder and sits at the low end of the known range, so it is not marked unusual-amount."
+          "note": "Two gas vendor payments in the window (R$ 216,00 on Oct 7 and R$ 108,00 on Oct 31), multiples of R$ 108 (one or two cylinders). Earlier September payments to another gas vendor were smaller and did not continue. Cadence is as-needed, roughly every 3 weeks. Next estimated around Nov 24. dueDay 24 is an estimate from the last interval, not a contracted date. As of 2026-11-18 the estimated date (Nov 24) is inside the 7-day window, so status is due-soon. The last fill of R$ 108,00 is one cylinder and sits at the low end of the known range, so it is not marked unusual-amount.",
+          "nextExpectedDate": "2026-12-12"
         },
         {
           "id": "bar-manager",
@@ -422,7 +437,8 @@
           "lastPaidAmount": 1080.0,
           "status": "due-soon",
           "confidence": "high",
-          "note": "Weekly manager pay of R$ 1.080,00, almost always Monday (sometimes paid Sunday). A same-day reversal on Oct 27 was excluded, leaving one payment that week (Oct 26)."
+          "note": "Weekly manager pay of R$ 1.080,00, almost always Monday (sometimes paid Sunday). A same-day reversal on Oct 27 was excluded, leaving one payment that week (Oct 26).",
+          "nextExpectedDate": "2026-12-14"
         },
         {
           "id": "bar-staff",
@@ -453,7 +469,7 @@
           "category": "other",
           "cadence": "weekly",
           "dueWeekday": "Monday",
-          "expectedAmount": 0,
+          "expectedAmount": 1800.0,
           "amountRange": [
             1800,
             2800
@@ -462,7 +478,8 @@
           "lastPaidAmount": 1700.0,
           "status": "rule",
           "confidence": "high",
-          "note": "Recurring Monday owner draw, typically R$ 2.000,00 (last was an owner transfer of R$ 1.800,00 on Nov 16 to Proprietária / Owner: Ana Paula Maia Dircks, already paid. That Pix is a transfer, not a separate bill). Some weeks have smaller extra mid-week draws. Weekly totals including extras range R$ 1.800,00 to R$ 2.800,00, median R$ 2.040,00. Discretionary, but regular enough that excluding it would understate cash needs. Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. The R$ 1.800/week cap stays for other weeks."
+          "note": "Recurring Monday owner draw, typically R$ 2.000,00 (last was an owner transfer of R$ 1.800,00 on Nov 16 to Proprietária / Owner: Ana Paula Maia Dircks, already paid. That Pix is a transfer, not a separate bill). Some weeks have smaller extra mid-week draws. Weekly totals including extras range R$ 1.800,00 to R$ 2.800,00, median R$ 2.040,00. Discretionary, but regular enough that excluding it would understate cash needs. Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. The R$ 1.800/week cap stays for other weeks.",
+          "nextExpectedDate": "2026-12-14"
         },
         {
           "id": "bar-beverages",
@@ -473,16 +490,17 @@
           "category": "supplier",
           "cadence": "weekly",
           "dueWeekday": "Friday",
-          "expectedAmount": 1095.0,
+          "expectedAmount": 950.0,
           "amountRange": [
             338,
             2200
           ],
-          "lastPaidDate": "2026-12-06",
-          "lastPaidAmount": 900.0,
+          "lastPaidDate": "2026-12-11",
+          "lastPaidAmount": 1000.0,
           "status": "weekly-variable",
           "confidence": "high",
-          "note": "Roughly weekly beverage supplier, most often Friday (sometimes Saturday). A Nov 6 payment sent via the wrong institution was refunded the same minute and resent; only the net R$ 1.302,00 is counted."
+          "note": "Roughly weekly beverage supplier, most often Friday (sometimes Saturday). A Nov 6 payment sent via the wrong institution was refunded the same minute and resent; only the net R$ 1.302,00 is counted.",
+          "nextExpectedDate": "2026-12-12"
         },
         {
           "id": "bar-mateus",
@@ -493,16 +511,17 @@
           "category": "supplier",
           "cadence": "weekly",
           "dueWeekday": "Saturday",
-          "expectedAmount": 923.97,
+          "expectedAmount": 708.67,
           "amountRange": [
             266.49,
             3030.7
           ],
-          "lastPaidDate": "2026-12-07",
-          "lastPaidAmount": 261.2,
+          "lastPaidDate": "2026-12-11",
+          "lastPaidAmount": 1011.49,
           "status": "weekly-variable",
           "confidence": "low",
-          "note": "awaiting confirmation. Frequent supermarket purchases, often Saturday, amounts highly variable. Expected amount is the weekly total median, not a single ticket. Last ticket was R$ 1.056,48 on 2026-11-10. Last week's total R$ 1.056,48 is more than 25% off the weekly median R$ 1.923,81 (weeks vary widely). On 18 Nov a Pix of R$ 1.913,68 went to Supplier: Mateus Supermercados. That ticket is close to the weekly median, so it is not marked unusual. The next Saturday in the window is still 21 Nov."
+          "note": "awaiting confirmation. Frequent supermarket purchases, often Saturday, amounts highly variable. Expected amount is the weekly total median, not a single ticket. Last ticket was R$ 1.056,48 on 2026-11-10. Last week's total R$ 1.056,48 is more than 25% off the weekly median R$ 1.923,81 (weeks vary widely). On 18 Nov a Pix of R$ 1.913,68 went to Supplier: Mateus Supermercados. That ticket is close to the weekly median, so it is not marked unusual. The next Saturday in the window is still 21 Nov.",
+          "nextExpectedDate": null
         },
         {
           "id": "bar-atacadao",
@@ -522,7 +541,8 @@
           "lastPaidAmount": 80.19,
           "status": "weekly-variable",
           "confidence": "low",
-          "note": "Wholesale supermarket, multiple tickets some weeks. Expected amount is the weekly total median R$ 775,50 (weekly range R$ 333,25 to R$ 2.201,94). Last ticket R$ 2.201,94 on 2026-11-10, more than 25% above both the weekly median and the per-ticket median."
+          "note": "Wholesale supermarket, multiple tickets some weeks. Expected amount is the weekly total median R$ 775,50 (weekly range R$ 333,25 to R$ 2.201,94). Last ticket R$ 2.201,94 on 2026-11-10, more than 25% above both the weekly median and the per-ticket median.",
+          "nextExpectedDate": null
         },
         {
           "id": "bar-supplier-unconfirmed",
@@ -562,7 +582,8 @@
           "lastPaidAmount": 386.78,
           "status": "weekly-variable",
           "confidence": "low",
-          "note": "Historically often Tuesday. Last payment was Oct 20. Gaps were irregular (including a 5-week gap in September-October), so this may have paused rather than being a missed bill. If still active it is past the usual interval."
+          "note": "Historically often Tuesday. Last payment was Oct 20. Gaps were irregular (including a 5-week gap in September-October), so this may have paused rather than being a missed bill. If still active it is past the usual interval.",
+          "nextExpectedDate": null
         },
         {
           "id": "bar-supercentral",
@@ -582,7 +603,8 @@
           "lastPaidAmount": 98.26,
           "status": "weekly-variable",
           "confidence": "low",
-          "note": "Food distributor, roughly weekly to biweekly, weekday varies. Last amount R$ 328,83 is more than 25% off the median R$ 214,70."
+          "note": "Food distributor, roughly weekly to biweekly, weekday varies. Last amount R$ 328,83 is more than 25% off the median R$ 214,70.",
+          "nextExpectedDate": null
         },
         {
           "id": "bar-mercurio",
@@ -602,7 +624,8 @@
           "lastPaidAmount": 1141.8,
           "status": "weekly-variable",
           "confidence": "low",
-          "note": "Irregular food supplier. Four payments in the window, last on Oct 27. October gaps were about two weeks; nothing in November as of the 18th. May be due or paused. Last amount R$ 350,00 is more than 25% off the median R$ 505,88."
+          "note": "Irregular food supplier. Four payments in the window, last on Oct 27. October gaps were about two weeks; nothing in November as of the 18th. May be due or paused. Last amount R$ 350,00 is more than 25% off the median R$ 505,88.",
+          "nextExpectedDate": null
         },
         {
           "id": "bar-ifood",
@@ -648,7 +671,7 @@
           },
           "category": "other",
           "cadence": "daily",
-          "expectedAmount": 12.26,
+          "expectedAmount": null,
           "amountRange": [
             0.07,
             0.51
@@ -657,7 +680,9 @@
           "status": "ok",
           "confidence": "high",
           "note": "Automatic Stone card fees taken from card sales, not a separate Pix. R$ 576,08 in the Tarifa column of the Oct 1-Nov 16 extrato (47 days), about R$ 86 per week. Already netted in card receivables, so not added to the Pix cash forecast. lastPaidAmount is omitted because fees are not a single daily debit. On Nov 17 the extrato shows Card fees: Stone R$ 2,22. lastPaidAmount stays omitted because one tariff is not the daily average. On 18 Nov the extrato shows Pix fees of about R$ 5,38. lastPaidAmount stays omitted because that total is not the daily average. On 19 Nov the extrato shows Pix fees of R$ 6,91. lastPaidAmount stays omitted because that total is not the daily average.",
-          "excludeFromCash": true
+          "excludeFromCash": true,
+          "lastPaidAmount": null,
+          "nextExpectedDate": null
         },
         {
           "id": "bar-other-suppliers",
@@ -898,10 +923,34 @@
             "en": "Overdue bill: rent part 1 (R$ 900,00) was due 10/12 and no rent debit appears in Stone through 11/12 08:12, although Manager: Lucas said on 10/12 \"Aluguel\" was the payment he was about to make. Paid elsewhere or still pending? The forecast still takes R$ 900,00 out of this account.",
             "pt": "Conta atrasada: aluguel parte 1 (R$ 900,00) venceu 10/12 e nenhum débito de aluguel aparece na Stone até 11/12 08h12, embora o Gerente: Lucas tenha dito em 10/12 que \"Aluguel\" era o pagamento que ia fazer. Pago em outro lugar ou ainda pendente? A previsão ainda tira R$ 900,00 desta conta."
           }
+        },
+        {
+          "date": "2026-12-12",
+          "severity": "warn",
+          "text": {
+            "en": "Stone 12/12 about 07:49 Belém: balance R$ 2.572,58, receivables R$ 0,00, 7-day sales R$ 11.897,69. No Boutique payment since 09/12. Debt R$ 19.280,00 (Manager: Lucas). Next Wednesday 16/12 max safe debt payment R$ 0,00 (projected); planned Pix R$ 2.319,00.",
+            "pt": "Stone 12/12 por volta de 07h49 Belém: saldo R$ 2.572,58, recebíveis R$ 0,00, vendas 7 dias R$ 11.897,69. Nenhum pagamento à Boutique desde 09/12. Dívida R$ 19.280,00 (Gerente: Lucas). Próxima quarta 16/12 pagamento máximo seguro R$ 0,00 (projetado); Pix planejado R$ 2.319,00."
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "severity": "warn",
+          "text": {
+            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 0,00; planned Pix R$ 2.319,00 = R$ 2.319,00 restock only, R$ 0,00 on the debt. Projected Wednesday cash R$ 4.265,71 less restock leaves R$ 1.946,71, R$ 53,29 under the R$ 2.000,00 floor. Yesterday the plan was R$ 1.400,00 debt; the 11/12 payments (rent R$ 900,00, Mateus R$ 1.417,34, soda R$ 1.000,00) used that room.",
+            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 0,00; Pix planejado R$ 2.319,00 = R$ 2.319,00 só de reposição, R$ 0,00 da dívida. O caixa projetado de quarta R$ 4.265,71 menos a reposição deixa R$ 1.946,71, R$ 53,29 abaixo do piso de R$ 2.000,00. Ontem o plano era R$ 1.400,00 de dívida; os pagamentos de 11/12 (aluguel R$ 900,00, Mateus R$ 1.417,34, refrigerante R$ 1.000,00) consumiram essa folga."
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "severity": "warn",
+          "text": {
+            "en": "Bills due 12/12 to 18/12 R$ 3.721,85 (gas R$ 216,00, Manager: Lucas R$ 1.080,00 on 14/12, internet R$ 106,85, Boutique restock R$ 2.319,00 on 16/12) are above balance minus floor (R$ 572,58). They depend on this week sales (about R$ 1.871,43 a day expected).",
+            "pt": "Contas de 12/12 a 18/12 R$ 3.721,85 (gás R$ 216,00, Gerente: Lucas R$ 1.080,00 em 14/12, internet R$ 106,85, reposição Boutique R$ 2.319,00 em 16/12) acima do saldo menos o piso (R$ 572,58). Dependem das vendas da semana (cerca de R$ 1.871,43 por dia esperados)."
+          }
         }
       ],
       "restockBasis": "median",
-      "asOfTime": "2026-12-11T08:12:00-03:00",
+      "asOfTime": "2026-12-12T07:49:00-03:00",
       "reservaNote": {
         "en": "Reserva not activated / not shown for this account.",
         "pt": "Reserva não ativada / não aparece nesta conta."
@@ -921,140 +970,150 @@
           ],
           "thisWeek": {
             "date": "2026-12-16",
-            "debtExtra": 1400.0,
+            "debtExtra": 0.0,
             "restockAssumed": 2319.0,
-            "totalBoutiquePix": 3719.0,
-            "maxSafeExact": 1401.25,
+            "totalBoutiquePix": 2319.0,
+            "maxSafeExact": 0.0,
             "projected": true
           },
           "weeklyCapacity4WeekAverage": 793.34,
-          "payoffDate": "2027-05-26",
-          "weeks": 24,
+          "payoffDate": "2027-06-09",
+          "weeks": 25,
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 1400,
-              "debtAfter": 17880.0
+              "extra": 0.0,
+              "debtAfter": 19280.0
             },
             {
               "date": "2026-12-23",
               "extra": 793.34,
-              "debtAfter": 17086.66
+              "debtAfter": 18486.66
             },
             {
               "date": "2026-12-30",
               "extra": 793.34,
-              "debtAfter": 16293.32
+              "debtAfter": 17693.32
             },
             {
               "date": "2027-01-06",
               "extra": 793.34,
-              "debtAfter": 15499.98
+              "debtAfter": 16899.98
             },
             {
               "date": "2027-01-13",
               "extra": 793.34,
-              "debtAfter": 14706.64
+              "debtAfter": 16106.64
             },
             {
               "date": "2027-01-20",
               "extra": 793.34,
-              "debtAfter": 13913.3
+              "debtAfter": 15313.3
             },
             {
               "date": "2027-01-27",
               "extra": 793.34,
-              "debtAfter": 13119.96
+              "debtAfter": 14519.96
             },
             {
               "date": "2027-02-03",
               "extra": 793.34,
-              "debtAfter": 12326.62
+              "debtAfter": 13726.62
             },
             {
               "date": "2027-02-10",
               "extra": 793.34,
-              "debtAfter": 11533.28
+              "debtAfter": 12933.28
             },
             {
               "date": "2027-02-17",
               "extra": 793.34,
-              "debtAfter": 10739.94
+              "debtAfter": 12139.94
             },
             {
               "date": "2027-02-24",
               "extra": 793.34,
-              "debtAfter": 9946.6
+              "debtAfter": 11346.6
             },
             {
               "date": "2027-03-03",
               "extra": 793.34,
-              "debtAfter": 9153.26
+              "debtAfter": 10553.26
             },
             {
               "date": "2027-03-10",
               "extra": 793.34,
-              "debtAfter": 8359.92
+              "debtAfter": 9759.92
             },
             {
               "date": "2027-03-17",
               "extra": 793.34,
-              "debtAfter": 7566.58
+              "debtAfter": 8966.58
             },
             {
               "date": "2027-03-24",
               "extra": 793.34,
-              "debtAfter": 6773.24
+              "debtAfter": 8173.24
             },
             {
               "date": "2027-03-31",
               "extra": 793.34,
-              "debtAfter": 5979.9
+              "debtAfter": 7379.9
             },
             {
               "date": "2027-04-07",
               "extra": 793.34,
-              "debtAfter": 5186.56
+              "debtAfter": 6586.56
             },
             {
               "date": "2027-04-14",
               "extra": 793.34,
-              "debtAfter": 4393.22
+              "debtAfter": 5793.22
             },
             {
               "date": "2027-04-21",
               "extra": 793.34,
-              "debtAfter": 3599.88
+              "debtAfter": 4999.88
             },
             {
               "date": "2027-04-28",
               "extra": 793.34,
-              "debtAfter": 2806.54
+              "debtAfter": 4206.54
             },
             {
               "date": "2027-05-05",
               "extra": 793.34,
-              "debtAfter": 2013.2
+              "debtAfter": 3413.2
             },
             {
               "date": "2027-05-12",
               "extra": 793.34,
-              "debtAfter": 1219.86
+              "debtAfter": 2619.86
             },
             {
               "date": "2027-05-19",
               "extra": 793.34,
-              "debtAfter": 426.52
+              "debtAfter": 1826.52
             },
             {
               "date": "2027-05-26",
-              "extra": 426.52,
+              "extra": 793.34,
+              "debtAfter": 1033.18
+            },
+            {
+              "date": "2027-06-02",
+              "extra": 793.34,
+              "debtAfter": 239.84
+            },
+            {
+              "date": "2027-06-09",
+              "extra": 239.84,
               "debtAfter": 0.0
             }
           ],
           "payoffDateByDebt": {
-            "19253": "2027-05-26",
-            "19280": "2027-05-26"
+            "19253": "2027-06-09",
+            "19280": "2027-06-09"
           }
         }
       ],
@@ -1065,70 +1124,70 @@
         {
           "store": "bar",
           "severity": "warn",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 1.401,25; planned Pix R$ 3.719,00 = R$ 2.319,00 restock + R$ 1.400,00 debt. Binding: projected Wednesday cash R$ 5.720,25 less restock less the R$ 2.000,00 floor. It rests on sales of R$ 1.886,11 a day and no owner draw Monday.",
-            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 1.401,25; Pix planejado R$ 3.719,00 = R$ 2.319,00 de reposição + R$ 1.400,00 de dívida. Limite: caixa projetado de quarta R$ 5.720,25 menos reposição menos o piso de R$ 2.000,00. Depende de vendas de R$ 1.886,11 por dia e de nenhuma retirada na segunda."
+            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 0,00; planned Pix R$ 2.319,00 = R$ 2.319,00 restock only, R$ 0,00 on the debt. Projected Wednesday cash R$ 4.265,71 less restock leaves R$ 1.946,71, R$ 53,29 under the R$ 2.000,00 floor. Yesterday the plan was R$ 1.400,00 debt; the 11/12 payments (rent R$ 900,00, Mateus R$ 1.417,34, soda R$ 1.000,00) used that room.",
+            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 0,00; Pix planejado R$ 2.319,00 = R$ 2.319,00 só de reposição, R$ 0,00 da dívida. O caixa projetado de quarta R$ 4.265,71 menos a reposição deixa R$ 1.946,71, R$ 53,29 abaixo do piso de R$ 2.000,00. Ontem o plano era R$ 1.400,00 de dívida; os pagamentos de 11/12 (aluguel R$ 900,00, Mateus R$ 1.417,34, refrigerante R$ 1.000,00) consumiram essa folga."
           },
           "category": "paydown"
         },
         {
           "store": "bar",
           "severity": "warn",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Overdue bill: rent part 1 (R$ 900,00) was due 10/12 and no rent debit appears in Stone through 11/12 08:12, although Manager: Lucas said on 10/12 \"Aluguel\" was the payment he was about to make. Paid elsewhere or still pending? The forecast still takes R$ 900,00 out of this account.",
-            "pt": "Conta atrasada: aluguel parte 1 (R$ 900,00) venceu 10/12 e nenhum débito de aluguel aparece na Stone até 11/12 08h12, embora o Gerente: Lucas tenha dito em 10/12 que \"Aluguel\" era o pagamento que ia fazer. Pago em outro lugar ou ainda pendente? A previsão ainda tira R$ 900,00 desta conta."
+            "en": "Bills due 12/12 to 18/12 R$ 3.721,85 (gas R$ 216,00, Manager: Lucas R$ 1.080,00 on 14/12, internet R$ 106,85, Boutique restock R$ 2.319,00 on 16/12) are above balance minus floor (R$ 572,58). They depend on this week sales (about R$ 1.871,43 a day expected).",
+            "pt": "Contas de 12/12 a 18/12 R$ 3.721,85 (gás R$ 216,00, Gerente: Lucas R$ 1.080,00 em 14/12, internet R$ 106,85, reposição Boutique R$ 2.319,00 em 16/12) acima do saldo menos o piso (R$ 572,58). Dependem das vendas da semana (cerca de R$ 1.871,43 por dia esperados)."
           },
           "category": "obligation"
         },
         {
           "store": "bar",
           "severity": "info",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "New payee: Staff: Livia R$ 60,00 on 10/12 10:16. Manager: Lucas sent the receipt and explained it is last week pay for an attendant; the drawer had no cash and he forgot to send it on the day. Small amount, explained.",
-            "pt": "Beneficiário novo: Equipe: Livia R$ 60,00 em 10/12 10h16. O Gerente: Lucas mandou o comprovante e explicou que é o pagamento da semana passada de uma atendente; não havia dinheiro na gaveta e ele esqueceu de enviar no dia. Valor pequeno, explicado."
+            "en": "Rent part 1 (R$ 900,00) paid 11/12 14:40 from Stone, one day late (Manager: Lucas said he forgot on 10/12). Resolved.",
+            "pt": "Aluguel parte 1 (R$ 900,00) pago em 11/12 14h40 pela Stone, um dia de atraso (o Gerente: Lucas disse que esqueceu em 10/12). Resolvido."
           },
-          "category": "payee"
+          "category": "obligation"
         },
         {
           "store": "bar",
           "severity": "info",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Balance recovered from R$ 2.187,54 to R$ 3.720,45 (+R$ 1.532,91) since 10/12 07:55: sales in R$ 1.832,91, out only R$ 300,00 (Staff: Livia R$ 60,00, Staff: Mayke R$ 240,00). That is R$ 1.720,45 above the R$ 2.000,00 floor. Bills due 11/12 to 16/12: R$ 2.302,85 scheduled (rent R$ 900,00, manager R$ 1.080,00, gas R$ 216,00, internet R$ 106,85, owner draw R$ 0,00) plus R$ 2.319,00 restock on 16/12; they depend on this week sales.",
-            "pt": "O saldo se recuperou de R$ 2.187,54 para R$ 3.720,45 (+R$ 1.532,91) desde 10/12 07h55: vendas R$ 1.832,91, saídas só R$ 300,00 (Equipe: Livia R$ 60,00, Equipe: Mayke R$ 240,00). São R$ 1.720,45 acima do piso de R$ 2.000,00. Contas de 11/12 a 16/12: R$ 2.302,85 programadas (aluguel R$ 900,00, gerente R$ 1.080,00, gás R$ 216,00, internet R$ 106,85, retirada R$ 0,00) mais R$ 2.319,00 de reposição em 16/12; dependem das vendas da semana."
+            "en": "Balance fell from R$ 3.720,45 to R$ 2.572,58 (-R$ 1.147,87) since 11/12 08:12: sales in R$ 2.269,62, out R$ 3.417,49: Supplier: Mateus Supermercados R$ 405,85 (10:39) and R$ 1.011,49 (10:42), Beverage supplier: Jonas Miranda R$ 1.000,00 (14:38, the soda), Landlord: rent part 1 R$ 900,00 (14:40), Supplier: Lider R$ 100,15 (20:15, seen before on 02/10). No single outflow over R$ 2.000,00, no new payee over R$ 500,00. Balance is R$ 572,58 above the R$ 2.000,00 floor.",
+            "pt": "O saldo caiu de R$ 3.720,45 para R$ 2.572,58 (-R$ 1.147,87) desde 11/12 08h12: vendas R$ 2.269,62, saídas R$ 3.417,49: Fornecedor: Mateus Supermercados R$ 405,85 (10h39) e R$ 1.011,49 (10h42), Fornecedor de bebidas: Jonas Miranda R$ 1.000,00 (14h38, o refrigerante), Proprietário: aluguel parte 1 R$ 900,00 (14h40), Fornecedor: Lider R$ 100,15 (20h15, já visto em 02/10). Nenhuma saída acima de R$ 2.000,00, nenhum beneficiário novo acima de R$ 500,00. O saldo está R$ 572,58 acima do piso de R$ 2.000,00."
           },
           "category": "cash"
         },
         {
           "store": "bar",
           "severity": "info",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Sales: last 7 days R$ 13.136,25 vs prior 7 R$ 16.203,27 (-18,9%, under the 30% exception line). Stone home 7-day sales R$ 12.598,66 (up from R$ 11.533,92 yesterday). 10/12 money in R$ 1.781,38 (09/12 was R$ 500,67).",
-            "pt": "Vendas: últimos 7 dias R$ 13.136,25 vs 7 anteriores R$ 16.203,27 (-18,9%, abaixo da linha de 30%). Vendas 7 dias na Stone R$ 12.598,66 (ontem R$ 11.533,92). Entradas de 10/12 R$ 1.781,38 (09/12 foi R$ 500,67)."
+            "en": "Sales: last 7 days R$ 13.036,70 vs prior 7 R$ 16.074,37 (-18,9%, under the 30% exception line). Stone home 7-day sales R$ 11.897,69 (yesterday R$ 12.598,66). 11/12 money in R$ 2.169,12 (10/12 was R$ 1.781,38).",
+            "pt": "Vendas: últimos 7 dias R$ 13.036,70 vs 7 anteriores R$ 16.074,37 (-18,9%, abaixo da linha de 30%). Vendas 7 dias na Stone R$ 11.897,69 (ontem R$ 12.598,66). Entradas de 11/12 R$ 2.169,12 (10/12 foi R$ 1.781,38)."
           },
           "category": "sales"
         },
         {
           "store": "bar",
           "severity": "info",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Boutique debt: R$ 19.280,00 per Manager: Lucas. Owner: Troy math gives R$ 19.253,00 (R$ 27 gap); Lucas has NOT confirmed it, so R$ 19.280,00 is used and R$ 19.253,00 is flagged as pending. Lucas voice note 10/12 may mention R$ 19.253 but the audio is unclear.",
-            "pt": "Dívida da Boutique: R$ 19.280,00 segundo o Gerente: Lucas. A conta do Owner: Troy dá R$ 19.253,00 (diferença de R$ 27); o Lucas NÃO confirmou, então usa-se R$ 19.280,00 e R$ 19.253,00 fica como pendente. O áudio do Lucas de 10/12 pode citar R$ 19.253, mas está pouco claro."
+            "en": "Boutique debt: R$ 19.280,00 per Manager: Lucas. Owner: Troy math gives R$ 19.253,00 (R$ 27 gap); still not confirmed by Lucas, so R$ 19.280,00 is used. No Boutique Pix since 09/12.",
+            "pt": "Dívida da Boutique: R$ 19.280,00 segundo o Gerente: Lucas. A conta do Owner: Troy dá R$ 19.253,00 (diferença de R$ 27); ainda sem confirmação do Lucas, então usa-se R$ 19.280,00. Nenhum Pix à Boutique desde 09/12."
           },
           "category": "debt"
         },
         {
           "store": "bar",
           "severity": "info",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Owner draws within the cap: Owner: Troy decided R$ 0,00 for Monday 14/12. Last draw R$ 1.700,00 on 07/12. No Vila owner draws.",
-            "pt": "Retiradas dentro do limite: o Owner: Troy decidiu R$ 0,00 para segunda 14/12. Última retirada R$ 1.700,00 em 07/12. Nenhuma retirada na Vila."
+            "en": "Owner draws within the cap: none since R$ 1.700,00 on 07/12; Owner: Troy decided R$ 0,00 for Monday 14/12. No Vila owner draws.",
+            "pt": "Retiradas dentro do limite: nenhuma desde R$ 1.700,00 em 07/12; o Owner: Troy decidiu R$ 0,00 para segunda 14/12. Nenhuma retirada na Vila."
           },
           "category": "owner"
         }
@@ -1144,20 +1203,20 @@
           "en": "Owner draws capped at R$ 1.800/week combined (Owner: Troy, 08/12)",
           "pt": "Retiradas limitadas a R$ 1.800/semana combinadas (Owner: Troy, 08/12)"
         },
-        "asOf": "2026-12-11T08:12:00-03:00",
+        "asOf": "2026-12-12T07:49:00-03:00",
         "paymentDate": "2026-12-16",
         "horizon": {
-          "from_": "2026-12-11",
+          "from_": "2026-12-12",
           "to": "2026-12-15",
           "untilNextWednesday": "2026-12-16"
         },
         "inputs": {
-          "balance": 3720.45,
+          "balance": 2572.58,
           "receivablesBefore16Dec": 0.0,
-          "avgDailySalesIn14Day": 2095.68,
-          "avgWindow": "2026-11-27 to 2026-12-10",
+          "avgDailySalesIn14Day": 2079.36,
+          "avgWindow": "2026-11-28 to 2026-12-11",
           "discount": 0.1,
-          "expectedDailySalesIn": 1886.11,
+          "expectedDailySalesIn": 1871.43,
           "salesInDefinition": {
             "en": "Card payouts plus customer Pix, net of Pix Maquininha fees. Internal transfers, staff Pix and returned Pix excluded.",
             "pt": "Recebimentos de cartão mais Pix de clientes, líquidos das tarifas do Pix Maquininha. Transferências internas, Pix de equipe e Pix devolvidos excluídos."
@@ -1166,8 +1225,8 @@
           "floorBase": 2000.0,
           "floorPreRent": 3500.0,
           "floorReason": {
-            "en": "R$ 2.000 base floor. The R$ 3.500 pre-rent floor (Owner: Troy, 08/12) applies to the Wednesday before the 10th, and 16/12 is after it. Rent part 1 (R$ 900,00, due 10/12) is still taken out in this forecast because Stone shows no payment yet, energy and water were paid 09/12, and rent part 2 (R$ 700,00, about 21/12) is covered by the five days of sales after 16/12. The R$ 3.500 result is shown as an alternative.",
-            "pt": "Piso base de R$ 2.000. O piso pré-aluguel de R$ 3.500 (Owner: Troy, 08/12) vale para a quarta antes do dia 10, e 16/12 é depois. O aluguel parte 1 (R$ 900,00, venceu 10/12) ainda é descontado nesta previsão porque a Stone não mostra pagamento, energia e água foram pagas em 09/12, e o aluguel parte 2 (R$ 700,00, por volta de 21/12) é coberto pelas vendas dos cinco dias depois de 16/12. O resultado com R$ 3.500 aparece como alternativa."
+            "en": "R$ 2.000 base floor. The R$ 3.500 pre-rent floor (Owner: Troy, 08/12) applies to the Wednesday before the 10th, and 16/12 is after it. Rent part 1 (R$ 900,00) was paid 11/12, energy and water were paid 09/12, and rent part 2 (R$ 700,00, about 21/12) is covered by the five days of sales after 16/12. The R$ 3.500 result is shown as an alternative.",
+            "pt": "Piso base de R$ 2.000. O piso pré-aluguel de R$ 3.500 (Owner: Troy, 08/12) vale para a quarta antes do dia 10, e 16/12 é depois. O aluguel parte 1 (R$ 900,00) foi pago em 11/12, energia e água foram pagas em 09/12, e o aluguel parte 2 (R$ 700,00, por volta de 21/12) é coberto pelas vendas dos cinco dias depois de 16/12. O resultado com R$ 3.500 aparece como alternativa."
           },
           "restockAssumed": 2319.0,
           "restockBasis": {
@@ -1186,10 +1245,10 @@
             "id": "balance",
             "kind": "start",
             "label": {
-              "en": "Stone balance this morning 11/12 about 08:12",
-              "pt": "Saldo Stone hoje de manhã 11/12 por volta de 08h12"
+              "en": "Stone balance this morning 12/12 about 07:49",
+              "pt": "Saldo Stone hoje de manhã 12/12 por volta de 07h49"
             },
-            "amount": 3720.45
+            "amount": 2572.58
           },
           {
             "id": "receivables",
@@ -1204,21 +1263,10 @@
             "id": "salesIn",
             "kind": "in",
             "label": {
-              "en": "Expected sales money-in 11/12 to 15/12: R$ 2.095,68 a day (14-day average, 27/11 to 10/12) less 10% = R$ 1.886,11 a day, 4.97 days",
-              "pt": "Entradas de vendas esperadas de 11/12 a 15/12: R$ 2.095,68 por dia (média de 14 dias, 27/11 a 10/12) menos 10% = R$ 1.886,11 por dia, 4,97 dias"
+              "en": "Expected sales money-in 12/12 to 15/12: R$ 2.079,36 a day (14-day average, 28/11 to 11/12) less 10% = R$ 1.871,43 a day, 3.98 days",
+              "pt": "Entradas de vendas esperadas de 12/12 a 15/12: R$ 2.079,36 por dia (média de 14 dias, 28/11 a 11/12) menos 10% = R$ 1.871,43 por dia, 3,98 dias"
             },
-            "amount": 9368.9
-          },
-          {
-            "id": "sched-rent",
-            "kind": "out",
-            "label": {
-              "en": "Landlord: rent part 1 (due 10/12, not paid from Stone by 11/12 08:12; Manager: Lucas said on 10/12 he was paying rent)",
-              "pt": "Proprietário: aluguel parte 1 (venceu 10/12, não pago pela Stone até 11/12 08h12; Gerente: Lucas disse em 10/12 que ia pagar o aluguel)"
-            },
-            "amount": -900.0,
-            "date": "2026-12-11",
-            "confidence": "high"
+            "amount": 7440.68
           },
           {
             "id": "sched-gas",
@@ -1229,17 +1277,6 @@
             },
             "amount": -216.0,
             "date": "2026-12-12",
-            "confidence": "low"
-          },
-          {
-            "id": "sched-internet",
-            "kind": "out",
-            "label": {
-              "en": "Internet: RA Telecom (every 3 to 4 weeks, last 25/11)",
-              "pt": "Internet: RA Telecom (a cada 3 a 4 semanas, último 25/11)"
-            },
-            "amount": -106.85,
-            "date": "2026-12-15",
             "confidence": "low"
           },
           {
@@ -1265,13 +1302,24 @@
             "confidence": "rule"
           },
           {
+            "id": "sched-internet",
+            "kind": "out",
+            "label": {
+              "en": "Internet: RA Telecom (every 3 to 4 weeks, last 25/11)",
+              "pt": "Internet: RA Telecom (a cada 3 a 4 semanas, último 25/11)"
+            },
+            "amount": -106.85,
+            "date": "2026-12-15",
+            "confidence": "low"
+          },
+          {
             "id": "var-suppliers",
             "kind": "out",
             "label": {
               "en": "Variable suppliers (Mateus, Atacadão, Portugal, Super Central, Mercurio, Logui, small), 28-day average per day",
               "pt": "Fornecedores variáveis (Mateus, Atacadão, Portugal, Super Central, Mercurio, Logui, pequenos), média diária de 28 dias"
             },
-            "amount": -2816.03
+            "amount": -2443.71
           },
           {
             "id": "var-beverages",
@@ -1280,7 +1328,7 @@
               "en": "Beverage supplier: Jonas Miranda, 28-day average per day",
               "pt": "Fornecedor de bebidas: Jonas Miranda, média diária de 28 dias"
             },
-            "amount": -705.43
+            "amount": -704.83
           },
           {
             "id": "var-staff",
@@ -1289,7 +1337,7 @@
               "en": "Staff Pix (diárias, mapped staff), 28-day average per day",
               "pt": "Pix de equipe (diárias, equipe mapeada), média diária de 28 dias"
             },
-            "amount": -1189.48
+            "amount": -916.96
           },
           {
             "id": "var-other",
@@ -1298,7 +1346,7 @@
               "en": "Unmapped and small Pix (role unknown, incl. Jhony and Elber), 28-day average per day",
               "pt": "Pix pequenos e sem mapeamento (papel desconhecido, incl. Jhony e Elber), média diária de 28 dias"
             },
-            "amount": -355.31
+            "amount": -279.2
           },
           {
             "id": "wedCash",
@@ -1307,7 +1355,7 @@
               "en": "Projected cash on Wednesday 16/12 morning (cap)",
               "pt": "Caixa projetado na manhã de quarta 16/12 (limite)"
             },
-            "amount": 5720.25
+            "amount": 4265.71
           },
           {
             "id": "restock",
@@ -1334,7 +1382,16 @@
               "en": "Result before the never-below-0 rule",
               "pt": "Resultado antes da regra de nunca abaixo de 0"
             },
-            "amount": 1401.25
+            "amount": -53.29
+          },
+          {
+            "id": "zeroFloor",
+            "kind": "timing",
+            "label": {
+              "en": "Never below 0: negative result set to R$ 0,00",
+              "pt": "Nunca abaixo de 0: resultado negativo vira R$ 0,00"
+            },
+            "amount": 53.29
           },
           {
             "id": "result",
@@ -1343,12 +1400,12 @@
               "en": "Max safe debt payment next Wednesday 16/12, never below 0",
               "pt": "Pagamento máximo seguro da dívida na próxima quarta 16/12, nunca abaixo de 0"
             },
-            "amount": 1401.25
+            "amount": 0.0
           }
         ],
         "wednesdayMorningCheck": {
-          "cashOnWednesdayMorning": 5720.25,
-          "maxDebtByThisCheck": 1401.25,
+          "cashOnWednesdayMorning": 4265.71,
+          "maxDebtByThisCheck": -53.29,
           "projected": true,
           "lines": [
             {
@@ -1358,7 +1415,7 @@
                 "en": "Projected Stone balance Wednesday 16/12 morning",
                 "pt": "Saldo Stone projetado na manhã de quarta 16/12"
               },
-              "amount": 5720.25
+              "amount": 4265.71
             },
             {
               "id": "restock",
@@ -1385,42 +1442,38 @@
                 "en": "Max debt payment allowed by projected Wednesday cash",
                 "pt": "Pagamento máximo permitido pelo caixa projetado de quarta"
               },
-              "amount": 1401.25
+              "amount": -53.29
             }
           ],
           "note": {
-            "en": "Projection made Friday 11/12. On 16/12 it is replaced by the real Stone balance that morning.",
-            "pt": "Projeção feita na sexta 11/12. Em 16/12 é substituída pelo saldo real da Stone naquela manhã."
+            "en": "Projection made Saturday 12/12. On 16/12 it is replaced by the real Stone balance that morning.",
+            "pt": "Projeção feita no sábado 12/12. Em 16/12 é substituída pelo saldo real da Stone naquela manhã."
           }
         },
         "checks": {
-          "horizonEnd": 1401.25,
-          "wednesdayMorning": 1401.25,
-          "lowestDayBeforeNextWednesday": 1672.25,
-          "projectedCashWednesdayMorning": 5720.25,
-          "maxDebtByWednesdayCash": 1401.25,
-          "lowestProjectedDayEnd": 3672.25,
-          "lowestDay": "2026-12-11",
+          "horizonEnd": -53.29,
+          "wednesdayMorning": -53.29,
+          "lowestDayBeforeNextWednesday": 1133.91,
+          "projectedCashWednesdayMorning": 4265.71,
+          "maxDebtByWednesdayCash": -53.29,
+          "lowestProjectedDayEnd": 3133.91,
+          "lowestDay": "2026-12-12",
           "dayEndBalancesBeforePix": [
             {
-              "date": "2026-12-11",
-              "balance": 3672.25
-            },
-            {
               "date": "2026-12-12",
-              "balance": 4318.97
+              "balance": 3133.91
             },
             {
               "date": "2026-12-13",
-              "balance": 5181.68
+              "balance": 3906.79
             },
             {
               "date": "2026-12-14",
-              "balance": 4964.39
+              "balance": 3599.67
             },
             {
               "date": "2026-12-15",
-              "balance": 5720.25
+              "balance": 4265.71
             }
           ],
           "note": {
@@ -1430,21 +1483,21 @@
         },
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 5.720,25 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 1.401,25. It rests on sales money-in of R$ 1.886,11 a day (14-day average less 10%), rent part 1 (R$ 900,00) still leaving the account and no owner draw on Monday 14/12 (Owner: Troy). A weak week like 09/12 (R$ 500,67 in) would shrink it.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 5.720,25 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 1.401,25. Depende de entradas de vendas de R$ 1.886,11 por dia (média de 14 dias menos 10%), do aluguel parte 1 (R$ 900,00) ainda saindo da conta e de nenhuma retirada na segunda 14/12 (Owner: Troy). Uma semana fraca como 09/12 (R$ 500,67 de entrada) reduziria isso."
+          "en": "Projected cash Wednesday 16/12 morning R$ 4.265,71 less restock R$ 2.319,00 less the R$ 2.000,00 floor = -R$ 53,29. It rests on sales money-in of R$ 1.871,43 a day (14-day average less 10%), Manager: Lucas pay (R$ 1.080,00) on Monday and no owner draw on Monday 14/12 (Owner: Troy). The 11/12 supplier, soda and rent payments (R$ 3.417,49) used the room that existed yesterday.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 4.265,71 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = -R$ 53,29. Depende de entradas de vendas de R$ 1.871,43 por dia (média de 14 dias menos 10%), do pagamento do Gerente: Lucas (R$ 1.080,00) na segunda e de nenhuma retirada na segunda 14/12 (Owner: Troy). Os pagamentos de 11/12 a fornecedores, refrigerante e aluguel (R$ 3.417,49) consumiram a folga que existia ontem."
         },
-        "maxSafeDebtPayment": 1401.25,
-        "recommendedDebtPix": 1400.0,
+        "maxSafeDebtPayment": 0.0,
+        "recommendedDebtPix": 0.0,
         "restockPix": 2319.0,
-        "recommendedTotalPix": 3719.0,
+        "recommendedTotalPix": 2319.0,
         "recommendedNote": {
-          "en": "Plan for Wednesday 16/12: pay R$ 3.719,00 to Boutique: R$ 2.319,00 restock plus R$ 1.400,00 on the old debt (rounded down to R$ 10,00). Projection only; recompute on the morning of 16/12 with the real balance. Restock assumed R$ 2.319,00; Manager: Lucas reported only R$ 1.869,00 received on 09/12, so the real restock may be lower and the debt part higher.",
-          "pt": "Plano para quarta 16/12: pagar R$ 3.719,00 para a Boutique: R$ 2.319,00 de reposição mais R$ 1.400,00 da dívida antiga (arredondado para baixo em R$ 10,00). Só projeção; recalcular na manhã de 16/12 com o saldo real. Reposição assumida R$ 2.319,00; o Gerente: Lucas informou só R$ 1.869,00 recebidos em 09/12, então a reposição real pode ser menor e a parte da dívida maior."
+          "en": "Plan for Wednesday 16/12: pay R$ 2.319,00 to Boutique: R$ 2.319,00 restock only, R$ 0,00 on the old debt. Even the restock alone is projected to leave about R$ 1.946,71, under the R$ 2.000,00 floor. Recheck each morning. Projection only; recompute on the morning of 16/12 with the real balance. Restock assumed R$ 2.319,00; Manager: Lucas reported only R$ 1.869,00 received on 09/12, so the real restock may be lower and the debt part higher.",
+          "pt": "Plano para quarta 16/12: pagar R$ 2.319,00 para a Boutique: R$ 2.319,00 de reposição apenas, R$ 0,00 da dívida antiga. Só a reposição já deixaria cerca de R$ 1.946,71, abaixo do piso de R$ 2.000,00. Reavaliar toda manhã. Só projeção; recalcular na manhã de 16/12 com o saldo real. Reposição assumida R$ 2.319,00; o Gerente: Lucas informou só R$ 1.869,00 recebidos em 09/12, então a reposição real pode ser menor e a parte da dívida maior."
         },
         "alternatives": {
           "maxDebtWithPreRentFloor": 0.0,
           "preRentFloor": 3500.0,
-          "maxDebtIfRestockIsOsMedian": 920.25,
+          "maxDebtIfRestockIsOsMedian": 0.0,
           "osMedianRestock": 2800.0,
           "note": {
             "en": "Alternatives only.",
@@ -1452,6 +1505,121 @@
           }
         },
         "ownerDraw": {
+          "rule": {
+            "en": "Owner draws capped at R$ 1.800/week combined (Owner: Troy, 08/12)",
+            "pt": "Retiradas limitadas a R$ 1.800/semana combinadas (Owner: Troy, 08/12)"
+          },
+          "capPerWeek": 1800.0,
+          "chargedTo": "bar",
+          "usedInForecast": 1800.0,
+          "vilaOwnerDraws": {
+            "en": "Vila: none in the data. Only a R$ 1,00 test Pix to Owner: Ana Paula on 06/11. Vila owner draws counted as R$ 0,00.",
+            "pt": "Vila: nenhuma nos dados. Só um Pix de teste de R$ 1,00 para Owner: Ana Paula em 06/11. Retiradas da Vila contadas como R$ 0,00."
+          },
+          "weeks": [
+            {
+              "weekStart": "2026-09-14",
+              "weekLabel": "14/09 to 20/09",
+              "amount": 2000.0,
+              "overCap": true,
+              "overBy": 200.0
+            },
+            {
+              "weekStart": "2026-09-21",
+              "weekLabel": "21/09 to 27/09",
+              "amount": 2080.0,
+              "overCap": true,
+              "overBy": 280.0
+            },
+            {
+              "weekStart": "2026-09-28",
+              "weekLabel": "28/09 to 04/10",
+              "amount": 2500.0,
+              "overCap": true,
+              "overBy": 700.0
+            },
+            {
+              "weekStart": "2026-10-05",
+              "weekLabel": "05/10 to 11/10",
+              "amount": 2000.0,
+              "overCap": true,
+              "overBy": 200.0
+            },
+            {
+              "weekStart": "2026-10-12",
+              "weekLabel": "12/10 to 18/10",
+              "amount": 2000.0,
+              "overCap": true,
+              "overBy": 200.0
+            },
+            {
+              "weekStart": "2026-10-19",
+              "weekLabel": "19/10 to 25/10",
+              "amount": 2000.0,
+              "overCap": true,
+              "overBy": 200.0
+            },
+            {
+              "weekStart": "2026-10-26",
+              "weekLabel": "26/10 to 01/11",
+              "amount": 2250.0,
+              "overCap": true,
+              "overBy": 450.0
+            },
+            {
+              "weekStart": "2026-11-02",
+              "weekLabel": "02/11 to 08/11",
+              "amount": 2200.0,
+              "overCap": true,
+              "overBy": 400.0
+            },
+            {
+              "weekStart": "2026-11-09",
+              "weekLabel": "09/11 to 15/11",
+              "amount": 2350.0,
+              "overCap": true,
+              "overBy": 550.0
+            },
+            {
+              "weekStart": "2026-11-16",
+              "weekLabel": "16/11 to 22/11",
+              "amount": 1800.0,
+              "overCap": false,
+              "overBy": 0.0
+            },
+            {
+              "weekStart": "2026-11-23",
+              "weekLabel": "23/11 to 29/11",
+              "amount": 1800.0,
+              "overCap": false,
+              "overBy": 0.0
+            },
+            {
+              "weekStart": "2026-11-30",
+              "weekLabel": "30/11 to 06/12",
+              "amount": 1900.0,
+              "overCap": true,
+              "overBy": 100.0
+            },
+            {
+              "weekStart": "2026-12-07",
+              "weekLabel": "07/12 to 13/12",
+              "amount": 1700.0,
+              "overCap": false,
+              "overBy": 0.0
+            }
+          ],
+          "paces": {
+            "stated12Dec07": 2100.0,
+            "twelveWeekAverage": 2073.33,
+            "lastFourFullWeeksAverage": 1800.0,
+            "sinceNov02Average": 1958.33
+          },
+          "freedPerWeek": {
+            "vsStated2100": 300.0,
+            "vsTwelveWeekAverage": 273.33,
+            "vsLastFourWeeks": 0.0
+          },
           "thisWeek": {
             "week": "07/12 to 13/12",
             "alreadyPaid": 1700.0,
@@ -1464,6 +1632,14 @@
               "en": "No owner draw since 07/12. Owner: Troy decided R$ 0,00 for Monday 14/12. Within the cap.",
               "pt": "Nenhuma retirada desde 07/12. O Owner: Troy decidiu R$ 0,00 para segunda 14/12. Dentro do limite."
             }
+          },
+          "note": {
+            "en": "Old pace was about R$ 2.100,00 a week (12-07 package). The average of the 12 full weeks from 14/09 is R$ 2.073,33. The last four weeks were already near the cap (R$ 1.800,00), so the cap frees R$ 300,00 a week against the stated pace but little against the last four weeks. Every R$ 1.800,00 still leaves Barcarena for the owner and is not available for the debt.",
+            "pt": "O ritmo antigo era cerca de R$ 2.100,00 por semana (pacote de 07/12). A média das 12 semanas completas desde 14/09 é R$ 2.073,33. As últimas quatro semanas já estavam perto do limite (R$ 1.800,00), então o limite libera R$ 300,00 por semana frente ao ritmo informado, mas pouco frente às últimas quatro semanas. Os R$ 1.800,00 continuam saindo da Barcarena e não ficam disponíveis para a dívida."
+          },
+          "exceptions": {
+            "en": "Weeks over R$ 1.800,00: 14/09 to 20/09 R$ 2.000,00, 21/09 to 27/09 R$ 2.080,00, 28/09 to 04/10 R$ 2.500,00, 05/10 to 11/10 R$ 2.000,00, 12/10 to 18/10 R$ 2.000,00, 19/10 to 25/10 R$ 2.000,00, 26/10 to 01/11 R$ 2.250,00, 02/11 to 08/11 R$ 2.200,00, 09/11 to 15/11 R$ 2.350,00, 30/11 to 06/12 R$ 1.900,00. The most recent was 30/11 to 06/12 (R$ 1.900,00, R$ 100,00 over). All of these are before the cap was set on 08/12. From now on any week above R$ 1.800,00 is an exception.",
+            "pt": "Semanas acima de R$ 1.800,00: 14/09 to 20/09 R$ 2.000,00, 21/09 to 27/09 R$ 2.080,00, 28/09 to 04/10 R$ 2.500,00, 05/10 to 11/10 R$ 2.000,00, 12/10 to 18/10 R$ 2.000,00, 19/10 to 25/10 R$ 2.000,00, 26/10 to 01/11 R$ 2.250,00, 02/11 to 08/11 R$ 2.200,00, 09/11 to 15/11 R$ 2.350,00, 30/11 to 06/12 R$ 1.900,00. A mais recente foi 30/11 a 06/12 (R$ 1.900,00, R$ 100,00 acima). Todas são anteriores ao limite definido em 08/12. De agora em diante, qualquer semana acima de R$ 1.800,00 é exceção."
           }
         },
         "payoff": {
@@ -1473,135 +1649,145 @@
             19253.0,
             19280.0
           ],
-          "firstPayment": 1400,
+          "firstPayment": 0,
           "weeklyCapacity4WeekAverage": 793.34,
-          "weeks": 24,
-          "payoffDate": "2027-05-26",
+          "weeks": 25,
+          "payoffDate": "2027-06-09",
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 1400,
-              "debtAfter": 17880.0
+              "extra": 0.0,
+              "debtAfter": 19280.0
             },
             {
               "date": "2026-12-23",
               "extra": 793.34,
-              "debtAfter": 17086.66
+              "debtAfter": 18486.66
             },
             {
               "date": "2026-12-30",
               "extra": 793.34,
-              "debtAfter": 16293.32
+              "debtAfter": 17693.32
             },
             {
               "date": "2027-01-06",
               "extra": 793.34,
-              "debtAfter": 15499.98
+              "debtAfter": 16899.98
             },
             {
               "date": "2027-01-13",
               "extra": 793.34,
-              "debtAfter": 14706.64
+              "debtAfter": 16106.64
             },
             {
               "date": "2027-01-20",
               "extra": 793.34,
-              "debtAfter": 13913.3
+              "debtAfter": 15313.3
             },
             {
               "date": "2027-01-27",
               "extra": 793.34,
-              "debtAfter": 13119.96
+              "debtAfter": 14519.96
             },
             {
               "date": "2027-02-03",
               "extra": 793.34,
-              "debtAfter": 12326.62
+              "debtAfter": 13726.62
             },
             {
               "date": "2027-02-10",
               "extra": 793.34,
-              "debtAfter": 11533.28
+              "debtAfter": 12933.28
             },
             {
               "date": "2027-02-17",
               "extra": 793.34,
-              "debtAfter": 10739.94
+              "debtAfter": 12139.94
             },
             {
               "date": "2027-02-24",
               "extra": 793.34,
-              "debtAfter": 9946.6
+              "debtAfter": 11346.6
             },
             {
               "date": "2027-03-03",
               "extra": 793.34,
-              "debtAfter": 9153.26
+              "debtAfter": 10553.26
             },
             {
               "date": "2027-03-10",
               "extra": 793.34,
-              "debtAfter": 8359.92
+              "debtAfter": 9759.92
             },
             {
               "date": "2027-03-17",
               "extra": 793.34,
-              "debtAfter": 7566.58
+              "debtAfter": 8966.58
             },
             {
               "date": "2027-03-24",
               "extra": 793.34,
-              "debtAfter": 6773.24
+              "debtAfter": 8173.24
             },
             {
               "date": "2027-03-31",
               "extra": 793.34,
-              "debtAfter": 5979.9
+              "debtAfter": 7379.9
             },
             {
               "date": "2027-04-07",
               "extra": 793.34,
-              "debtAfter": 5186.56
+              "debtAfter": 6586.56
             },
             {
               "date": "2027-04-14",
               "extra": 793.34,
-              "debtAfter": 4393.22
+              "debtAfter": 5793.22
             },
             {
               "date": "2027-04-21",
               "extra": 793.34,
-              "debtAfter": 3599.88
+              "debtAfter": 4999.88
             },
             {
               "date": "2027-04-28",
               "extra": 793.34,
-              "debtAfter": 2806.54
+              "debtAfter": 4206.54
             },
             {
               "date": "2027-05-05",
               "extra": 793.34,
-              "debtAfter": 2013.2
+              "debtAfter": 3413.2
             },
             {
               "date": "2027-05-12",
               "extra": 793.34,
-              "debtAfter": 1219.86
+              "debtAfter": 2619.86
             },
             {
               "date": "2027-05-19",
               "extra": 793.34,
-              "debtAfter": 426.52
+              "debtAfter": 1826.52
             },
             {
               "date": "2027-05-26",
-              "extra": 426.52,
+              "extra": 793.34,
+              "debtAfter": 1033.18
+            },
+            {
+              "date": "2027-06-02",
+              "extra": 793.34,
+              "debtAfter": 239.84
+            },
+            {
+              "date": "2027-06-09",
+              "extra": 239.84,
               "debtAfter": 0.0
             }
           ],
           "sensitivityByDebt": {
-            "19253": "2027-05-26",
-            "19280": "2027-05-26"
+            "19253": "2027-06-09",
+            "19280": "2027-06-09"
           },
           "conservative": {
             "basis": {
@@ -1616,7 +1802,7 @@
             }
           },
           "twoWeekAverageCapacity": 1109.38,
-          "payoffAtTwoWeekCapacity": "2027-04-14",
+          "payoffAtTwoWeekCapacity": "2027-04-21",
           "fourWeeks": [
             {
               "week": "10/11-16/11",
@@ -1665,13 +1851,13 @@
           },
           "ifOwnerDrawsAtOldPace2100": {
             "weeklyCapacity": 493.34,
-            "payoffDate": "2027-09-01",
-            "weeksLater": 14
+            "payoffDate": "2027-09-22",
+            "weeksLater": 15
           },
           "ifOwnerDrawsStayZero": {
             "weeklyCapacity": 2593.34,
-            "payoffDate": "2027-02-03",
-            "weeksEarlier": 16,
+            "payoffDate": "2027-02-10",
+            "weeksEarlier": 17,
             "note": {
               "en": "Upside only, not the plan: capacity if the R$ 1.800,00 weekly owner draw stayed at R$ 0,00 every week (the 4-week average assumes the cap).",
               "pt": "Só cenário, não é o plano: capacidade se a retirada semanal de R$ 1.800,00 ficasse em R$ 0,00 toda semana (a média de 4 semanas assume o limite)."
@@ -1716,7 +1902,8 @@
             "pt": "Pago em 09/12 15h23: R$ 2.319,00. O Gerente: Lucas informou recebido R$ 1.869,00 e dívida atual R$ 19.280,00 (conta do Owner: Troy: R$ 19.253,00, diferença de R$ 27 pendente). Nenhum pagamento à Boutique desde então. Próximo Pix na quarta 16/12, tratado no pagamento semanal."
           },
           "last28DaysTotal": 12338.0,
-          "avgPerWeek28Days": 3084.5
+          "avgPerWeek28Days": 3084.5,
+          "expectedAmount": 3259.5
         },
         {
           "id": "bar-rent-1",
@@ -1734,23 +1921,23 @@
             900.0,
             900.0
           ],
-          "paymentsSeen": 2,
-          "lastPaidDate": "2026-11-10",
+          "paymentsSeen": 3,
+          "lastPaidDate": "2026-12-11",
           "lastPaidAmount": 900.0,
-          "nextExpectedDate": "2026-12-11",
+          "nextExpectedDate": "2027-01-10",
           "nextExpectedNote": {
-            "en": "Was due 10/12. Not paid from Stone by 11/12 08:12.",
-            "pt": "Venceu 10/12. Não pago pela Stone até 11/12 08h12."
+            "en": "Next around 10/01/2027.",
+            "pt": "Próximo por volta de 10/01/2027."
           },
-          "status": "overdue",
+          "status": "ok",
           "confidence": "high",
-          "forecastAmountBefore16Dec": 900.0,
+          "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "R$ 900,00 on all 3 payments (10/09, 11/10, 10/11). Manager: Lucas said \"Aluguel\" on 10/12 as the payment he was about to make, but no rent debit appears in Stone through 11/12 08:12. It may have been paid in cash or from another account, or is still pending: ask Manager: Lucas. The forecast still assumes R$ 900,00 leaves this account.",
-            "pt": "R$ 900,00 nos 3 pagamentos (10/09, 11/10, 10/11). O Gerente: Lucas disse \"Aluguel\" em 10/12 como o pagamento que ia fazer, mas nenhum débito de aluguel aparece na Stone até 11/12 08h12. Pode ter sido pago em dinheiro ou de outra conta, ou ainda está pendente: perguntar ao Gerente: Lucas. A previsão ainda assume que R$ 900,00 saem desta conta."
+            "en": "Paid 11/12 14:40, R$ 900,00 (one day late; Manager: Lucas said on 11/12 he forgot to pay it on 10/12). Same amount as the 3 earlier payments.",
+            "pt": "Pago em 11/12 14h40, R$ 900,00 (um dia de atraso; o Gerente: Lucas disse em 11/12 que esqueceu de pagar em 10/12). Mesmo valor dos 3 pagamentos anteriores."
           },
-          "last28DaysTotal": 0.0,
-          "avgPerWeek28Days": 0.0,
+          "last28DaysTotal": 900.0,
+          "avgPerWeek28Days": 225.0,
           "expectedAmount": 900.0
         },
         {
@@ -1922,7 +2109,8 @@
             "pt": "Fora da previsão porque a cadência é desconhecida."
           },
           "last28DaysTotal": 87.97,
-          "avgPerWeek28Days": 21.99
+          "avgPerWeek28Days": 21.99,
+          "expectedAmount": 58.98
         },
         {
           "id": "bar-gas",
@@ -1937,10 +2125,10 @@
           },
           "typicalAmount": 162.0,
           "amountRange": [
-            12.0,
+            44.0,
             216.0
           ],
-          "paymentsSeen": 5,
+          "paymentsSeen": 4,
           "lastPaidDate": "2026-11-21",
           "lastPaidAmount": 216.0,
           "nextExpectedDate": "2026-12-12",
@@ -1952,11 +2140,12 @@
           "confidence": "low",
           "forecastAmountBefore16Dec": 216.0,
           "note": {
-            "en": "Last 21/11 R$ 216,00 (20 days ago). About every 3 weeks, so one delivery is assumed by 12/12.",
-            "pt": "Último 21/11 R$ 216,00 (há 20 dias). Cerca de a cada 3 semanas, então uma entrega é assumida até 12/12."
+            "en": "Last 21/11 R$ 216,00 (21 days ago). About every 3 weeks, so one delivery is assumed by 12/12.",
+            "pt": "Último 21/11 R$ 216,00 (há 21 dias). Cerca de a cada 3 semanas, então uma entrega é assumida até 12/12."
           },
           "last28DaysTotal": 216.0,
-          "avgPerWeek28Days": 54.0
+          "avgPerWeek28Days": 54.0,
+          "expectedAmount": 162.0
         },
         {
           "id": "bar-manager",
@@ -1990,7 +2179,8 @@
             "pt": "R$ 1.080,00 toda semana; último 05/12 (sábado). Próximo esperado de sáb 12/12 a seg 14/12 (segunda 14/12 segundo o Owner: Troy em 10/12)."
           },
           "last28DaysTotal": 4320.0,
-          "avgPerWeek28Days": 1080.0
+          "avgPerWeek28Days": 1080.0,
+          "expectedAmount": 1080.0
         },
         {
           "id": "bar-owner",
@@ -2008,7 +2198,7 @@
             80.0,
             2500.0
           ],
-          "paymentsSeen": 16,
+          "paymentsSeen": 15,
           "lastPaidDate": "2026-12-07",
           "lastPaidAmount": 1700.0,
           "nextExpectedDate": "2026-12-14",
@@ -2021,7 +2211,8 @@
             "pt": "O Owner: Troy decidiu R$ 0,00 para segunda 14/12 (Owner: Troy e Owner: Paula não vão tirar nada esta semana para pagar a dívida). Semana 07/12 a 13/12: R$ 1.700,00 pagos em 07/12. O limite de R$ 1.800,00/semana continua como regra."
           },
           "last28DaysTotal": 7200.0,
-          "avgPerWeek28Days": 1800.0
+          "avgPerWeek28Days": 1800.0,
+          "expectedAmount": 1800.0
         },
         {
           "id": "bar-beverages",
@@ -2034,14 +2225,14 @@
             "en": "weekly, Friday to Sunday",
             "pt": "semanal, de sexta a domingo"
           },
-          "typicalAmount": 1095.0,
+          "typicalAmount": 950.0,
           "amountRange": [
             300.0,
             1865.0
           ],
-          "paymentsSeen": 12,
-          "lastPaidDate": "2026-12-06",
-          "lastPaidAmount": 900.0,
+          "paymentsSeen": 13,
+          "lastPaidDate": "2026-12-11",
+          "lastPaidAmount": 1000.0,
           "nextExpectedDate": "2026-12-12",
           "nextExpectedNote": {
             "en": "Estimated 11/12 to 13/12.",
@@ -2054,8 +2245,9 @@
             "en": "Included in the variable beverage line.",
             "pt": "Incluído na linha variável de bebidas."
           },
-          "last28DaysTotal": 3990.0,
-          "avgPerWeek28Days": 997.5
+          "last28DaysTotal": 4990.0,
+          "avgPerWeek28Days": 1247.5,
+          "expectedAmount": 950.0
         },
         {
           "id": "bar-mateus",
@@ -2068,14 +2260,14 @@
             "en": "about 2 times a week, amounts vary",
             "pt": "cerca de 2 vezes por semana, valores variam"
           },
-          "typicalAmount": 923.97,
+          "typicalAmount": 708.67,
           "amountRange": [
             26.98,
             2220.69
           ],
-          "paymentsSeen": 26,
-          "lastPaidDate": "2026-12-07",
-          "lastPaidAmount": 261.2,
+          "paymentsSeen": 28,
+          "lastPaidDate": "2026-12-11",
+          "lastPaidAmount": 1011.49,
           "nextExpectedDate": null,
           "nextExpectedNote": {
             "en": "Date not predictable; expect one within 3 to 4 days.",
@@ -2088,8 +2280,9 @@
             "en": "Included in the variable supplier line.",
             "pt": "Incluído na linha variável de fornecedores."
           },
-          "last28DaysTotal": 5761.64,
-          "avgPerWeek28Days": 1440.41
+          "last28DaysTotal": 7178.98,
+          "avgPerWeek28Days": 1794.75,
+          "expectedAmount": 708.67
         },
         {
           "id": "bar-atacadao",
@@ -2123,7 +2316,8 @@
             "pt": "Incluído na linha variável de fornecedores."
           },
           "last28DaysTotal": 3937.99,
-          "avgPerWeek28Days": 984.5
+          "avgPerWeek28Days": 984.5,
+          "expectedAmount": 1246.0
         },
         {
           "id": "bar-portugal",
@@ -2157,7 +2351,8 @@
             "pt": "Papel não confirmado. R$ 270,60 em 09/12 voltou ao normal depois de R$ 1.103,30 em 04/12. Incluído na linha variável de fornecedores."
           },
           "last28DaysTotal": 2133.8,
-          "avgPerWeek28Days": 533.45
+          "avgPerWeek28Days": 533.45,
+          "expectedAmount": 405.25
         },
         {
           "id": "bar-mercurio",
@@ -2191,7 +2386,8 @@
             "pt": "Dois pagamentos em 02/12 e 03/12 (R$ 606,00 e R$ 1.141,80)."
           },
           "last28DaysTotal": 2409.9,
-          "avgPerWeek28Days": 602.47
+          "avgPerWeek28Days": 602.47,
+          "expectedAmount": 634.05
         },
         {
           "id": "bar-supercentral",
@@ -2225,7 +2421,8 @@
             "pt": "Incluído na linha variável de fornecedores."
           },
           "last28DaysTotal": 427.09,
-          "avgPerWeek28Days": 106.77
+          "avgPerWeek28Days": 106.77,
+          "expectedAmount": 199.13
         },
         {
           "id": "bar-logui",
@@ -2259,7 +2456,8 @@
             "pt": "R$ 386,78 em 08/12, primeiro pagamento desde 20/10 (antes R$ 526,80 e R$ 284,50). Incluído na linha variável de fornecedores."
           },
           "last28DaysTotal": 386.78,
-          "avgPerWeek28Days": 96.69
+          "avgPerWeek28Days": 96.69,
+          "expectedAmount": 386.78
         },
         {
           "id": "bar-pantoja",
@@ -2293,7 +2491,8 @@
             "pt": "Fornecedor pequeno."
           },
           "last28DaysTotal": 310.28,
-          "avgPerWeek28Days": 77.57
+          "avgPerWeek28Days": 77.57,
+          "expectedAmount": 120.59
         },
         {
           "id": "bar-platform",
@@ -2362,7 +2561,8 @@
             "pt": "Cinco Pix em set e out (até R$ 430,00), nenhum desde 19/10. Papel desconhecido. Perguntar ao Gerente: Lucas."
           },
           "last28DaysTotal": 0.0,
-          "avgPerWeek28Days": 0.0
+          "avgPerWeek28Days": 0.0,
+          "expectedAmount": 256.25
         },
         {
           "id": "bar-pest",
@@ -2396,7 +2596,8 @@
             "pt": "Dedetização R$ 250,00 em 13/10."
           },
           "last28DaysTotal": 0.0,
-          "avgPerWeek28Days": 0.0
+          "avgPerWeek28Days": 0.0,
+          "expectedAmount": 250.0
         },
         {
           "id": "bar-stonedebit",
@@ -2430,7 +2631,8 @@
             "pt": "R$ 75,53 em 30/11. Recebíveis de cartão iguais voltaram em 30/11 e 01/12."
           },
           "last28DaysTotal": 75.53,
-          "avgPerWeek28Days": 18.88
+          "avgPerWeek28Days": 18.88,
+          "expectedAmount": 75.53
         },
         {
           "id": "bar-staff",
@@ -2445,7 +2647,7 @@
           },
           "typicalAmount": null,
           "amountRange": null,
-          "paymentsSeen": 122,
+          "paymentsSeen": 121,
           "lastPaidDate": "2026-12-10",
           "lastPaidAmount": 240.0,
           "nextExpectedDate": null,
@@ -2461,7 +2663,8 @@
             "pt": "Incluído na linha variável de equipe. Valor fixo por pessoa por dia desconhecido. Perguntar ao Gerente: Lucas."
           },
           "last28DaysTotal": 6727.8,
-          "avgPerWeek28Days": 1681.95
+          "avgPerWeek28Days": 1681.95,
+          "expectedAmount": null
         },
         {
           "id": "bar-other-small",
@@ -2492,7 +2695,8 @@
             "pt": "Incluído na linha variável sem mapeamento."
           },
           "last28DaysTotal": 2009.67,
-          "avgPerWeek28Days": 502.42
+          "avgPerWeek28Days": 502.42,
+          "expectedAmount": null
         },
         {
           "id": "bar-card-fees",
@@ -2523,7 +2727,8 @@
             "pt": "R$ 198,84 nos últimos 28 dias, já líquida nas vendas. A taxa de cartão (MDR) é descontada antes do repasse e não aparece no extrato."
           },
           "last28DaysTotal": 198.84,
-          "avgPerWeek28Days": 49.71
+          "avgPerWeek28Days": 49.71,
+          "expectedAmount": null
         },
         {
           "id": "bar-taxes",
@@ -2552,7 +2757,8 @@
           "note": {
             "en": "No tax, DAS, INSS, FGTS payment in any statement on file (Sep to 09/12). Possibly paid elsewhere. Not in the forecast.",
             "pt": "Nenhum pagamento de imposto, DAS, INSS ou FGTS em nenhum extrato (set a 09/12). Talvez pago em outro lugar. Fora da previsão."
-          }
+          },
+          "expectedAmount": null
         },
         {
           "id": "bar-loans",
@@ -2581,7 +2787,8 @@
           "note": {
             "en": "No loan, financing or installment payments appear in any statement on file. Confirm with Manager: Lucas.",
             "pt": "Nenhum pagamento de empréstimo, financiamento ou parcela aparece nos extratos. Confirmar com o Gerente: Lucas."
-          }
+          },
+          "expectedAmount": null
         },
         {
           "id": "bar-masseira",
@@ -2646,8 +2853,8 @@
     },
     {
       "id": "vila",
-      "asOf": "2026-12-11",
-      "bankBalance": 2056.12,
+      "asOf": "2026-12-12",
+      "bankBalance": 1667.91,
       "reserva": null,
       "debt": {
         "supplier": "Boutique",
@@ -2713,7 +2920,7 @@
           3515.0
         ],
         "osShownNow": 3515.0,
-        "updatedOn": "2026-12-11",
+        "updatedOn": "2026-12-12",
         "estimateBasis": {
           "en": "Manager: Lucas, 09/12 evening: debt before R$ 6.101,00, received R$ 611,00, paid R$ 3.197,00, debt now R$ 3.515,00. Owner: Troy math agrees. No Boutique payment since 09/12.",
           "pt": "Gerente: Lucas, noite de 09/12: dívida antes R$ 6.101,00, recebido R$ 611,00, pago R$ 3.197,00, dívida atual R$ 3.515,00. A conta do Owner: Troy confere. Nenhum pagamento à Boutique desde 09/12."
@@ -2749,17 +2956,22 @@
       "plan": [
         {
           "date": "2026-12-16",
-          "extra": 1490,
-          "debtAfter": 2025.0
+          "extra": 370,
+          "debtAfter": 3145.0
         },
         {
           "date": "2026-12-23",
           "extra": 1220.04,
-          "debtAfter": 804.96
+          "debtAfter": 1924.96
         },
         {
           "date": "2026-12-30",
-          "extra": 804.96,
+          "extra": 1220.04,
+          "debtAfter": 704.92
+        },
+        {
+          "date": "2027-01-06",
+          "extra": 704.92,
           "debtAfter": 0.0
         }
       ],
@@ -2879,7 +3091,8 @@
           "lastPaidAmount": 107.5,
           "status": "unseen-possibly-overdue",
           "confidence": "low",
-          "note": "Monthly internet about R$ 107. Paid Sep 25 and Oct 27. Next is around Nov 26. Only two occurrences, so confidence is medium."
+          "note": "Monthly internet about R$ 107. Paid Sep 25 and Oct 27. Next is around Nov 26. Only two occurrences, so confidence is medium.",
+          "nextExpectedDate": null
         },
         {
           "id": "vila-claro",
@@ -2919,7 +3132,8 @@
           "lastPaidAmount": 975.0,
           "status": "ok",
           "confidence": "low",
-          "note": "awaiting confirmation. The R$ 125/day rate is not visible as a daily Pix; withdrawals are lumpy. Weekly totals (excluding the partial first week) range R$ 11,00 to R$ 2.475,00, median R$ 840,00. Monthly totals were about R$ 3.587 in September and R$ 3.633 in October, close to 30 × R$ 125 = R$ 3.750, but payments are bunched. Last tickets on file were R$ 850,00 on Nov 9 and R$ 600,00 on Nov 15. Expected amount is the weekly total median, not a daily rate. Last week's total R$ 1.450,00 is more than 25% off the weekly median. A Nov 15 Pix of R$ 600,00 and a Nov 16 Pix of R$ 400,00 went to Unmapped payee: Thiago Efraim Lima Maia. Role unknown. Those Pix are not booked as this obligation and are not booked as staff pay. Pending Owner: Troy."
+          "note": "awaiting confirmation. The R$ 125/day rate is not visible as a daily Pix; withdrawals are lumpy. Weekly totals (excluding the partial first week) range R$ 11,00 to R$ 2.475,00, median R$ 840,00. Monthly totals were about R$ 3.587 in September and R$ 3.633 in October, close to 30 × R$ 125 = R$ 3.750, but payments are bunched. Last tickets on file were R$ 850,00 on Nov 9 and R$ 600,00 on Nov 15. Expected amount is the weekly total median, not a daily rate. Last week's total R$ 1.450,00 is more than 25% off the weekly median. A Nov 15 Pix of R$ 600,00 and a Nov 16 Pix of R$ 400,00 went to Unmapped payee: Thiago Efraim Lima Maia. Role unknown. Those Pix are not booked as this obligation and are not booked as staff pay. Pending Owner: Troy.",
+          "nextExpectedDate": "2026-12-14"
         },
         {
           "id": "vila-staff",
@@ -2929,7 +3143,7 @@
           },
           "category": "payroll",
           "cadence": "weekly",
-          "expectedAmount": 1103,
+          "expectedAmount": null,
           "amountRange": [
             707,
             1997
@@ -2938,7 +3152,8 @@
           "lastPaidAmount": 160.0,
           "status": "weekly-variable",
           "confidence": "high",
-          "note": "Aggregate of daily/shift staff Pix, not a single payee. Paid throughout the week, heaviest on Sunday and Monday. Weekly totals (excluding the partial first week) range R$ 707,00 to R$ 1.997,00, median R$ 1.103,00. Last complete week (Nov 9-15) totaled R$ 1.124,00."
+          "note": "Aggregate of daily/shift staff Pix, not a single payee. Paid throughout the week, heaviest on Sunday and Monday. Weekly totals (excluding the partial first week) range R$ 707,00 to R$ 1.997,00, median R$ 1.103,00. Last complete week (Nov 9-15) totaled R$ 1.124,00.",
+          "nextExpectedDate": null
         },
         {
           "id": "vila-beverages",
@@ -2949,16 +3164,17 @@
           "category": "supplier",
           "cadence": "weekly",
           "dueWeekday": "Saturday",
-          "expectedAmount": 495.0,
+          "expectedAmount": 449.0,
           "amountRange": [
             90,
             730
           ],
-          "lastPaidDate": "2026-12-06",
-          "lastPaidAmount": 478.0,
+          "lastPaidDate": "2026-12-11",
+          "lastPaidAmount": 420.0,
           "status": "weekly-variable",
           "confidence": "low",
-          "note": "Roughly weekly beverage supplier, often Friday or Saturday. On Nov 6 three payments of R$ 450,00 were sent and two were refunded the same day; only the net R$ 450,00 is counted."
+          "note": "Roughly weekly beverage supplier, often Friday or Saturday. On Nov 6 three payments of R$ 450,00 were sent and two were refunded the same day; only the net R$ 450,00 is counted.",
+          "nextExpectedDate": "2026-12-12"
         },
         {
           "id": "vila-mateus",
@@ -2978,7 +3194,8 @@
           "lastPaidAmount": 586.88,
           "status": "inactive",
           "confidence": "low",
-          "note": "awaiting confirmation. Seven supermarket purchases from Sep 5 to Nov 3, often weekend. Intervals are irregular (about 6-17 days). Last ticket R$ 586,88 on 2026-11-03, which is more than 25% above the per-ticket median if that holds. Last amount R$ 586,88 is more than 25% off the median R$ 317,02."
+          "note": "awaiting confirmation. Seven supermarket purchases from Sep 5 to Nov 3, often weekend. Intervals are irregular (about 6-17 days). Last ticket R$ 586,88 on 2026-11-03, which is more than 25% above the per-ticket median if that holds. Last amount R$ 586,88 is more than 25% off the median R$ 317,02.",
+          "nextExpectedDate": null
         },
         {
           "id": "vila-supplier-unconfirmed",
@@ -3018,7 +3235,8 @@
           "lastPaidAmount": 343.17,
           "status": "weekly-variable",
           "confidence": "low",
-          "note": "Four payments from Sep 6 to Oct 19. Nothing since Oct 19 (28 days). May be overdue or paused. Last amount R$ 69,89 is more than 25% off the median R$ 112,04."
+          "note": "Four payments from Sep 6 to Oct 19. Nothing since Oct 19 (28 days). May be overdue or paused. Last amount R$ 69,89 is more than 25% off the median R$ 112,04.",
+          "nextExpectedDate": null
         },
         {
           "id": "vila-atacadao",
@@ -3028,16 +3246,17 @@
           },
           "category": "supplier",
           "cadence": "one-off",
-          "expectedAmount": 610.64,
+          "expectedAmount": 805.32,
           "amountRange": [
             333,
             610.64
           ],
-          "lastPaidDate": "2026-12-06",
-          "lastPaidAmount": 1000.0,
+          "lastPaidDate": "2026-12-11",
+          "lastPaidAmount": 1100.8,
           "status": "weekly-variable",
           "confidence": "low",
-          "note": "Only two payments in the window (Sep 20 and Oct 3). Not a clear recurring cadence at this store, so it is not scheduled in the cash forecast. Last was R$ 610,64 on Oct 3. Last amount R$ 610,64 is more than 25% off the median R$ 471,82."
+          "note": "Only two payments in the window (Sep 20 and Oct 3). Not a clear recurring cadence at this store, so it is not scheduled in the cash forecast. Last was R$ 610,64 on Oct 3. Last amount R$ 610,64 is more than 25% off the median R$ 471,82.",
+          "nextExpectedDate": null
         },
         {
           "id": "vila-other-suppliers",
@@ -3071,13 +3290,13 @@
           ],
           "lastPaidDate": "2026-11-11",
           "lastPaidAmount": 279.99,
-          "status": "due-today",
+          "status": "overdue",
           "confidence": "high",
           "note": {
-            "en": "Monthly iFood / Tuna fee, last R$ 279,99 (around the 11th). Due today 11/12, not seen by 08:12.",
-            "pt": "Taxa mensal iFood / Tuna, última R$ 279,99 (por volta do dia 11). Vence hoje 11/12, não vista até 08h12."
+            "en": "Monthly iFood / Tuna fee, last R$ 279,99 on 11/11. Not seen on 11/12 (Barcarena paid its fee on 08/12). One day late or charged another way: ask Manager: Lucas. The forecast still takes it out of Vila.",
+            "pt": "Taxa mensal iFood / Tuna, última R$ 279,99 em 11/11. Não vista em 11/12 (a Barcarena pagou a dela em 08/12). Um dia de atraso ou cobrada de outro jeito: perguntar ao Gerente: Lucas. A previsão ainda tira da Vila."
           },
-          "nextExpectedDate": "2026-12-11"
+          "nextExpectedDate": "2026-12-12"
         },
         {
           "id": "vila-unclassified",
@@ -3103,16 +3322,18 @@
           },
           "category": "other",
           "cadence": "daily",
-          "expectedAmount": 3.16,
+          "expectedAmount": null,
           "amountRange": [
             10.38,
             31.88
           ],
-          "lastPaidDate": "2026-11-06",
+          "lastPaidDate": null,
           "status": "ok",
           "confidence": "low",
           "note": "Automatic Stone fees appeared as separate Tarifa rows on the prior Ton account through Nov 8, about R$ 22,14 per week. The current Stone MEI account (from Oct 29) has no separate fee rows in this window; fees are likely already netted in card receivables, as at Barcarena. Not added to the Pix cash forecast.",
-          "excludeFromCash": true
+          "excludeFromCash": true,
+          "lastPaidAmount": null,
+          "nextExpectedDate": null
         },
         {
           "id": "vila-energy",
@@ -3133,8 +3354,8 @@
           "status": "due-soon",
           "confidence": "high",
           "note": {
-            "en": "NOT paid as of 11/12 08:12. Manager: Lucas reported R$ 669,00 on 09/12; Owner: Troy OK to pay Sunday 13/12 or Monday 14/12 after sales. Last paid 12/11 R$ 650,37 (+2,9%, normal).",
-            "pt": "NÃO pago até 11/12 08h12. O Gerente: Lucas informou R$ 669,00 em 09/12; o Owner: Troy autorizou pagar domingo 13/12 ou segunda 14/12 depois das vendas. Último pago 12/11 R$ 650,37 (+2,9%, normal)."
+            "en": "NOT paid as of 12/12 07:49. Manager: Lucas reported R$ 669,00 on 09/12; Owner: Troy OK to pay Sunday 13/12 or Monday 14/12 after sales. Last paid 12/11 R$ 650,37 (+2,9%, normal).",
+            "pt": "NÃO pago até 12/12 07h49. O Gerente: Lucas informou R$ 669,00 em 09/12; o Owner: Troy autorizou pagar domingo 13/12 ou segunda 14/12 depois das vendas. Último pago 12/11 R$ 650,37 (+2,9%, normal)."
           },
           "nextExpectedDate": "2026-12-13"
         },
@@ -3146,19 +3367,20 @@
           },
           "category": "utility",
           "cadence": "weekly",
-          "expectedAmount": 216,
+          "expectedAmount": 216.0,
           "amountRange": [
             108,
             216
           ],
           "lastPaidDate": "2026-12-08",
           "lastPaidAmount": 216.0,
-          "status": "ok",
+          "status": "unusual-frequency",
           "confidence": "high",
           "note": {
             "en": "Manager: Lucas, 09/12: Vila gas is bought about weekly, about R$ 216. This time it ran out in 6 days (paid 02/12 and again 08/12). Not an unusual frequency.",
             "pt": "Gerente: Lucas, 09/12: o gás da Vila é comprado cerca de uma vez por semana, cerca de R$ 216. Desta vez acabou em 6 dias (pago em 02/12 e de novo em 08/12). Não é frequência incomum."
-          }
+          },
+          "nextExpectedDate": null
         }
       ],
       "alerts": [
@@ -3321,6 +3543,46 @@
             "en": "Vila internet (IBL, last 27/10) and phone (Claro, last 09/10) still not seen for November: possibly overdue or paid elsewhere.",
             "pt": "Internet (IBL, último 27/10) e telefone (Claro, último 09/10) da Vila ainda sem pagamento de novembro: talvez atrasados ou pagos em outro lugar."
           }
+        },
+        {
+          "date": "2026-12-12",
+          "severity": "warn",
+          "text": {
+            "en": "Stone 12/12 about 07:49 Belém: balance R$ 1.667,91, receivables R$ 0,00, 7-day sales R$ 7.571,24. No Boutique payment since 09/12. Debt R$ 3.515,00 (Manager: Lucas). Next Wednesday 16/12 max safe debt payment R$ 379,26 (projected); planned Pix R$ 997,00.",
+            "pt": "Stone 12/12 por volta de 07h49 Belém: saldo R$ 1.667,91, recebíveis R$ 0,00, vendas 7 dias R$ 7.571,24. Nenhum pagamento à Boutique desde 09/12. Dívida R$ 3.515,00 (Gerente: Lucas). Próxima quarta 16/12 pagamento máximo seguro R$ 379,26 (projetado); Pix planejado R$ 997,00."
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "severity": "warn",
+          "text": {
+            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 379,26; planned Pix R$ 997,00 = R$ 627,00 restock + R$ 370,00 debt (yesterday R$ 1.490,00). Binding: projected Wednesday cash R$ 2.006,26 less restock less the R$ 1.000,00 floor. The 11/12 Atacadão (R$ 1.100,80) and soda (R$ 420,00) payments lowered it.",
+            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 379,26; Pix planejado R$ 997,00 = R$ 627,00 de reposição + R$ 370,00 de dívida (ontem R$ 1.490,00). Limite: caixa projetado de quarta R$ 2.006,26 menos reposição menos o piso de R$ 1.000,00. Os pagamentos de 11/12 ao Atacadão (R$ 1.100,80) e refrigerante (R$ 420,00) reduziram o valor."
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "severity": "warn",
+          "text": {
+            "en": "Overdue: iFood / Tuna platform fee R$ 279,99 (around the 11th, last 11/11) not seen on 11/12. Energy R$ 669,00 still unpaid, planned Sunday 13/12 or Monday 14/12 after sales (Owner: Troy OK).",
+            "pt": "Atrasada: taxa de plataforma iFood / Tuna R$ 279,99 (por volta do dia 11, última 11/11) não vista em 11/12. Energia R$ 669,00 ainda não paga, prevista para domingo 13/12 ou segunda 14/12 depois das vendas (Owner: Troy autorizou)."
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "severity": "warn",
+          "text": {
+            "en": "Bills due 12/12 to 18/12 R$ 2.564,74 (platform R$ 279,99, internet R$ 107,50, energy R$ 669,00, Manager: Thiago about R$ 881,25, Boutique restock R$ 627,00 on 16/12) are above balance minus floor (R$ 667,91). They depend on this week sales (about R$ 969,48 a day expected).",
+            "pt": "Contas de 12/12 a 18/12 R$ 2.564,74 (plataforma R$ 279,99, internet R$ 107,50, energia R$ 669,00, Gerente: Thiago cerca de R$ 881,25, reposição Boutique R$ 627,00 em 16/12) acima do saldo menos o piso (R$ 667,91). Dependem das vendas da semana (cerca de R$ 969,48 por dia esperados)."
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "severity": "warn",
+          "text": {
+            "en": "Vila internet (IBL, last 27/10) and phone (Claro, last 09/10) still not seen for November: possibly overdue or paid elsewhere.",
+            "pt": "Internet (IBL, último 27/10) e telefone (Claro, último 09/10) da Vila ainda sem pagamento de novembro: talvez atrasados ou pagos em outro lugar."
+          }
         }
       ],
       "restockBasis": "cap",
@@ -3328,7 +3590,7 @@
         "en": "Last known R$ 2.043,97 (as of 07/12). Not visible under this login. Withdrawal needs the transaction PIN.",
         "pt": "Último valor conhecido R$ 2.043,97 (em 07/12). Não aparece neste login. O saque precisa do PIN da transação."
       },
-      "asOfTime": "2026-12-11T08:12:00-03:00",
+      "asOfTime": "2026-12-12T07:49:00-03:00",
       "planOptions": [
         {
           "id": "max-safe-paydown",
@@ -3344,34 +3606,39 @@
           ],
           "thisWeek": {
             "date": "2026-12-16",
-            "debtExtra": 1490.0,
+            "debtExtra": 370.0,
             "restockAssumed": 627.0,
-            "totalBoutiquePix": 2117.0,
-            "maxSafeExact": 1498.56,
+            "totalBoutiquePix": 997.0,
+            "maxSafeExact": 379.26,
             "projected": true
           },
           "weeklyCapacity4WeekAverage": 1220.04,
-          "payoffDate": "2026-12-30",
-          "weeks": 3,
+          "payoffDate": "2027-01-06",
+          "weeks": 4,
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 1490,
-              "debtAfter": 2025.0
+              "extra": 370,
+              "debtAfter": 3145.0
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 804.96
+              "debtAfter": 1924.96
             },
             {
               "date": "2026-12-30",
-              "extra": 804.96,
+              "extra": 1220.04,
+              "debtAfter": 704.92
+            },
+            {
+              "date": "2027-01-06",
+              "extra": 704.92,
               "debtAfter": 0.0
             }
           ],
           "payoffDateByDebt": {
-            "3515": "2026-12-30"
+            "3515": "2027-01-06"
           }
         }
       ],
@@ -3382,47 +3649,57 @@
         {
           "store": "vila",
           "severity": "warn",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 1.498,56; planned Pix R$ 2.117,00 = R$ 627,00 restock + R$ 1.490,00 debt. Binding: projected Wednesday cash R$ 3.125,56 less restock less the R$ 1.000,00 floor.",
-            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 1.498,56; Pix planejado R$ 2.117,00 = R$ 627,00 de reposição + R$ 1.490,00 de dívida. Limite: caixa projetado de quarta R$ 3.125,56 menos reposição menos o piso de R$ 1.000,00."
+            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 379,26; planned Pix R$ 997,00 = R$ 627,00 restock + R$ 370,00 debt (yesterday R$ 1.490,00). Binding: projected Wednesday cash R$ 2.006,26 less restock less the R$ 1.000,00 floor. The 11/12 Atacadão (R$ 1.100,80) and soda (R$ 420,00) payments lowered it.",
+            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 379,26; Pix planejado R$ 997,00 = R$ 627,00 de reposição + R$ 370,00 de dívida (ontem R$ 1.490,00). Limite: caixa projetado de quarta R$ 2.006,26 menos reposição menos o piso de R$ 1.000,00. Os pagamentos de 11/12 ao Atacadão (R$ 1.100,80) e refrigerante (R$ 420,00) reduziram o valor."
           },
           "category": "paydown"
         },
         {
           "store": "vila",
           "severity": "warn",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Due today 11/12: iFood / Tuna platform fee R$ 279,99 (not seen by 08:12). Energy R$ 669,00 still unpaid, planned Sunday 13/12 or Monday 14/12 after sales (Owner: Troy OK).",
-            "pt": "Vence hoje 11/12: taxa de plataforma iFood / Tuna R$ 279,99 (não vista até 08h12). Energia R$ 669,00 ainda não paga, prevista para domingo 13/12 ou segunda 14/12 depois das vendas (Owner: Troy autorizou)."
+            "en": "Overdue: iFood / Tuna platform fee R$ 279,99 (around the 11th, last 11/11) not seen on 11/12. Energy R$ 669,00 still unpaid, planned Sunday 13/12 or Monday 14/12 after sales (Owner: Troy OK).",
+            "pt": "Atrasada: taxa de plataforma iFood / Tuna R$ 279,99 (por volta do dia 11, última 11/11) não vista em 11/12. Energia R$ 669,00 ainda não paga, prevista para domingo 13/12 ou segunda 14/12 depois das vendas (Owner: Troy autorizou)."
+          },
+          "category": "obligation"
+        },
+        {
+          "store": "vila",
+          "severity": "warn",
+          "date": "2026-12-12",
+          "text": {
+            "en": "Bills due 12/12 to 18/12 R$ 2.564,74 (platform R$ 279,99, internet R$ 107,50, energy R$ 669,00, Manager: Thiago about R$ 881,25, Boutique restock R$ 627,00 on 16/12) are above balance minus floor (R$ 667,91). They depend on this week sales (about R$ 969,48 a day expected).",
+            "pt": "Contas de 12/12 a 18/12 R$ 2.564,74 (plataforma R$ 279,99, internet R$ 107,50, energia R$ 669,00, Gerente: Thiago cerca de R$ 881,25, reposição Boutique R$ 627,00 em 16/12) acima do saldo menos o piso (R$ 667,91). Dependem das vendas da semana (cerca de R$ 969,48 por dia esperados)."
           },
           "category": "obligation"
         },
         {
           "store": "vila",
           "severity": "info",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Balance rose from R$ 1.246,02 to R$ 2.056,12 (+R$ 810,10) since 10/12 07:55: sales in R$ 810,10, no outflows. That is R$ 1.056,12 above the R$ 1.000,00 floor. Bills due 11/12 to 16/12: R$ 1.937,74 scheduled (platform R$ 279,99, internet R$ 107,50, energy R$ 669,00, manager about R$ 881,25) plus R$ 627,00 restock on 16/12.",
-            "pt": "O saldo subiu de R$ 1.246,02 para R$ 2.056,12 (+R$ 810,10) desde 10/12 07h55: vendas R$ 810,10, nenhuma saída. São R$ 1.056,12 acima do piso de R$ 1.000,00. Contas de 11/12 a 16/12: R$ 1.937,74 programadas (plataforma R$ 279,99, internet R$ 107,50, energia R$ 669,00, gerente cerca de R$ 881,25) mais R$ 627,00 de reposição em 16/12."
+            "en": "Balance fell from R$ 2.056,12 to R$ 1.667,91 (-R$ 388,21) since 11/12 08:12: sales in R$ 1.132,59, out R$ 1.520,80 (Supplier: Atacadão R$ 1.100,80 at 11:23, Beverage supplier: Jonas Miranda R$ 420,00 at 14:37). Both are known payees. R$ 667,91 above the R$ 1.000,00 floor.",
+            "pt": "O saldo caiu de R$ 2.056,12 para R$ 1.667,91 (-R$ 388,21) desde 11/12 08h12: vendas R$ 1.132,59, saídas R$ 1.520,80 (Fornecedor: Atacadão R$ 1.100,80 às 11h23, Fornecedor de bebidas: Jonas Miranda R$ 420,00 às 14h37). Ambos já conhecidos. R$ 667,91 acima do piso de R$ 1.000,00."
           },
           "category": "cash"
         },
         {
           "store": "vila",
           "severity": "info",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
-            "en": "Vila sales up: last 7 days R$ 8.511,79 vs prior 7 R$ 6.329,46 (+34,5%). Stone home 7-day sales R$ 7.471,30. 10/12 money in R$ 810,10.",
-            "pt": "Vendas da Vila em alta: últimos 7 dias R$ 8.511,79 vs 7 anteriores R$ 6.329,46 (+34,5%). Vendas 7 dias na Stone R$ 7.471,30. Entradas de 10/12 R$ 810,10."
+            "en": "Vila sales up: last 7 days R$ 8.827,15 vs prior 7 R$ 6.253,69 (+41,2%). Stone home 7-day sales R$ 7.571,24. 11/12 money in R$ 1.132,59.",
+            "pt": "Vendas da Vila em alta: últimos 7 dias R$ 8.827,15 vs 7 anteriores R$ 6.253,69 (+41,2%). Vendas 7 dias na Stone R$ 7.571,24. Entradas de 11/12 R$ 1.132,59."
           },
           "category": "sales"
         },
         {
           "store": "vila",
           "severity": "warn",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "text": {
             "en": "Vila internet (IBL, last 27/10) and phone (Claro, last 09/10) still not seen for November: possibly overdue or paid elsewhere.",
             "pt": "Internet (IBL, último 27/10) e telefone (Claro, último 09/10) da Vila ainda sem pagamento de novembro: talvez atrasados ou pagos em outro lugar."
@@ -3442,20 +3719,20 @@
           "en": "Owner draws capped at R$ 1.800/week combined (Owner: Troy, 08/12)",
           "pt": "Retiradas limitadas a R$ 1.800/semana combinadas (Owner: Troy, 08/12)"
         },
-        "asOf": "2026-12-11T08:12:00-03:00",
+        "asOf": "2026-12-12T07:49:00-03:00",
         "paymentDate": "2026-12-16",
         "horizon": {
-          "from_": "2026-12-11",
+          "from_": "2026-12-12",
           "to": "2026-12-15",
           "untilNextWednesday": "2026-12-16"
         },
         "inputs": {
-          "balance": 2056.12,
+          "balance": 1667.91,
           "receivablesBefore16Dec": 0.0,
-          "avgDailySalesIn14Day": 1060.09,
-          "avgWindow": "2026-11-27 to 2026-12-10",
+          "avgDailySalesIn14Day": 1077.2,
+          "avgWindow": "2026-11-28 to 2026-12-11",
           "discount": 0.1,
-          "expectedDailySalesIn": 954.08,
+          "expectedDailySalesIn": 969.48,
           "salesInDefinition": {
             "en": "Card payouts plus customer Pix, net of Pix Maquininha fees. Internal transfers, staff Pix and returned Pix excluded.",
             "pt": "Recebimentos de cartão mais Pix de clientes, líquidos das tarifas do Pix Maquininha. Transferências internas, Pix de equipe e Pix devolvidos excluídos."
@@ -3484,10 +3761,10 @@
             "id": "balance",
             "kind": "start",
             "label": {
-              "en": "Stone balance this morning 11/12 about 08:12",
-              "pt": "Saldo Stone hoje de manhã 11/12 por volta de 08h12"
+              "en": "Stone balance this morning 12/12 about 07:49",
+              "pt": "Saldo Stone hoje de manhã 12/12 por volta de 07h49"
             },
-            "amount": 2056.12
+            "amount": 1667.91
           },
           {
             "id": "receivables",
@@ -3502,20 +3779,20 @@
             "id": "salesIn",
             "kind": "in",
             "label": {
-              "en": "Expected sales money-in 11/12 to 15/12: R$ 1.060,09 a day (14-day average, 27/11 to 10/12) less 10% = R$ 954,08 a day, 5.00 days",
-              "pt": "Entradas de vendas esperadas de 11/12 a 15/12: R$ 1.060,09 por dia (média de 14 dias, 27/11 a 10/12) menos 10% = R$ 954,08 por dia, 5,0 dias"
+              "en": "Expected sales money-in 12/12 to 15/12: R$ 1.077,20 a day (14-day average, 28/11 to 11/12) less 10% = R$ 969,48 a day, 4.00 days",
+              "pt": "Entradas de vendas esperadas de 12/12 a 15/12: R$ 1.077,20 por dia (média de 14 dias, 28/11 a 11/12) menos 10% = R$ 969,48 por dia, 4,0 dias"
             },
-            "amount": 4767.54
+            "amount": 3875.07
           },
           {
             "id": "sched-platform",
             "kind": "out",
             "label": {
-              "en": "Platform fee: iFood / Tuna (monthly, around the 11th)",
-              "pt": "Taxa de plataforma: iFood / Tuna (mensal, por volta do dia 11)"
+              "en": "Platform fee: iFood / Tuna (monthly, around the 11th; not seen on 11/12)",
+              "pt": "Taxa de plataforma: iFood / Tuna (mensal, por volta do dia 11; não vista em 11/12)"
             },
             "amount": -279.99,
-            "date": "2026-12-11",
+            "date": "2026-12-12",
             "confidence": "high"
           },
           {
@@ -3558,7 +3835,7 @@
               "en": "Variable suppliers (Atacadão, Super Central, Portugal, Mercurio, small), 28-day average per day",
               "pt": "Fornecedores variáveis (Atacadão, Super Central, Portugal, Mercurio, pequenos), média diária de 28 dias"
             },
-            "amount": -501.81
+            "amount": -548.37
           },
           {
             "id": "var-beverages",
@@ -3567,7 +3844,7 @@
               "en": "Beverage supplier: Jonas Miranda, 28-day average per day",
               "pt": "Fornecedor de bebidas: Jonas Miranda, média diária de 28 dias"
             },
-            "amount": -457.0
+            "amount": -420.62
           },
           {
             "id": "var-staff",
@@ -3576,7 +3853,7 @@
               "en": "Staff Pix (diárias, mapped staff), 28-day average per day",
               "pt": "Pix de equipe (diárias, equipe mapeada), média diária de 28 dias"
             },
-            "amount": -488.94
+            "amount": -381.13
           },
           {
             "id": "var-other",
@@ -3585,7 +3862,7 @@
               "en": "Unmapped and small Pix (role unknown, incl. Adan and Jhony), 28-day average per day",
               "pt": "Pix pequenos e sem mapeamento (papel desconhecido, incl. Adan e Jhony), média diária de 28 dias"
             },
-            "amount": -312.6
+            "amount": -248.86
           },
           {
             "id": "owner",
@@ -3603,7 +3880,7 @@
               "en": "Projected cash on Wednesday 16/12 morning (cap)",
               "pt": "Caixa projetado na manhã de quarta 16/12 (limite)"
             },
-            "amount": 3125.56
+            "amount": 2006.26
           },
           {
             "id": "restock",
@@ -3630,7 +3907,7 @@
               "en": "Result before the never-below-0 rule",
               "pt": "Resultado antes da regra de nunca abaixo de 0"
             },
-            "amount": 1498.56
+            "amount": 379.26
           },
           {
             "id": "result",
@@ -3639,12 +3916,12 @@
               "en": "Max safe debt payment next Wednesday 16/12, never below 0",
               "pt": "Pagamento máximo seguro da dívida na próxima quarta 16/12, nunca abaixo de 0"
             },
-            "amount": 1498.56
+            "amount": 379.26
           }
         ],
         "wednesdayMorningCheck": {
-          "cashOnWednesdayMorning": 3125.56,
-          "maxDebtByThisCheck": 1498.56,
+          "cashOnWednesdayMorning": 2006.26,
+          "maxDebtByThisCheck": 379.26,
           "projected": true,
           "lines": [
             {
@@ -3654,7 +3931,7 @@
                 "en": "Projected Stone balance Wednesday 16/12 morning",
                 "pt": "Saldo Stone projetado na manhã de quarta 16/12"
               },
-              "amount": 3125.56
+              "amount": 2006.26
             },
             {
               "id": "restock",
@@ -3681,42 +3958,38 @@
                 "en": "Max debt payment allowed by projected Wednesday cash",
                 "pt": "Pagamento máximo permitido pelo caixa projetado de quarta"
               },
-              "amount": 1498.56
+              "amount": 379.26
             }
           ],
           "note": {
-            "en": "Projection made Friday 11/12. On 16/12 it is replaced by the real Stone balance that morning.",
-            "pt": "Projeção feita na sexta 11/12. Em 16/12 é substituída pelo saldo real da Stone naquela manhã."
+            "en": "Projection made Saturday 12/12. On 16/12 it is replaced by the real Stone balance that morning.",
+            "pt": "Projeção feita no sábado 12/12. Em 16/12 é substituída pelo saldo real da Stone naquela manhã."
           }
         },
         "checks": {
-          "horizonEnd": 1498.56,
-          "wednesdayMorning": 1498.56,
-          "lowestDayBeforeNextWednesday": 1447.24,
-          "projectedCashWednesdayMorning": 3125.56,
-          "maxDebtByWednesdayCash": 1498.56,
-          "lowestProjectedDayEnd": 2447.24,
-          "lowestDay": "2026-12-11",
+          "horizonEnd": 379.26,
+          "wednesdayMorning": 379.26,
+          "lowestDayBeforeNextWednesday": 459.02,
+          "projectedCashWednesdayMorning": 2006.26,
+          "maxDebtByWednesdayCash": 379.26,
+          "lowestProjectedDayEnd": 1459.02,
+          "lowestDay": "2026-12-14",
           "dayEndBalancesBeforePix": [
             {
-              "date": "2026-12-11",
-              "balance": 2447.24
-            },
-            {
               "date": "2026-12-12",
-              "balance": 2923.76
+              "balance": 1914.77
             },
             {
               "date": "2026-12-13",
-              "balance": 2838.78
+              "balance": 1793.02
             },
             {
               "date": "2026-12-14",
-              "balance": 2541.55
+              "balance": 1459.02
             },
             {
               "date": "2026-12-15",
-              "balance": 3125.56
+              "balance": 2006.26
             }
           ],
           "note": {
@@ -3726,21 +3999,21 @@
         },
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 3.125,56 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 1.498,56. It rests on sales money-in of R$ 954,08 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 3.125,56 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 1.498,56. Depende de entradas de vendas de R$ 954,08 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
+          "en": "Projected cash Wednesday 16/12 morning R$ 2.006,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 379,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.006,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 379,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
         },
-        "maxSafeDebtPayment": 1498.56,
-        "recommendedDebtPix": 1490.0,
+        "maxSafeDebtPayment": 379.26,
+        "recommendedDebtPix": 370.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 2117.0,
+        "recommendedTotalPix": 997.0,
         "recommendedNote": {
-          "en": "Plan for Wednesday 16/12: pay R$ 2.117,00 to Boutique: R$ 627,00 restock plus R$ 1.490,00 on the old debt (rounded down to R$ 10,00). Projection only; recompute on the morning of 16/12 with the real balance. Restock assumed R$ 627,00; Manager: Lucas reported R$ 611,00 received on 09/12.",
-          "pt": "Plano para quarta 16/12: pagar R$ 2.117,00 para a Boutique: R$ 627,00 de reposição mais R$ 1.490,00 da dívida antiga (arredondado para baixo em R$ 10,00). Só projeção; recalcular na manhã de 16/12 com o saldo real. Reposição assumida R$ 627,00; o Gerente: Lucas informou R$ 611,00 recebidos em 09/12."
+          "en": "Plan for Wednesday 16/12: pay R$ 997,00 to Boutique: R$ 627,00 restock plus R$ 370,00 on the old debt (rounded down to R$ 10,00). Projection only; recompute on the morning of 16/12 with the real balance. Restock assumed R$ 627,00; Manager: Lucas reported R$ 611,00 received on 09/12.",
+          "pt": "Plano para quarta 16/12: pagar R$ 997,00 para a Boutique: R$ 627,00 de reposição mais R$ 370,00 da dívida antiga (arredondado para baixo em R$ 10,00). Só projeção; recalcular na manhã de 16/12 com o saldo real. Reposição assumida R$ 627,00; o Gerente: Lucas informou R$ 611,00 recebidos em 09/12."
         },
         "alternatives": {
-          "maxDebtWithPreRentFloor": 998.56,
+          "maxDebtWithPreRentFloor": 0.0,
           "preRentFloor": 1500.0,
-          "maxDebtIfRestockIsOsMedian": 1025.56,
+          "maxDebtIfRestockIsOsMedian": 0.0,
           "osMedianRestock": 1100.0,
           "note": {
             "en": "Alternatives only.",
@@ -3748,7 +4021,17 @@
           }
         },
         "ownerDraw": {
-          "thisWeek": null
+          "rule": {
+            "en": "Owner draws capped at R$ 1.800/week combined (Owner: Troy, 08/12)",
+            "pt": "Retiradas limitadas a R$ 1.800/semana combinadas (Owner: Troy, 08/12)"
+          },
+          "capPerWeek": 0.0,
+          "chargedTo": "bar",
+          "usedInForecast": 0.0,
+          "note": {
+            "en": "Vila has no owner draws in the data (R$ 0,00 used). The combined R$ 1.800,00 cap is charged to Barcarena.",
+            "pt": "A Vila não tem retiradas nos dados (R$ 0,00 usado). O limite combinado de R$ 1.800,00 é cobrado da Barcarena."
+          }
         },
         "payoff": {
           "startDate": "2026-12-16",
@@ -3757,29 +4040,34 @@
             3515.0,
             3515.0
           ],
-          "firstPayment": 1490,
+          "firstPayment": 370,
           "weeklyCapacity4WeekAverage": 1220.04,
-          "weeks": 3,
-          "payoffDate": "2026-12-30",
+          "weeks": 4,
+          "payoffDate": "2027-01-06",
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 1490,
-              "debtAfter": 2025.0
+              "extra": 370,
+              "debtAfter": 3145.0
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 804.96
+              "debtAfter": 1924.96
             },
             {
               "date": "2026-12-30",
-              "extra": 804.96,
+              "extra": 1220.04,
+              "debtAfter": 704.92
+            },
+            {
+              "date": "2027-01-06",
+              "extra": 704.92,
               "debtAfter": 0.0
             }
           ],
           "sensitivityByDebt": {
-            "3515": "2026-12-30"
+            "3515": "2027-01-06"
           },
           "conservative": {
             "basis": {
@@ -3787,7 +4075,7 @@
               "pt": "Igual, com vendas 10% menores em toda semana"
             },
             "weeklyCapacity": 643.07,
-            "payoffDate": "2027-01-13",
+            "payoffDate": "2027-01-20",
             "note": null
           },
           "twoWeekAverageCapacity": 1920.61,
@@ -3877,7 +4165,8 @@
             "pt": "Pago em 09/12 15h28: R$ 3.197,00 para Boutique dos Frios LTDA (segundo cadastro). O Gerente: Lucas informou recebido R$ 611,00, então R$ 2.586,00 abateram a dívida antiga; dívida atual R$ 3.515,00. Nenhum pagamento à Boutique desde então. Próximo Pix na quarta 16/12."
           },
           "last28DaysTotal": 6480.0,
-          "avgPerWeek28Days": 1620.0
+          "avgPerWeek28Days": 1620.0,
+          "expectedAmount": 1291.5
         },
         {
           "id": "vila-water",
@@ -3906,7 +4195,8 @@
           "note": {
             "en": "Ask Manager: Lucas who pays water for Vila and how.",
             "pt": "Perguntar ao Gerente: Lucas quem paga a água da Vila e como."
-          }
+          },
+          "expectedAmount": null
         },
         {
           "id": "vila-internet",
@@ -3940,7 +4230,8 @@
             "pt": "R$ 106,84 (25/09) e R$ 107,50 (27/10). A previsão inclui um pagamento de R$ 107,50."
           },
           "last28DaysTotal": 0.0,
-          "avgPerWeek28Days": 0.0
+          "avgPerWeek28Days": 0.0,
+          "expectedAmount": 107.17
         },
         {
           "id": "vila-phone",
@@ -3974,7 +4265,8 @@
             "pt": "Fora da previsão porque o valor é desconhecido."
           },
           "last28DaysTotal": 0.0,
-          "avgPerWeek28Days": 0.0
+          "avgPerWeek28Days": 0.0,
+          "expectedAmount": 123.37
         },
         {
           "id": "vila-manager",
@@ -4008,7 +4300,8 @@
             "pt": "Em 4 semanas: R$ 3.525,00."
           },
           "last28DaysTotal": 3525.0,
-          "avgPerWeek28Days": 881.25
+          "avgPerWeek28Days": 881.25,
+          "expectedAmount": 662.5
         },
         {
           "id": "vila-beverages",
@@ -4021,14 +4314,14 @@
             "en": "weekly, Friday to Sunday, amounts vary",
             "pt": "semanal, de sexta a domingo, valores variam"
           },
-          "typicalAmount": 495.0,
+          "typicalAmount": 449.0,
           "amountRange": [
             90.0,
             1300.0
           ],
-          "paymentsSeen": 14,
-          "lastPaidDate": "2026-12-06",
-          "lastPaidAmount": 478.0,
+          "paymentsSeen": 15,
+          "lastPaidDate": "2026-12-11",
+          "lastPaidAmount": 420.0,
           "nextExpectedDate": "2026-12-12",
           "nextExpectedNote": {
             "en": "Estimated 11/12 to 13/12.",
@@ -4041,8 +4334,9 @@
             "en": "Included in the variable beverage line.",
             "pt": "Incluído na linha variável de bebidas."
           },
-          "last28DaysTotal": 2690.0,
-          "avgPerWeek28Days": 672.5
+          "last28DaysTotal": 3110.0,
+          "avgPerWeek28Days": 777.5,
+          "expectedAmount": 449.0
         },
         {
           "id": "vila-atacadao",
@@ -4055,14 +4349,14 @@
             "en": "occasional, R$ 1.000,00 on 06/12",
             "pt": "ocasional, R$ 1.000,00 em 06/12"
           },
-          "typicalAmount": 610.64,
+          "typicalAmount": 805.32,
           "amountRange": [
             333.0,
-            1000.0
+            1100.8
           ],
-          "paymentsSeen": 3,
-          "lastPaidDate": "2026-12-06",
-          "lastPaidAmount": 1000.0,
+          "paymentsSeen": 4,
+          "lastPaidDate": "2026-12-11",
+          "lastPaidAmount": 1100.8,
           "nextExpectedDate": null,
           "nextExpectedNote": {
             "en": "Date not predictable.",
@@ -4075,8 +4369,9 @@
             "en": "Included in the variable supplier line.",
             "pt": "Incluído na linha variável de fornecedores."
           },
-          "last28DaysTotal": 1000.0,
-          "avgPerWeek28Days": 250.0
+          "last28DaysTotal": 2100.8,
+          "avgPerWeek28Days": 525.2,
+          "expectedAmount": 805.32
         },
         {
           "id": "vila-supercentral",
@@ -4110,7 +4405,8 @@
             "pt": "R$ 343,17 em 06/12 está acima do usual de R$ 70,00 a R$ 160,00."
           },
           "last28DaysTotal": 343.17,
-          "avgPerWeek28Days": 85.79
+          "avgPerWeek28Days": 85.79,
+          "expectedAmount": 144.59
         },
         {
           "id": "vila-portugal",
@@ -4144,7 +4440,8 @@
             "pt": "Papel não confirmado."
           },
           "last28DaysTotal": 478.8,
-          "avgPerWeek28Days": 119.7
+          "avgPerWeek28Days": 119.7,
+          "expectedAmount": 268.25
         },
         {
           "id": "vila-mateus",
@@ -4178,7 +4475,8 @@
             "pt": "Nenhum pagamento desde 17/10."
           },
           "last28DaysTotal": 0.0,
-          "avgPerWeek28Days": 0.0
+          "avgPerWeek28Days": 0.0,
+          "expectedAmount": 408.06
         },
         {
           "id": "vila-platform",
@@ -4199,17 +4497,17 @@
           "paymentsSeen": 3,
           "lastPaidDate": "2026-11-11",
           "lastPaidAmount": 279.99,
-          "nextExpectedDate": "2026-12-11",
+          "nextExpectedDate": "2026-12-12",
           "nextExpectedNote": {
             "en": "Estimated 11/12 to 12/12.",
             "pt": "Estimado 11/12 a 12/12."
           },
-          "status": "due-today",
+          "status": "overdue",
           "confidence": "high",
           "forecastAmountBefore16Dec": 279.99,
           "note": {
-            "en": "Monthly iFood / Tuna fee, last R$ 279,99 (around the 11th). Due today 11/12, not seen by 08:12.",
-            "pt": "Taxa mensal iFood / Tuna, última R$ 279,99 (por volta do dia 11). Vence hoje 11/12, não vista até 08h12."
+            "en": "Monthly iFood / Tuna fee, last R$ 279,99 on 11/11. Not seen on 11/12 (Barcarena paid its fee on 08/12). One day late or charged another way: ask Manager: Lucas. The forecast still takes it out of Vila.",
+            "pt": "Taxa mensal iFood / Tuna, última R$ 279,99 em 11/11. Não vista em 11/12 (a Barcarena pagou a dela em 08/12). Um dia de atraso ou cobrada de outro jeito: perguntar ao Gerente: Lucas. A previsão ainda tira da Vila."
           },
           "last28DaysTotal": 0.0,
           "avgPerWeek28Days": 0.0,
@@ -4247,7 +4545,8 @@
             "pt": "R$ 75,00, R$ 250,00, R$ 426,00, R$ 267,00 desde 14/11. Papel desconhecido. Incluído na linha sem mapeamento."
           },
           "last28DaysTotal": 1018.0,
-          "avgPerWeek28Days": 254.5
+          "avgPerWeek28Days": 254.5,
+          "expectedAmount": 258.5
         },
         {
           "id": "vila-jhony",
@@ -4281,7 +4580,8 @@
             "pt": "R$ 635,00 em 30/11 é o maior. Papel desconhecido. Incluído na linha sem mapeamento."
           },
           "last28DaysTotal": 635.0,
-          "avgPerWeek28Days": 158.75
+          "avgPerWeek28Days": 158.75,
+          "expectedAmount": 144.0
         },
         {
           "id": "vila-staff",
@@ -4312,7 +4612,8 @@
             "pt": "Incluído na linha variável de equipe. Valor fixo por pessoa por dia desconhecido. Perguntar ao Gerente: Lucas."
           },
           "last28DaysTotal": 2878.0,
-          "avgPerWeek28Days": 719.5
+          "avgPerWeek28Days": 719.5,
+          "expectedAmount": null
         },
         {
           "id": "vila-other-small",
@@ -4343,7 +4644,8 @@
             "pt": "Incluído na linha variável sem mapeamento."
           },
           "last28DaysTotal": 1840.01,
-          "avgPerWeek28Days": 460.0
+          "avgPerWeek28Days": 460.0,
+          "expectedAmount": null
         },
         {
           "id": "vila-card-fees",
@@ -4374,7 +4676,8 @@
             "pt": "R$ 0,00 nos últimos 28 dias, já líquida nas vendas. A taxa de cartão (MDR) é descontada antes do repasse e não aparece no extrato."
           },
           "last28DaysTotal": 0.0,
-          "avgPerWeek28Days": 0.0
+          "avgPerWeek28Days": 0.0,
+          "expectedAmount": null
         },
         {
           "id": "vila-taxes",
@@ -4403,7 +4706,8 @@
           "note": {
             "en": "No tax, DAS, INSS, FGTS payment in any statement on file (Sep to 09/12). Possibly paid elsewhere. Not in the forecast.",
             "pt": "Nenhum pagamento de imposto, DAS, INSS ou FGTS em nenhum extrato (set a 09/12). Talvez pago em outro lugar. Fora da previsão."
-          }
+          },
+          "expectedAmount": null
         },
         {
           "id": "vila-loans",
@@ -4432,7 +4736,8 @@
           "note": {
             "en": "No loan, financing or installment payments appear in any statement on file. Confirm with Manager: Lucas.",
             "pt": "Nenhum pagamento de empréstimo, financiamento ou parcela aparece nos extratos. Confirmar com o Gerente: Lucas."
-          }
+          },
+          "expectedAmount": null
         },
         {
           "id": "vila-mercurio",
@@ -4466,7 +4771,8 @@
             "pt": "Compra da Vila confirmada: R$ 1.077,30 em 09/12 foi a calabresa, paga pela Vila (Owner: Troy avisou o Gerente: Lucas em 09/12). A Barcarena pagou R$ 1.141,80 à Mercurio em 03/12."
           },
           "last28DaysTotal": 1077.3,
-          "avgPerWeek28Days": 269.32
+          "avgPerWeek28Days": 269.32,
+          "expectedAmount": 720.15
         },
         {
           "id": "vila-rent-1",
@@ -4558,8 +4864,8 @@
           "confidence": "medium",
           "forecastAmountBefore16Dec": 669.0,
           "note": {
-            "en": "NOT paid as of 11/12 08:12. Manager: Lucas reported R$ 669,00 on 09/12; Owner: Troy OK to pay Sunday 13/12 or Monday 14/12 after sales. Last paid 12/11 R$ 650,37 (+2,9%, normal).",
-            "pt": "NÃO pago até 11/12 08h12. O Gerente: Lucas informou R$ 669,00 em 09/12; o Owner: Troy autorizou pagar domingo 13/12 ou segunda 14/12 depois das vendas. Último pago 12/11 R$ 650,37 (+2,9%, normal)."
+            "en": "NOT paid as of 12/12 07:49. Manager: Lucas reported R$ 669,00 on 09/12; Owner: Troy OK to pay Sunday 13/12 or Monday 14/12 after sales. Last paid 12/11 R$ 650,37 (+2,9%, normal).",
+            "pt": "NÃO pago até 12/12 07h49. O Gerente: Lucas informou R$ 669,00 em 09/12; o Owner: Troy autorizou pagar domingo 13/12 ou segunda 14/12 depois das vendas. Último pago 12/11 R$ 650,37 (+2,9%, normal)."
           },
           "last28DaysTotal": 0.0,
           "avgPerWeek28Days": 0.0,
@@ -4584,9 +4890,9 @@
           "paymentsSeen": 10,
           "lastPaidDate": "2026-12-08",
           "lastPaidAmount": 216.0,
-          "nextExpectedDate": "2026-12-15",
+          "nextExpectedDate": null,
           "nextExpectedNote": null,
-          "status": "ok",
+          "status": "unusual-frequency",
           "confidence": "high",
           "forecastAmountBefore16Dec": 216.0,
           "note": {
@@ -4594,7 +4900,8 @@
             "pt": "Gerente: Lucas, 09/12: compra cerca de semanal. Último pago 08/12 R$ 216,00. Próximo por volta de 15/12. Desta vez acabou em 6 dias."
           },
           "last28DaysTotal": 432.0,
-          "avgPerWeek28Days": 108.0
+          "avgPerWeek28Days": 108.0,
+          "expectedAmount": 216.0
         }
       ]
     }
@@ -4605,20 +4912,20 @@
       "pt": "Dívida da Boutique na Barcarena: Gerente: Lucas R$ 19.280,00 vs conta do Owner: Troy R$ 19.253,00 (19.703 - 2.319 + 1.869), diferença de R$ 27. O Lucas pode ter refeito a conta e chegado a R$ 19.253 num áudio de 10/12, mas o áudio está pouco claro. Confirmar qual está certo."
     },
     {
-      "en": "Barcarena rent part 1 (R$ 900,00, due 10/12): you said \"Aluguel\" on 10/12, but no rent debit is in Stone through 11/12 08:12. Was it paid in cash or from another account, or is it still pending?",
-      "pt": "Aluguel parte 1 da Barcarena (R$ 900,00, venceu 10/12): você disse \"Aluguel\" em 10/12, mas não há débito de aluguel na Stone até 11/12 08h12. Foi pago em dinheiro ou de outra conta, ou ainda está pendente?"
+      "en": "Calabresa delivery (truck problem, expected 11/12): which supplier, how much, which store pays, and is it paid already? Nothing to Mercurio or another meat supplier appears in Stone through 12/12 07:49.",
+      "pt": "Entrega da calabresa (problema no caminhão, prevista para 11/12): qual fornecedor, quanto, qual loja paga, e já foi paga? Nada para Mercurio ou outro fornecedor de carne aparece na Stone até 12/12 07h49."
     },
     {
-      "en": "Soda (\"refrigerante\") payment you mentioned on 10/12: supplier, amount and how it was paid? Nothing to Jonas Miranda or another beverage supplier appears in Stone through 11/12 08:12.",
-      "pt": "Pagamento do refrigerante que você citou em 10/12: fornecedor, valor e como foi pago? Nada para Jonas Miranda ou outro fornecedor de bebidas aparece na Stone até 11/12 08h12."
+      "en": "Vila iFood / Tuna platform fee (R$ 279,99, normally around the 11th): not seen on 11/12. Will it be paid from Vila Stone, or was it charged another way?",
+      "pt": "Taxa de plataforma iFood / Tuna da Vila (R$ 279,99, normalmente por volta do dia 11): não vista em 11/12. Vai ser paga pela Stone da Vila ou foi cobrada de outro jeito?"
+    },
+    {
+      "en": "Receipts for the 11/12 purchases: Barcarena Mateus R$ 405,85 + R$ 1.011,49 and Lider R$ 100,15; Vila Atacadão R$ 1.100,80; Beverage supplier: Jonas Miranda R$ 1.000,00 (Barcarena) and R$ 420,00 (Vila). Also the R$ 250,00 cash for small purchases (09/12).",
+      "pt": "Comprovantes das compras de 11/12: Barcarena Mateus R$ 405,85 + R$ 1.011,49 e Lider R$ 100,15; Vila Atacadão R$ 1.100,80; Fornecedor de bebidas: Jonas Miranda R$ 1.000,00 (Barcarena) e R$ 420,00 (Vila). E também os R$ 250,00 em dinheiro para coisas pequenas (09/12)."
     },
     {
       "en": "Next Wednesday 16/12: real restock amount per store (Barcarena assumed R$ 2.319,00 but 09/12 received was R$ 1.869,00; Vila assumed R$ 627,00, 09/12 received R$ 611,00). A lower restock raises the debt part of the Pix.",
       "pt": "Próxima quarta 16/12: valor real da reposição de cada loja (Barcarena assumida R$ 2.319,00 mas o recebido em 09/12 foi R$ 1.869,00; Vila assumida R$ 627,00, recebido em 09/12 R$ 611,00). Reposição menor aumenta a parte da dívida no Pix."
-    },
-    {
-      "en": "R$ 250,00 cash for small purchases (09/12): please send the receipts. Electrician quote: send the amount before doing the work.",
-      "pt": "R$ 250,00 em dinheiro para coisas pequenas (09/12): mandar as notas. Orçamento do eletricista: passar o valor antes de fazer o serviço."
     },
     {
       "en": "Vila paid Boutique dos Frios LTDA (second registration) on 02/12 and 09/12. Same supplier and same debt as the usual Boutique dos Frios Comércio Atacadista?",
@@ -4659,12 +4966,59 @@
       "pt": "Reserva da Vila: último valor conhecido R$ 2.043,97, não aparece neste login. O saque precisa do PIN da transação (Owner: Paula)."
     },
     {
-      "en": "Floor for 16/12: this package keeps the R$ 2.000,00 Barcarena base floor (pre-rent R$ 3.500,00 only before the 10th; with it Barcarena debt room would be R$ 0,00) and R$ 1.000,00 for Vila (R$ 1.500,00 would allow R$ 998,56 instead of R$ 1.498,56). Confirm?",
-      "pt": "Piso para 16/12: este pacote mantém o piso base de R$ 2.000,00 na Barcarena (pré-aluguel de R$ 3.500,00 só antes do dia 10; com ele o espaço para dívida da Barcarena seria R$ 0,00) e R$ 1.000,00 na Vila (com R$ 1.500,00 seriam R$ 998,56 em vez de R$ 1.498,56). Confirmar?"
+      "en": "Barcarena 16/12: the rule now gives R$ 0,00 on the debt (restock only), R$ 53,29 short of the R$ 2.000,00 floor. A lower floor or a smaller restock would be needed for any debt payment this week. Vila: R$ 1.000,00 floor gives R$ 379,26; R$ 1.500,00 would give R$ 0,00. Keep the floors?",
+      "pt": "Barcarena 16/12: a regra agora dá R$ 0,00 para a dívida (só reposição), R$ 53,29 abaixo do piso de R$ 2.000,00. Para pagar dívida esta semana seria preciso piso menor ou reposição menor. Vila: piso de R$ 1.000,00 dá R$ 379,26; com R$ 1.500,00 daria R$ 0,00. Manter os pisos?"
     }
   ],
   "boutique": {
     "bar": {
+      "payments": [
+        {
+          "date": "2026-11-25",
+          "time": "16:15",
+          "amount": 3319.0,
+          "payee": "usual",
+          "stoneVerified": true,
+          "receivedReported": 2319.0,
+          "debtPortion": 1000.0,
+          "splitStatus": "reported-by-lucas",
+          "note": {
+            "en": "Stone confirms R$ 3.319,00 to Supplier: Boutique dos Frios. Manager: Lucas reported received R$ 2.319,00, so R$ 1.000,00 went to old debt. Debt R$ 21.956,00 to R$ 20.956,00.",
+            "pt": "A Stone confirma R$ 3.319,00 para Fornecedor: Boutique dos Frios. Gerente: Lucas informou recebido R$ 2.319,00, então R$ 1.000,00 abateram a dívida antiga. Dívida de R$ 21.956,00 para R$ 20.956,00."
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "time": "15:16",
+          "amount": 3500.0,
+          "payee": "usual",
+          "stoneVerified": true,
+          "receivedReported": null,
+          "debtPortion": null,
+          "splitStatus": "unknown",
+          "note": {
+            "en": "Stone confirms R$ 3.500,00 to the usual Supplier: Boutique dos Frios. No Lucas report on the restock vs old-debt split. Nothing in Lideres Paulistas since 25 Nov.",
+            "pt": "A Stone confirma R$ 3.500,00 para o Fornecedor: Boutique dos Frios habitual. Sem relato do Gerente: Lucas sobre a divisão entre reposição e dívida antiga. Nada no Lideres Paulistas desde 25/11."
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "time": "15:23",
+          "amount": 2319.0,
+          "payee": "usual",
+          "stoneVerified": true,
+          "receivedReported": 1869.0,
+          "restockEstimated": 1869.0,
+          "debtPortion": 450.0,
+          "splitStatus": "reported-by-lucas",
+          "note": {
+            "en": "Stone confirms R$ 2.319,00 to the usual Supplier: Boutique dos Frios on 09/12. Manager: Lucas reported received R$ 1.869,00 (so R$ 450,00 on the old debt) and debt now R$ 19.280,00. Owner: Troy math is R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 lower; pending Manager: Lucas confirmation, so R$ 19.280,00 stays.",
+            "pt": "A Stone confirma R$ 2.319,00 para o Fornecedor: Boutique dos Frios habitual em 09/12. O Gerente: Lucas informou recebido R$ 1.869,00 (então R$ 450,00 da dívida antiga) e dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 a menos; pendente de confirmação do Gerente: Lucas, então fica R$ 19.280,00."
+          }
+        }
+      ],
+      "debtNov19": 21956.0,
+      "debtAfterNov25": 20956.0,
       "estimate": {
         "best": 19280.0,
         "rangeLow": 19253.0,
@@ -4673,24 +5027,56 @@
           "en": "Manager: Lucas, 09/12 evening: debt before R$ 19.703,00, received R$ 1.869,00, paid R$ 2.319,00, debt now R$ 19.280,00. Owner: Troy arithmetic gives R$ 19.253,00 (R$ 27 lower); Lucas has not confirmed it, so R$ 19.280,00 is kept and R$ 19.253,00 is the low end. No Boutique payment since 09/12.",
           "pt": "Gerente: Lucas, noite de 09/12: dívida antes R$ 19.703,00, recebido R$ 1.869,00, pago R$ 2.319,00, dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (R$ 27 a menos); o Lucas não confirmou, então fica R$ 19.280,00 e R$ 19.253,00 é a ponta baixa. Nenhum pagamento à Boutique desde 09/12."
         }
-      },
-      "payment0912": {
-        "date": "2026-12-09",
-        "time": "15:23",
-        "amount": 2319.0,
-        "payee": "usual",
-        "stoneVerified": true,
-        "receivedReported": 1869.0,
-        "restockEstimated": 1869.0,
-        "debtPortion": 450.0,
-        "splitStatus": "reported-by-lucas",
-        "note": {
-          "en": "Stone confirms R$ 2.319,00 to the usual Supplier: Boutique dos Frios on 09/12. Manager: Lucas reported received R$ 1.869,00 (so R$ 450,00 on the old debt) and debt now R$ 19.280,00. Owner: Troy math is R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 lower; pending Manager: Lucas confirmation, so R$ 19.280,00 stays.",
-          "pt": "A Stone confirma R$ 2.319,00 para o Fornecedor: Boutique dos Frios habitual em 09/12. O Gerente: Lucas informou recebido R$ 1.869,00 (então R$ 450,00 da dívida antiga) e dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 a menos; pendente de confirmação do Gerente: Lucas, então fica R$ 19.280,00."
-        }
       }
     },
     "vila": {
+      "payments": [
+        {
+          "date": "2026-11-25",
+          "time": "16:17",
+          "amount": 700.0,
+          "payee": "usual",
+          "stoneVerified": true,
+          "receivedReported": 627.0,
+          "debtPortion": 73.0,
+          "splitStatus": "stone-differs-from-lucas",
+          "note": {
+            "en": "Manager: Lucas reported paid R$ 1.000,00 (debt R$ 6.721,00), but Stone shows only R$ 700,00 to Supplier: Boutique dos Frios, and no other R$ 1.000,00 Boutique Pix in the period. With received R$ 627,00, only R$ 73,00 went to old debt. Debt R$ 7.094,00 to R$ 7.021,00.",
+            "pt": "Gerente: Lucas informou pagos R$ 1.000,00 (dívida R$ 6.721,00), mas a Stone mostra só R$ 700,00 para Fornecedor: Boutique dos Frios, e nenhum outro Pix de R$ 1.000,00 para a Boutique no período. Com recebido R$ 627,00, só R$ 73,00 abateram a dívida antiga. Dívida de R$ 7.094,00 para R$ 7.021,00."
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "time": "15:44",
+          "amount": 1400.0,
+          "payee": "different",
+          "stoneVerified": true,
+          "receivedReported": null,
+          "debtPortion": null,
+          "splitStatus": "unknown",
+          "note": {
+            "en": "Stone shows R$ 1.400,00 to Boutique dos Frios LTDA, a different registration from the usual Boutique dos Frios Comércio Atacadista (same bank, Sicredi Sudoeste MT/PA). This name does not appear in any earlier statement on file (Aug to Nov 16). Restock vs debt split unknown, and it is not confirmed that this counts toward the Vila Boutique debt.",
+            "pt": "A Stone mostra R$ 1.400,00 para Boutique dos Frios LTDA, cadastro diferente da Boutique dos Frios Comércio Atacadista habitual (mesmo banco, Sicredi Sudoeste MT/PA). Esse nome não aparece em nenhum extrato anterior arquivado (ago a 16/11). Divisão entre reposição e dívida desconhecida, e não está confirmado que conta para a dívida Boutique da Vila."
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "time": "15:28",
+          "amount": 3197.0,
+          "payee": "different",
+          "stoneVerified": true,
+          "receivedReported": 611.0,
+          "restockEstimated": 611.0,
+          "debtPortion": 2586.0,
+          "splitStatus": "reported-by-lucas",
+          "note": {
+            "en": "Stone confirms R$ 3.197,00 to Boutique dos Frios LTDA (second registration) on 09/12. Manager: Lucas reported received R$ 611,00, so R$ 2.586,00 went to the old debt: R$ 6.101,00 to R$ 3.515,00.",
+            "pt": "A Stone confirma R$ 3.197,00 para Boutique dos Frios LTDA (segundo cadastro) em 09/12. O Gerente: Lucas informou recebido R$ 611,00, então R$ 2.586,00 abateram a dívida antiga: R$ 6.101,00 para R$ 3.515,00."
+          }
+        }
+      ],
+      "debtNov19": 7094.0,
+      "debtAfterNov25": 7021.0,
       "estimate": {
         "best": 3515.0,
         "rangeLow": 3515.0,
@@ -4699,28 +5085,13 @@
           "en": "Manager: Lucas, 09/12 evening: debt before R$ 6.101,00, received R$ 611,00, paid R$ 3.197,00, debt now R$ 3.515,00. Owner: Troy math agrees. No Boutique payment since 09/12.",
           "pt": "Gerente: Lucas, noite de 09/12: dívida antes R$ 6.101,00, recebido R$ 611,00, pago R$ 3.197,00, dívida atual R$ 3.515,00. A conta do Owner: Troy confere. Nenhum pagamento à Boutique desde 09/12."
         }
-      },
-      "payment0912": {
-        "date": "2026-12-09",
-        "time": "15:28",
-        "amount": 3197.0,
-        "payee": "different",
-        "stoneVerified": true,
-        "receivedReported": 611.0,
-        "restockEstimated": 611.0,
-        "debtPortion": 2586.0,
-        "splitStatus": "reported-by-lucas",
-        "note": {
-          "en": "Stone confirms R$ 3.197,00 to Boutique dos Frios LTDA (second registration) on 09/12. Manager: Lucas reported received R$ 611,00, so R$ 2.586,00 went to the old debt: R$ 6.101,00 to R$ 3.515,00.",
-          "pt": "A Stone confirma R$ 3.197,00 para Boutique dos Frios LTDA (segundo cadastro) em 09/12. O Gerente: Lucas informou recebido R$ 611,00, então R$ 2.586,00 abateram a dívida antiga: R$ 6.101,00 para R$ 3.515,00."
-        }
       }
     },
     "note": {
       "en": "Debt now from Manager: Lucas 09/12 evening: Barcarena R$ 19.280,00 (Owner: Troy math R$ 19.253,00, R$ 27 gap pending Lucas), Vila R$ 3.515,00. No Boutique Pix since 09/12 (Barcarena R$ 2.319,00 and Vila R$ 3.197,00). Next Pix Wednesday 16/12.",
       "pt": "Dívida atual segundo o Gerente: Lucas na noite de 09/12: Barcarena R$ 19.280,00 (conta do Owner: Troy R$ 19.253,00, diferença de R$ 27 pendente do Lucas), Vila R$ 3.515,00. Nenhum Pix à Boutique desde 09/12 (Barcarena R$ 2.319,00 e Vila R$ 3.197,00). Próximo Pix na quarta 16/12."
     },
-    "updatedOn": "2026-12-11"
+    "updatedOn": "2026-12-12"
   },
   "bankDaily": {
     "bar": [
@@ -4763,6 +5134,65 @@
             "count": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-11",
+        "weekday": "Fri",
+        "opening": 3668.92,
+        "inflow": {
+          "salesCard": 1084.49,
+          "salesPix": 1084.63,
+          "salesTotal": 2169.12,
+          "nonSalesIn": 0.0
+        },
+        "pixMaquininhaFeesNetted": 8.11,
+        "outflow": {
+          "beverages": 1000.0,
+          "rent": 900.0,
+          "suppliers": 1517.49
+        },
+        "outflowTotal": 3417.49,
+        "net": -1248.37,
+        "closing": 2420.55,
+        "intradayLow": 403.11,
+        "outflowItems": [
+          {
+            "category": "suppliers",
+            "label": {
+              "en": "Supplier: Mateus Supermercados S.A.",
+              "pt": "Fornecedor: Mateus Supermercados S.A."
+            },
+            "amount": 1417.34,
+            "count": 2
+          },
+          {
+            "category": "beverages",
+            "label": {
+              "en": "Beverage supplier: Jonas Miranda",
+              "pt": "Fornecedor de bebidas: Jonas Miranda"
+            },
+            "amount": 1000.0,
+            "count": 1
+          },
+          {
+            "category": "rent",
+            "label": {
+              "en": "Landlord: rent part 1 (due 10/12, paid one day late)",
+              "pt": "Proprietário: aluguel parte 1 (venceu 10/12, pago com um dia de atraso)"
+            },
+            "amount": 900.0,
+            "count": 1
+          },
+          {
+            "category": "suppliers",
+            "label": {
+              "en": "Supplier: Lider Comercio e Industria Ltda",
+              "pt": "Fornecedor: Lider Comercio e Industria Ltda"
+            },
+            "amount": 100.15,
+            "count": 1
+          }
+        ]
       }
     ],
     "vila": [
@@ -4783,62 +5213,102 @@
         "closing": 2056.12,
         "intradayLow": 1246.02,
         "outflowItems": []
+      },
+      {
+        "date": "2026-12-11",
+        "weekday": "Fri",
+        "opening": 2056.12,
+        "inflow": {
+          "salesCard": 712.64,
+          "salesPix": 419.95,
+          "salesTotal": 1132.59,
+          "nonSalesIn": 0.0
+        },
+        "pixMaquininhaFeesNetted": 0.0,
+        "outflow": {
+          "beverages": 420.0,
+          "suppliers": 1100.8
+        },
+        "outflowTotal": 1520.8,
+        "net": -388.21,
+        "closing": 1667.91,
+        "intradayLow": 535.32,
+        "outflowItems": [
+          {
+            "category": "suppliers",
+            "label": {
+              "en": "Supplier: Atacadao S.A.",
+              "pt": "Fornecedor: Atacadao S.A."
+            },
+            "amount": 1100.8,
+            "count": 1
+          },
+          {
+            "category": "beverages",
+            "label": {
+              "en": "Beverage supplier: Jonas Miranda",
+              "pt": "Fornecedor de bebidas: Jonas Miranda"
+            },
+            "amount": 420.0,
+            "count": 1
+          }
+        ]
       }
     ]
   },
   "periodTotals": {
     "bar": {
       "opening": 5794.27,
-      "closing": 3668.92,
+      "closing": 2420.55,
       "inflow": {
-        "salesCard": 20788.9,
-        "salesPix": 19104.21,
-        "salesTotal": 39893.11,
+        "salesCard": 21873.39,
+        "salesPix": 20188.84,
+        "salesTotal": 42062.23,
         "nonSalesIn": 434.35
       },
-      "pixMaquininhaFeesNetted": 141.13,
+      "pixMaquininhaFeesNetted": 149.24,
       "outflow": {
-        "beverages": 2490.0,
+        "beverages": 3490.0,
         "gas": 216.0,
-        "suppliers": 12230.78,
+        "suppliers": 13748.27,
         "staff": 5511.8,
         "managerPay": 3240.0,
         "ownerDraw": 5400.0,
-        "rent": 700.0,
+        "rent": 1600.0,
         "boutique": 9138.0,
         "utilities": 1405.04,
         "other": 1765.67,
         "fees": 75.53,
         "platform": 279.99
       },
-      "outflowTotal": 42452.81,
-      "net": -2125.35,
-      "window": "2026-11-21 to 2026-12-10 (full days; 11/12 entries up to 08:12 are in sinceLastPull only)"
+      "outflowTotal": 45870.3,
+      "net": -3373.72,
+      "window": "2026-11-21 to 2026-12-11 (full days; 12/12 entries up to 07:49 are in sinceLastPull only)"
     },
     "vila": {
       "opening": 1824.22,
-      "closing": 2056.12,
+      "closing": 1667.91,
       "inflow": {
-        "salesCard": 9415.07,
-        "salesPix": 9627.6,
-        "salesTotal": 19042.67,
+        "salesCard": 10127.71,
+        "salesPix": 10047.55,
+        "salesTotal": 20175.26,
         "nonSalesIn": 0.0
       },
       "pixMaquininhaFeesNetted": 0.0,
       "outflow": {
-        "beverages": 2178.0,
+        "beverages": 2598.0,
         "staff": 2103.0,
         "other": 1722.01,
-        "suppliers": 2953.76,
+        "suppliers": 4054.56,
         "managerPay": 2525.0,
         "rent": 1500.0,
         "boutique": 5297.0,
         "gas": 432.0,
         "reservaMove": 100.0
       },
-      "outflowTotal": 18810.77,
-      "net": 231.9,
-      "window": "2026-11-21 to 2026-12-10 (full days; 11/12 entries up to 08:12 are in sinceLastPull only)"
+      "outflowTotal": 20331.57,
+      "net": -156.31,
+      "window": "2026-11-21 to 2026-12-11 (full days; 12/12 entries up to 07:49 are in sinceLastPull only)"
     }
   }
 }

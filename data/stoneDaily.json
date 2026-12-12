@@ -1,75 +1,116 @@
 {
-  "source": "Stone extrato CSV (Barcarena to 11/12 03:28, Vila to 10/12 21:50) + Stone home reading 11/12 about 08:12",
+  "source": "Stone extrato CSV (Barcarena to 12/12 03:09, Vila to 11/12 22:57) + Stone home reading 12/12 about 07:49",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-11",
-      "asOf": "2026-12-11T08:12:00-03:00",
-      "bankBalance": 3720.45,
+      "date": "2026-12-12",
+      "asOf": "2026-12-12T07:49:00-03:00",
+      "bankBalance": 2572.58,
       "reserva": null,
-      "sales7d": 12598.66,
+      "sales7d": 11897.69,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-10",
-      "yesterdayIn": 1781.38,
+      "yesterdayDate": "2026-12-11",
+      "yesterdayIn": 2169.12,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 300.0,
-      "yesterdayNet": 1481.38,
+      "yesterdayOut": 3417.49,
+      "yesterdayNet": -1248.37,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Staff: Mayke",
-            "pt": "Equipe: Mayke"
+            "en": "Supplier: Mateus Supermercados S.A.",
+            "pt": "Fornecedor: Mateus Supermercados S.A."
           },
-          "amount": 240.0
+          "amount": 1417.34
         },
         {
           "label": {
-            "en": "Staff: Livia (attendant, last week pay, per Manager: Lucas)",
-            "pt": "Equipe: Livia (atendente, pagamento da semana passada, segundo o Gerente: Lucas)"
+            "en": "Beverage supplier: Jonas Miranda",
+            "pt": "Fornecedor de bebidas: Jonas Miranda"
           },
-          "amount": 60.0
+          "amount": 1000.0
+        },
+        {
+          "label": {
+            "en": "Landlord: rent part 1 (due 10/12, paid one day late)",
+            "pt": "Proprietário: aluguel parte 1 (venceu 10/12, pago com um dia de atraso)"
+          },
+          "amount": 900.0
+        },
+        {
+          "label": {
+            "en": "Supplier: Lider Comercio e Industria Ltda",
+            "pt": "Fornecedor: Lider Comercio e Industria Ltda"
+          },
+          "amount": 100.15
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-10T07:55:00-03:00",
-        "until": "2026-12-11T08:12:00-03:00",
+        "since": "2026-12-11T08:12:00-03:00",
+        "until": "2026-12-12T07:49:00-03:00",
         "cutoffNote": {
-          "en": "Cutoff is the 10/12 pull time (10/12 07:55). Times are Belém time as stamped in the Stone CSV (verified against Manager: Lucas receipt times).",
-          "pt": "O corte é o horário da coleta de 10/12 (10/12 07h55). Horários em Belém como no CSV da Stone (conferidos com os horários dos comprovantes do Gerente: Lucas)."
+          "en": "Cutoff is the 11/12 pull time (11/12 08:12). Times are Belém time as stamped in the Stone CSV (verified against Manager: Lucas receipt times).",
+          "pt": "O corte é o horário da coleta de 11/12 (11/12 08h12). Horários em Belém como no CSV da Stone (conferidos com os horários dos comprovantes do Gerente: Lucas)."
         },
-        "openingBalance": 2187.54,
-        "closingBalance": 3720.45,
-        "moneyIn": 1832.91,
-        "salesIn": 1832.91,
+        "openingBalance": 3720.45,
+        "closingBalance": 2572.58,
+        "moneyIn": 2269.62,
+        "salesIn": 2269.62,
         "nonSalesIn": 0.0,
-        "moneyInCount": 23,
-        "moneyOut": 300.0,
-        "outflowCount": 2,
+        "moneyInCount": 33,
+        "moneyOut": 3417.49,
+        "outflowCount": 5,
         "outflows": [
           {
-            "date": "2026-12-10",
-            "time": "10:16",
+            "date": "2026-12-11",
+            "time": "10:39",
             "label": {
-              "en": "Staff: Livia (attendant, last week pay, per Manager: Lucas)",
-              "pt": "Equipe: Livia (atendente, pagamento da semana passada, segundo o Gerente: Lucas)"
+              "en": "Supplier: Mateus Supermercados S.A.",
+              "pt": "Fornecedor: Mateus Supermercados S.A."
             },
-            "amount": 60.0
+            "amount": 405.85
           },
           {
-            "date": "2026-12-10",
-            "time": "19:17",
+            "date": "2026-12-11",
+            "time": "10:42",
             "label": {
-              "en": "Staff: Mayke",
-              "pt": "Equipe: Mayke"
+              "en": "Supplier: Mateus Supermercados S.A.",
+              "pt": "Fornecedor: Mateus Supermercados S.A."
             },
-            "amount": 240.0
+            "amount": 1011.49
+          },
+          {
+            "date": "2026-12-11",
+            "time": "14:38",
+            "label": {
+              "en": "Beverage supplier: Jonas Miranda",
+              "pt": "Fornecedor de bebidas: Jonas Miranda"
+            },
+            "amount": 1000.0
+          },
+          {
+            "date": "2026-12-11",
+            "time": "14:40",
+            "label": {
+              "en": "Landlord: rent part 1 (due 10/12, paid one day late)",
+              "pt": "Proprietário: aluguel parte 1 (venceu 10/12, pago com um dia de atraso)"
+            },
+            "amount": 900.0
+          },
+          {
+            "date": "2026-12-11",
+            "time": "20:15",
+            "label": {
+              "en": "Supplier: Lider Comercio e Industria Ltda",
+              "pt": "Fornecedor: Lider Comercio e Industria Ltda"
+            },
+            "amount": 100.15
           }
         ],
-        "net": 1532.91,
+        "net": -1147.87,
         "note": {
-          "en": "Balance rose R$ 1.532,91 since the last pull (10/12 07:55 to 11/12 08:12): sales in R$ 1.832,91, out only R$ 300,00 (Staff: Livia R$ 60,00 and Staff: Mayke R$ 240,00). No Boutique, rent, energy or supplier payment left the account. Rent part 1 (R$ 900,00, due 10/12) is NOT paid from Stone yet.",
-          "pt": "O saldo subiu R$ 1.532,91 desde a última coleta (10/12 07h55 a 11/12 08h12): vendas R$ 1.832,91, saídas só R$ 300,00 (Equipe: Livia R$ 60,00 e Equipe: Mayke R$ 240,00). Nenhum pagamento de Boutique, aluguel, energia ou fornecedor saiu da conta. O aluguel parte 1 (R$ 900,00, venceu 10/12) AINDA NÃO foi pago pela Stone."
+          "en": "Balance fell R$ 1.147,87 since the last pull (11/12 08:12 to 12/12 07:49): sales in R$ 2.269,62, out R$ 3.417,49 in 5 payments: Supplier: Mateus Supermercados R$ 405,85 and R$ 1.011,49 (Manager: Lucas buying pizza boxes and supplies), Beverage supplier: Jonas Miranda R$ 1.000,00 (the soda Lucas mentioned), Landlord: rent part 1 R$ 900,00 (paid 11/12 14:40, one day late, Lucas said he forgot on 10/12) and Supplier: Lider R$ 100,15. No Boutique, owner, staff or energy payment.",
+          "pt": "O saldo caiu R$ 1.147,87 desde a última coleta (11/12 08h12 a 12/12 07h49): vendas R$ 2.269,62, saídas R$ 3.417,49 em 5 pagamentos: Fornecedor: Mateus Supermercados R$ 405,85 e R$ 1.011,49 (Gerente: Lucas comprando caixas de pizza e insumos), Fornecedor de bebidas: Jonas Miranda R$ 1.000,00 (o refrigerante que o Lucas citou), Proprietário: aluguel parte 1 R$ 900,00 (pago 11/12 14h40, um dia de atraso, o Lucas disse que esqueceu em 10/12) e Fornecedor: Lider R$ 100,15. Nenhum pagamento de Boutique, retirada, equipe ou energia."
         }
       },
       "lastWednesday": {
@@ -83,14 +124,14 @@
       "thisWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 1401.25,
-        "recommendedDebtPix": 1400.0,
+        "maxSafeDebtPayment": 0.0,
+        "recommendedDebtPix": 0.0,
         "restockPix": 2319.0,
-        "recommendedTotalPix": 3719.0,
+        "recommendedTotalPix": 2319.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 5.720,25 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 1.401,25. It rests on sales money-in of R$ 1.886,11 a day (14-day average less 10%), rent part 1 (R$ 900,00) still leaving the account and no owner draw on Monday 14/12 (Owner: Troy). A weak week like 09/12 (R$ 500,67 in) would shrink it.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 5.720,25 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 1.401,25. Depende de entradas de vendas de R$ 1.886,11 por dia (média de 14 dias menos 10%), do aluguel parte 1 (R$ 900,00) ainda saindo da conta e de nenhuma retirada na segunda 14/12 (Owner: Troy). Uma semana fraca como 09/12 (R$ 500,67 de entrada) reduziria isso."
+          "en": "Projected cash Wednesday 16/12 morning R$ 4.265,71 less restock R$ 2.319,00 less the R$ 2.000,00 floor = -R$ 53,29. It rests on sales money-in of R$ 1.871,43 a day (14-day average less 10%), Manager: Lucas pay (R$ 1.080,00) on Monday and no owner draw on Monday 14/12 (Owner: Troy). The 11/12 supplier, soda and rent payments (R$ 3.417,49) used the room that existed yesterday.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 4.265,71 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = -R$ 53,29. Depende de entradas de vendas de R$ 1.871,43 por dia (média de 14 dias menos 10%), do pagamento do Gerente: Lucas (R$ 1.080,00) na segunda e de nenhuma retirada na segunda 14/12 (Owner: Troy). Os pagamentos de 11/12 a fornecedores, refrigerante e aluguel (R$ 3.417,49) consumiram a folga que existia ontem."
         }
       },
       "debtRemaining": 19280.0,
@@ -101,14 +142,14 @@
       "nextWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 1401.25,
-        "recommendedDebtPix": 1400.0,
+        "maxSafeDebtPayment": 0.0,
+        "recommendedDebtPix": 0.0,
         "restockPix": 2319.0,
-        "recommendedTotalPix": 3719.0,
+        "recommendedTotalPix": 2319.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 5.720,25 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 1.401,25. It rests on sales money-in of R$ 1.886,11 a day (14-day average less 10%), rent part 1 (R$ 900,00) still leaving the account and no owner draw on Monday 14/12 (Owner: Troy). A weak week like 09/12 (R$ 500,67 in) would shrink it.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 5.720,25 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 1.401,25. Depende de entradas de vendas de R$ 1.886,11 por dia (média de 14 dias menos 10%), do aluguel parte 1 (R$ 900,00) ainda saindo da conta e de nenhuma retirada na segunda 14/12 (Owner: Troy). Uma semana fraca como 09/12 (R$ 500,67 de entrada) reduziria isso."
+          "en": "Projected cash Wednesday 16/12 morning R$ 4.265,71 less restock R$ 2.319,00 less the R$ 2.000,00 floor = -R$ 53,29. It rests on sales money-in of R$ 1.871,43 a day (14-day average less 10%), Manager: Lucas pay (R$ 1.080,00) on Monday and no owner draw on Monday 14/12 (Owner: Troy). The 11/12 supplier, soda and rent payments (R$ 3.417,49) used the room that existed yesterday.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 4.265,71 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = -R$ 53,29. Depende de entradas de vendas de R$ 1.871,43 por dia (média de 14 dias menos 10%), do pagamento do Gerente: Lucas (R$ 1.080,00) na segunda e de nenhuma retirada na segunda 14/12 (Owner: Troy). Os pagamentos de 11/12 a fornecedores, refrigerante e aluguel (R$ 3.417,49) consumiram a folga que existia ontem."
         }
       },
       "debtPendingConfirmation": {
@@ -126,39 +167,73 @@
     },
     {
       "id": "vila",
-      "date": "2026-12-11",
-      "asOf": "2026-12-11T08:12:00-03:00",
-      "bankBalance": 2056.12,
+      "date": "2026-12-12",
+      "asOf": "2026-12-12T07:49:00-03:00",
+      "bankBalance": 1667.91,
       "reserva": null,
-      "sales7d": 7471.3,
+      "sales7d": 7571.24,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-10",
-      "yesterdayIn": 810.1,
+      "yesterdayDate": "2026-12-11",
+      "yesterdayIn": 1132.59,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 0.0,
-      "yesterdayNet": 810.1,
-      "yesterdayOutflows": [],
-      "sinceLastPull": {
-        "since": "2026-12-10T07:55:00-03:00",
-        "until": "2026-12-11T08:12:00-03:00",
-        "cutoffNote": {
-          "en": "Cutoff is the 10/12 pull time (10/12 07:55). Times are Belém time as stamped in the Stone CSV (verified against Manager: Lucas receipt times).",
-          "pt": "O corte é o horário da coleta de 10/12 (10/12 07h55). Horários em Belém como no CSV da Stone (conferidos com os horários dos comprovantes do Gerente: Lucas)."
+      "yesterdayOut": 1520.8,
+      "yesterdayNet": -388.21,
+      "yesterdayOutflows": [
+        {
+          "label": {
+            "en": "Supplier: Atacadao S.A.",
+            "pt": "Fornecedor: Atacadao S.A."
+          },
+          "amount": 1100.8
         },
-        "openingBalance": 1246.02,
-        "closingBalance": 2056.12,
-        "moneyIn": 810.1,
-        "salesIn": 810.1,
+        {
+          "label": {
+            "en": "Beverage supplier: Jonas Miranda",
+            "pt": "Fornecedor de bebidas: Jonas Miranda"
+          },
+          "amount": 420.0
+        }
+      ],
+      "sinceLastPull": {
+        "since": "2026-12-11T08:12:00-03:00",
+        "until": "2026-12-12T07:49:00-03:00",
+        "cutoffNote": {
+          "en": "Cutoff is the 11/12 pull time (11/12 08:12). Times are Belém time as stamped in the Stone CSV (verified against Manager: Lucas receipt times).",
+          "pt": "O corte é o horário da coleta de 11/12 (11/12 08h12). Horários em Belém como no CSV da Stone (conferidos com os horários dos comprovantes do Gerente: Lucas)."
+        },
+        "openingBalance": 2056.12,
+        "closingBalance": 1667.91,
+        "moneyIn": 1132.59,
+        "salesIn": 1132.59,
         "nonSalesIn": 0.0,
-        "moneyInCount": 12,
-        "moneyOut": 0.0,
-        "outflowCount": 0,
-        "outflows": [],
-        "net": 810.1,
+        "moneyInCount": 16,
+        "moneyOut": 1520.8,
+        "outflowCount": 2,
+        "outflows": [
+          {
+            "date": "2026-12-11",
+            "time": "11:23",
+            "label": {
+              "en": "Supplier: Atacadao S.A.",
+              "pt": "Fornecedor: Atacadao S.A."
+            },
+            "amount": 1100.8
+          },
+          {
+            "date": "2026-12-11",
+            "time": "14:37",
+            "label": {
+              "en": "Beverage supplier: Jonas Miranda",
+              "pt": "Fornecedor de bebidas: Jonas Miranda"
+            },
+            "amount": 420.0
+          }
+        ],
+        "net": -388.21,
         "note": {
-          "en": "Balance rose R$ 810,10 since the last pull: sales in R$ 810,10 and no outflows at all. Vila platform fee (R$ 279,99) is due today 11/12 and energy (R$ 669,00) Sunday or Monday.",
-          "pt": "O saldo subiu R$ 810,10 desde a última coleta: vendas R$ 810,10 e nenhuma saída. A taxa de plataforma da Vila (R$ 279,99) vence hoje 11/12 e a energia (R$ 669,00) domingo ou segunda."
+          "en": "Balance fell R$ 388,21 since the last pull: sales in R$ 1.132,59, out R$ 1.520,80: Supplier: Atacadão R$ 1.100,80 and Beverage supplier: Jonas Miranda R$ 420,00. The iFood / Tuna platform fee (R$ 279,99, around the 11th) and energy (R$ 669,00) are still not paid.",
+          "pt": "O saldo caiu R$ 388,21 desde a última coleta: vendas R$ 1.132,59, saídas R$ 1.520,80: Fornecedor: Atacadão R$ 1.100,80 e Fornecedor de bebidas: Jonas Miranda R$ 420,00. A taxa de plataforma iFood / Tuna (R$ 279,99, por volta do dia 11) e a energia (R$ 669,00) ainda não foram pagas."
         }
       },
       "lastWednesday": {
@@ -172,14 +247,14 @@
       "thisWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 1498.56,
-        "recommendedDebtPix": 1490.0,
+        "maxSafeDebtPayment": 379.26,
+        "recommendedDebtPix": 370.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 2117.0,
+        "recommendedTotalPix": 997.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 3.125,56 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 1.498,56. It rests on sales money-in of R$ 954,08 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 3.125,56 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 1.498,56. Depende de entradas de vendas de R$ 954,08 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
+          "en": "Projected cash Wednesday 16/12 morning R$ 2.006,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 379,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.006,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 379,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
         }
       },
       "debtRemaining": 3515.0,
@@ -190,14 +265,14 @@
       "nextWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 1498.56,
-        "recommendedDebtPix": 1490.0,
+        "maxSafeDebtPayment": 379.26,
+        "recommendedDebtPix": 370.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 2117.0,
+        "recommendedTotalPix": 997.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 3.125,56 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 1.498,56. It rests on sales money-in of R$ 954,08 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 3.125,56 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 1.498,56. Depende de entradas de vendas de R$ 954,08 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
+          "en": "Projected cash Wednesday 16/12 morning R$ 2.006,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 379,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.006,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 379,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
         }
       },
       "reservaLastKnown": 2043.97,
