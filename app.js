@@ -740,7 +740,7 @@
       if (!label && amt == null) return "";
       return `<li><span>${esc(label || t("morning_out"))}</span><b>${dpMoney(amt)}</b></li>`;
     }).filter(Boolean).join("");
-    const alerts = (store ? dpList(store.alerts) : []).filter((a) => a && a.date === today).sort((a, b) => morningRank(a) - morningRank(b));
+    const alerts = (store ? dpList(store.alerts) : []).filter((a) => a && a.date === today && !a.resolved).sort((a, b) => morningRank(a) - morningRank(b));
     const alertHtml = alerts.map((a) => {
       const text = dpPublic(a.text);
       if (!text) return "";
@@ -1155,7 +1155,8 @@
     const horizon = dpAddDays(today, 120);
     const occ = obs.map((ob) => ({ ob: ob, dates: dpOccurrences(ob, today, horizon) }));
     return dpList(store.alerts).filter((a) => {
-      const text = dpPublic(a && a.text);
+      if (!a || a.resolved) return false;
+      const text = dpPublic(a.text);
       if (!text) return false;
       return !dpAlertTied(a, text, occ);
     }).map((a) => ({ date: a.date, severity: a.severity, text: dpPublic(a.text) }));

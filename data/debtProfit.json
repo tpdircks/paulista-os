@@ -922,6 +922,11 @@
           "text": {
             "en": "Overdue bill: rent part 1 (R$ 900,00) was due 10/12 and no rent debit appears in Stone through 11/12 08:12, although Manager: Lucas said on 10/12 \"Aluguel\" was the payment he was about to make. Paid elsewhere or still pending? The forecast still takes R$ 900,00 out of this account.",
             "pt": "Conta atrasada: aluguel parte 1 (R$ 900,00) venceu 10/12 e nenhum débito de aluguel aparece na Stone até 11/12 08h12, embora o Gerente: Lucas tenha dito em 10/12 que \"Aluguel\" era o pagamento que ia fazer. Pago em outro lugar ou ainda pendente? A previsão ainda tira R$ 900,00 desta conta."
+          },
+          "resolved": true,
+          "resolvedNote": {
+            "en": "Paid 11/12 14:40.",
+            "pt": "Pago em 11/12 14h40."
           }
         },
         {
@@ -2956,22 +2961,22 @@
       "plan": [
         {
           "date": "2026-12-16",
-          "extra": 370,
-          "debtAfter": 3145.0
+          "extra": 160,
+          "debtAfter": 3355.0
         },
         {
           "date": "2026-12-23",
           "extra": 1220.04,
-          "debtAfter": 1924.96
+          "debtAfter": 2134.96
         },
         {
           "date": "2026-12-30",
           "extra": 1220.04,
-          "debtAfter": 704.92
+          "debtAfter": 914.92
         },
         {
           "date": "2027-01-06",
-          "extra": 704.92,
+          "extra": 914.92,
           "debtAfter": 0.0
         }
       ],
@@ -3374,13 +3379,14 @@
           ],
           "lastPaidDate": "2026-12-08",
           "lastPaidAmount": 216.0,
-          "status": "unusual-frequency",
+          "status": "due-soon",
           "confidence": "high",
           "note": {
             "en": "Manager: Lucas, 09/12: Vila gas is bought about weekly, about R$ 216. This time it ran out in 6 days (paid 02/12 and again 08/12). Not an unusual frequency.",
             "pt": "Gerente: Lucas, 09/12: o gás da Vila é comprado cerca de uma vez por semana, cerca de R$ 216. Desta vez acabou em 6 dias (pago em 02/12 e de novo em 08/12). Não é frequência incomum."
           },
-          "nextExpectedDate": null
+          "nextExpectedDate": "2026-12-15",
+          "forecastAmountBefore16Dec": 216.0
         }
       ],
       "alerts": [
@@ -3548,16 +3554,16 @@
           "date": "2026-12-12",
           "severity": "warn",
           "text": {
-            "en": "Stone 12/12 about 07:49 Belém: balance R$ 1.667,91, receivables R$ 0,00, 7-day sales R$ 7.571,24. No Boutique payment since 09/12. Debt R$ 3.515,00 (Manager: Lucas). Next Wednesday 16/12 max safe debt payment R$ 379,26 (projected); planned Pix R$ 997,00.",
-            "pt": "Stone 12/12 por volta de 07h49 Belém: saldo R$ 1.667,91, recebíveis R$ 0,00, vendas 7 dias R$ 7.571,24. Nenhum pagamento à Boutique desde 09/12. Dívida R$ 3.515,00 (Gerente: Lucas). Próxima quarta 16/12 pagamento máximo seguro R$ 379,26 (projetado); Pix planejado R$ 997,00."
+            "en": "Stone 12/12 about 07:49 Belém: balance R$ 1.667,91, receivables R$ 0,00, 7-day sales R$ 7.571,24. No Boutique payment since 09/12. Debt R$ 3.515,00 (Manager: Lucas). Next Wednesday 16/12 max safe debt payment R$ 163,26 (projected); planned Pix R$ 787,00.",
+            "pt": "Stone 12/12 por volta de 07h49 Belém: saldo R$ 1.667,91, recebíveis R$ 0,00, vendas 7 dias R$ 7.571,24. Nenhum pagamento à Boutique desde 09/12. Dívida R$ 3.515,00 (Gerente: Lucas). Próxima quarta 16/12 pagamento máximo seguro R$ 163,26 (projetado); Pix planejado R$ 787,00."
           }
         },
         {
           "date": "2026-12-12",
           "severity": "warn",
           "text": {
-            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 379,26; planned Pix R$ 997,00 = R$ 627,00 restock + R$ 370,00 debt (yesterday R$ 1.490,00). Binding: projected Wednesday cash R$ 2.006,26 less restock less the R$ 1.000,00 floor. The 11/12 Atacadão (R$ 1.100,80) and soda (R$ 420,00) payments lowered it.",
-            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 379,26; Pix planejado R$ 997,00 = R$ 627,00 de reposição + R$ 370,00 de dívida (ontem R$ 1.490,00). Limite: caixa projetado de quarta R$ 2.006,26 menos reposição menos o piso de R$ 1.000,00. Os pagamentos de 11/12 ao Atacadão (R$ 1.100,80) e refrigerante (R$ 420,00) reduziram o valor."
+            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 163,26; planned Pix R$ 787,00 = R$ 627,00 restock + R$ 160,00 debt (yesterday R$ 1.490,00). Binding: projected Wednesday cash R$ 1.790,26 less restock less the R$ 1.000,00 floor. The 11/12 Atacadão (R$ 1.100,80) and soda (R$ 420,00) payments lowered it.",
+            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 163,26; Pix planejado R$ 787,00 = R$ 627,00 de reposição + R$ 160,00 de dívida (ontem R$ 1.490,00). Limite: caixa projetado de quarta R$ 1.790,26 menos reposição menos o piso de R$ 1.000,00. Os pagamentos de 11/12 ao Atacadão (R$ 1.100,80) e refrigerante (R$ 420,00) reduziram o valor."
           }
         },
         {
@@ -3572,8 +3578,8 @@
           "date": "2026-12-12",
           "severity": "warn",
           "text": {
-            "en": "Bills due 12/12 to 18/12 R$ 2.564,74 (platform R$ 279,99, internet R$ 107,50, energy R$ 669,00, Manager: Thiago about R$ 881,25, Boutique restock R$ 627,00 on 16/12) are above balance minus floor (R$ 667,91). They depend on this week sales (about R$ 969,48 a day expected).",
-            "pt": "Contas de 12/12 a 18/12 R$ 2.564,74 (plataforma R$ 279,99, internet R$ 107,50, energia R$ 669,00, Gerente: Thiago cerca de R$ 881,25, reposição Boutique R$ 627,00 em 16/12) acima do saldo menos o piso (R$ 667,91). Dependem das vendas da semana (cerca de R$ 969,48 por dia esperados)."
+            "en": "Bills due 12/12 to 18/12 R$ 2.780,74 (platform R$ 279,99, internet R$ 107,50, energy R$ 669,00, Manager: Thiago about R$ 881,25, gas R$ 216,00, Boutique restock R$ 627,00 on 16/12) are above balance minus floor (R$ 667,91). They depend on this week sales (about R$ 969,48 a day expected).",
+            "pt": "Contas de 12/12 a 18/12 R$ 2.780,74 (plataforma R$ 279,99, internet R$ 107,50, energia R$ 669,00, Gerente: Thiago cerca de R$ 881,25, gás R$ 216,00, reposição Boutique R$ 627,00 em 16/12) acima do saldo menos o piso (R$ 667,91). Dependem das vendas da semana (cerca de R$ 969,48 por dia esperados)."
           }
         },
         {
@@ -3606,10 +3612,10 @@
           ],
           "thisWeek": {
             "date": "2026-12-16",
-            "debtExtra": 370.0,
+            "debtExtra": 160.0,
             "restockAssumed": 627.0,
-            "totalBoutiquePix": 997.0,
-            "maxSafeExact": 379.26,
+            "totalBoutiquePix": 787.0,
+            "maxSafeExact": 163.26,
             "projected": true
           },
           "weeklyCapacity4WeekAverage": 1220.04,
@@ -3618,22 +3624,22 @@
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 370,
-              "debtAfter": 3145.0
+              "extra": 160,
+              "debtAfter": 3355.0
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 1924.96
+              "debtAfter": 2134.96
             },
             {
               "date": "2026-12-30",
               "extra": 1220.04,
-              "debtAfter": 704.92
+              "debtAfter": 914.92
             },
             {
               "date": "2027-01-06",
-              "extra": 704.92,
+              "extra": 914.92,
               "debtAfter": 0.0
             }
           ],
@@ -3651,8 +3657,8 @@
           "severity": "warn",
           "date": "2026-12-12",
           "text": {
-            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 379,26; planned Pix R$ 997,00 = R$ 627,00 restock + R$ 370,00 debt (yesterday R$ 1.490,00). Binding: projected Wednesday cash R$ 2.006,26 less restock less the R$ 1.000,00 floor. The 11/12 Atacadão (R$ 1.100,80) and soda (R$ 420,00) payments lowered it.",
-            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 379,26; Pix planejado R$ 997,00 = R$ 627,00 de reposição + R$ 370,00 de dívida (ontem R$ 1.490,00). Limite: caixa projetado de quarta R$ 2.006,26 menos reposição menos o piso de R$ 1.000,00. Os pagamentos de 11/12 ao Atacadão (R$ 1.100,80) e refrigerante (R$ 420,00) reduziram o valor."
+            "en": "Next Wednesday 16/12 (projected): max safe debt payment R$ 163,26; planned Pix R$ 787,00 = R$ 627,00 restock + R$ 160,00 debt (yesterday R$ 1.490,00). Binding: projected Wednesday cash R$ 1.790,26 less restock less the R$ 1.000,00 floor. The 11/12 Atacadão (R$ 1.100,80) and soda (R$ 420,00) payments lowered it.",
+            "pt": "Próxima quarta 16/12 (projeção): pagamento máximo seguro da dívida R$ 163,26; Pix planejado R$ 787,00 = R$ 627,00 de reposição + R$ 160,00 de dívida (ontem R$ 1.490,00). Limite: caixa projetado de quarta R$ 1.790,26 menos reposição menos o piso de R$ 1.000,00. Os pagamentos de 11/12 ao Atacadão (R$ 1.100,80) e refrigerante (R$ 420,00) reduziram o valor."
           },
           "category": "paydown"
         },
@@ -3671,8 +3677,8 @@
           "severity": "warn",
           "date": "2026-12-12",
           "text": {
-            "en": "Bills due 12/12 to 18/12 R$ 2.564,74 (platform R$ 279,99, internet R$ 107,50, energy R$ 669,00, Manager: Thiago about R$ 881,25, Boutique restock R$ 627,00 on 16/12) are above balance minus floor (R$ 667,91). They depend on this week sales (about R$ 969,48 a day expected).",
-            "pt": "Contas de 12/12 a 18/12 R$ 2.564,74 (plataforma R$ 279,99, internet R$ 107,50, energia R$ 669,00, Gerente: Thiago cerca de R$ 881,25, reposição Boutique R$ 627,00 em 16/12) acima do saldo menos o piso (R$ 667,91). Dependem das vendas da semana (cerca de R$ 969,48 por dia esperados)."
+            "en": "Bills due 12/12 to 18/12 R$ 2.780,74 (platform R$ 279,99, internet R$ 107,50, energy R$ 669,00, Manager: Thiago about R$ 881,25, gas R$ 216,00, Boutique restock R$ 627,00 on 16/12) are above balance minus floor (R$ 667,91). They depend on this week sales (about R$ 969,48 a day expected).",
+            "pt": "Contas de 12/12 a 18/12 R$ 2.780,74 (plataforma R$ 279,99, internet R$ 107,50, energia R$ 669,00, Gerente: Thiago cerca de R$ 881,25, gás R$ 216,00, reposição Boutique R$ 627,00 em 16/12) acima do saldo menos o piso (R$ 667,91). Dependem das vendas da semana (cerca de R$ 969,48 por dia esperados)."
           },
           "category": "obligation"
         },
@@ -3818,6 +3824,17 @@
             "confidence": "medium"
           },
           {
+            "id": "sched-gas",
+            "kind": "out",
+            "label": {
+              "en": "Gas: Vitinho Gás (weekly per Manager: Lucas 09/12, last 08/12)",
+              "pt": "Gás: Vitinho Gás (semanal segundo o Gerente: Lucas em 09/12, último 08/12)"
+            },
+            "amount": -216.0,
+            "date": "2026-12-15",
+            "confidence": "high"
+          },
+          {
             "id": "sched-manager",
             "kind": "out",
             "label": {
@@ -3880,7 +3897,7 @@
               "en": "Projected cash on Wednesday 16/12 morning (cap)",
               "pt": "Caixa projetado na manhã de quarta 16/12 (limite)"
             },
-            "amount": 2006.26
+            "amount": 1790.26
           },
           {
             "id": "restock",
@@ -3907,7 +3924,7 @@
               "en": "Result before the never-below-0 rule",
               "pt": "Resultado antes da regra de nunca abaixo de 0"
             },
-            "amount": 379.26
+            "amount": 163.26
           },
           {
             "id": "result",
@@ -3916,12 +3933,12 @@
               "en": "Max safe debt payment next Wednesday 16/12, never below 0",
               "pt": "Pagamento máximo seguro da dívida na próxima quarta 16/12, nunca abaixo de 0"
             },
-            "amount": 379.26
+            "amount": 163.26
           }
         ],
         "wednesdayMorningCheck": {
-          "cashOnWednesdayMorning": 2006.26,
-          "maxDebtByThisCheck": 379.26,
+          "cashOnWednesdayMorning": 1790.26,
+          "maxDebtByThisCheck": 163.26,
           "projected": true,
           "lines": [
             {
@@ -3931,7 +3948,7 @@
                 "en": "Projected Stone balance Wednesday 16/12 morning",
                 "pt": "Saldo Stone projetado na manhã de quarta 16/12"
               },
-              "amount": 2006.26
+              "amount": 1790.26
             },
             {
               "id": "restock",
@@ -3958,7 +3975,7 @@
                 "en": "Max debt payment allowed by projected Wednesday cash",
                 "pt": "Pagamento máximo permitido pelo caixa projetado de quarta"
               },
-              "amount": 379.26
+              "amount": 163.26
             }
           ],
           "note": {
@@ -3967,11 +3984,11 @@
           }
         },
         "checks": {
-          "horizonEnd": 379.26,
-          "wednesdayMorning": 379.26,
+          "horizonEnd": 163.26,
+          "wednesdayMorning": 163.26,
           "lowestDayBeforeNextWednesday": 459.02,
-          "projectedCashWednesdayMorning": 2006.26,
-          "maxDebtByWednesdayCash": 379.26,
+          "projectedCashWednesdayMorning": 1790.26,
+          "maxDebtByWednesdayCash": 163.26,
           "lowestProjectedDayEnd": 1459.02,
           "lowestDay": "2026-12-14",
           "dayEndBalancesBeforePix": [
@@ -3989,7 +4006,7 @@
             },
             {
               "date": "2026-12-15",
-              "balance": 2006.26
+              "balance": 1790.26
             }
           ],
           "note": {
@@ -3999,16 +4016,16 @@
         },
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 2.006,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 379,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.006,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 379,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
+          "en": "Projected cash Wednesday 16/12 morning R$ 1.790,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 163,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill, the R$ 279,99 platform fee and the weekly R$ 216,00 gas still to be paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 1.790,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 163,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00, da taxa de plataforma de R$ 279,99 e do gás semanal de R$ 216,00 ainda por pagar."
         },
-        "maxSafeDebtPayment": 379.26,
-        "recommendedDebtPix": 370.0,
+        "maxSafeDebtPayment": 163.26,
+        "recommendedDebtPix": 160.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 997.0,
+        "recommendedTotalPix": 787.0,
         "recommendedNote": {
-          "en": "Plan for Wednesday 16/12: pay R$ 997,00 to Boutique: R$ 627,00 restock plus R$ 370,00 on the old debt (rounded down to R$ 10,00). Projection only; recompute on the morning of 16/12 with the real balance. Restock assumed R$ 627,00; Manager: Lucas reported R$ 611,00 received on 09/12.",
-          "pt": "Plano para quarta 16/12: pagar R$ 997,00 para a Boutique: R$ 627,00 de reposição mais R$ 370,00 da dívida antiga (arredondado para baixo em R$ 10,00). Só projeção; recalcular na manhã de 16/12 com o saldo real. Reposição assumida R$ 627,00; o Gerente: Lucas informou R$ 611,00 recebidos em 09/12."
+          "en": "Plan for Wednesday 16/12: pay R$ 787,00 to Boutique: R$ 627,00 restock plus R$ 160,00 on the old debt (rounded down to R$ 10,00). Projection only; recompute on the morning of 16/12 with the real balance. Restock assumed R$ 627,00; Manager: Lucas reported R$ 611,00 received on 09/12.",
+          "pt": "Plano para quarta 16/12: pagar R$ 787,00 para a Boutique: R$ 627,00 de reposição mais R$ 160,00 da dívida antiga (arredondado para baixo em R$ 10,00). Só projeção; recalcular na manhã de 16/12 com o saldo real. Reposição assumida R$ 627,00; o Gerente: Lucas informou R$ 611,00 recebidos em 09/12."
         },
         "alternatives": {
           "maxDebtWithPreRentFloor": 0.0,
@@ -4040,29 +4057,29 @@
             3515.0,
             3515.0
           ],
-          "firstPayment": 370,
+          "firstPayment": 160,
           "weeklyCapacity4WeekAverage": 1220.04,
           "weeks": 4,
           "payoffDate": "2027-01-06",
           "plan": [
             {
               "date": "2026-12-16",
-              "extra": 370,
-              "debtAfter": 3145.0
+              "extra": 160,
+              "debtAfter": 3355.0
             },
             {
               "date": "2026-12-23",
               "extra": 1220.04,
-              "debtAfter": 1924.96
+              "debtAfter": 2134.96
             },
             {
               "date": "2026-12-30",
               "extra": 1220.04,
-              "debtAfter": 704.92
+              "debtAfter": 914.92
             },
             {
               "date": "2027-01-06",
-              "extra": 704.92,
+              "extra": 914.92,
               "debtAfter": 0.0
             }
           ],
@@ -4075,7 +4092,7 @@
               "pt": "Igual, com vendas 10% menores em toda semana"
             },
             "weeklyCapacity": 643.07,
-            "payoffDate": "2027-01-20",
+            "payoffDate": "2027-01-27",
             "note": null
           },
           "twoWeekAverageCapacity": 1920.61,
@@ -4890,9 +4907,9 @@
           "paymentsSeen": 10,
           "lastPaidDate": "2026-12-08",
           "lastPaidAmount": 216.0,
-          "nextExpectedDate": null,
+          "nextExpectedDate": "2026-12-15",
           "nextExpectedNote": null,
-          "status": "unusual-frequency",
+          "status": "due-soon",
           "confidence": "high",
           "forecastAmountBefore16Dec": 216.0,
           "note": {
@@ -4948,8 +4965,8 @@
       "pt": "Impostos, DAS-MEI (Vila, normalmente vence dia 20), INSS, FGTS, empréstimos ou parcelas fora da Stone: quem paga, quanto e quando?"
     },
     {
-      "en": "Gas: when is the next Barcarena delivery (last 21/11)? Vila paid R$ 216,00 on 02/12 and 08/12: two deliveries in 6 days?",
-      "pt": "Gás: quando é a próxima entrega da Barcarena (último 21/11)? A Vila pagou R$ 216,00 em 02/12 e 08/12: duas entregas em 6 dias?"
+      "en": "Gas: when is the next Barcarena delivery (last 21/11, R$ 216,00 assumed by 12/12)? Vila gas is now treated as weekly (R$ 216,00, next about 15/12) per your 09/12 note.",
+      "pt": "Gás: quando é a próxima entrega da Barcarena (última 21/11, R$ 216,00 assumidos até 12/12)? O gás da Vila agora é tratado como semanal (R$ 216,00, próximo por volta de 15/12) conforme sua mensagem de 09/12."
     },
     {
       "en": "Staff diárias: who works which days and the fixed amount per person per day?",
@@ -4966,8 +4983,8 @@
       "pt": "Reserva da Vila: último valor conhecido R$ 2.043,97, não aparece neste login. O saque precisa do PIN da transação (Owner: Paula)."
     },
     {
-      "en": "Barcarena 16/12: the rule now gives R$ 0,00 on the debt (restock only), R$ 53,29 short of the R$ 2.000,00 floor. A lower floor or a smaller restock would be needed for any debt payment this week. Vila: R$ 1.000,00 floor gives R$ 379,26; R$ 1.500,00 would give R$ 0,00. Keep the floors?",
-      "pt": "Barcarena 16/12: a regra agora dá R$ 0,00 para a dívida (só reposição), R$ 53,29 abaixo do piso de R$ 2.000,00. Para pagar dívida esta semana seria preciso piso menor ou reposição menor. Vila: piso de R$ 1.000,00 dá R$ 379,26; com R$ 1.500,00 daria R$ 0,00. Manter os pisos?"
+      "en": "Barcarena 16/12: the rule now gives R$ 0,00 on the debt (restock only), R$ 53,29 short of the R$ 2.000,00 floor. A lower floor or a smaller restock would be needed for any debt payment this week. Vila: R$ 1.000,00 floor gives R$ 163,26; R$ 1.500,00 would give R$ 0,00. Keep the floors?",
+      "pt": "Barcarena 16/12: a regra agora dá R$ 0,00 para a dívida (só reposição), R$ 53,29 abaixo do piso de R$ 2.000,00. Para pagar dívida esta semana seria preciso piso menor ou reposição menor. Vila: piso de R$ 1.000,00 dá R$ 163,26; com R$ 1.500,00 daria R$ 0,00. Manter os pisos?"
     }
   ],
   "boutique": {

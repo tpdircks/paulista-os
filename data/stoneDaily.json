@@ -247,14 +247,14 @@
       "thisWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 379.26,
-        "recommendedDebtPix": 370.0,
+        "maxSafeDebtPayment": 163.26,
+        "recommendedDebtPix": 160.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 997.0,
+        "recommendedTotalPix": 787.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 2.006,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 379,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.006,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 379,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
+          "en": "Projected cash Wednesday 16/12 morning R$ 1.790,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 163,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill, the R$ 279,99 platform fee and the weekly R$ 216,00 gas still to be paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 1.790,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 163,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00, da taxa de plataforma de R$ 279,99 e do gás semanal de R$ 216,00 ainda por pagar."
         }
       },
       "debtRemaining": 3515.0,
@@ -265,14 +265,14 @@
       "nextWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 379.26,
-        "recommendedDebtPix": 370.0,
+        "maxSafeDebtPayment": 163.26,
+        "recommendedDebtPix": 160.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 997.0,
+        "recommendedTotalPix": 787.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 2.006,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 379,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill and the R$ 279,99 platform fee still to be paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.006,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 379,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 e da taxa de plataforma de R$ 279,99 ainda por pagar."
+          "en": "Projected cash Wednesday 16/12 morning R$ 1.790,26 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 163,26. It rests on sales money-in of R$ 969,48 a day (14-day average less 10%), the R$ 669,00 energy bill, the R$ 279,99 platform fee and the weekly R$ 216,00 gas still to be paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 1.790,26 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 163,26. Depende de entradas de vendas de R$ 969,48 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00, da taxa de plataforma de R$ 279,99 e do gás semanal de R$ 216,00 ainda por pagar."
         }
       },
       "reservaLastKnown": 2043.97,
