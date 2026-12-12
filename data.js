@@ -6,7 +6,7 @@ window.PDATA = {
   ],
   stores: [
     { id: "bar", name: "Barcarena (sede)", phone: "(91) 98600-1589", address: "Tv. São Francisco, 614 – Centro, Barcarena/PA, CEP 68.445-000",
-      anota: "Anota: Fabiana Valente Maia", stone: "Stone: Ana Paula Maia Dircks",
+      anota: "Anota: Fabiana", stone: "Stone: Paula",
       fixed: [ { k: "rent1", who: "Locador / Landlord", amt: "R$ 900, dia 10 / day 10. Pago 11/12, um dia de atraso. Próximo ~10/01.", total: 900 },
                { k: "rent2", who: "Locador / Landlord", amt: "R$ 700, dias 21 a 23 / days 21 to 23. Último 23/11, próximo ~21/12.", total: 700 },
                { k: "energy", who: "Equatorial", amt: "R$ 900 – 1.000 (Oct paid R$ 947,97)", total: 950 },
@@ -15,7 +15,7 @@ window.PDATA = {
                { k: "sys", who: "Tuna Pagamentos (probable system fee, day 10)", amt: "R$ 279,99", total: 279.99 } ],
       ownerDraw: true },
     { id: "vila", name: "Vila", phone: "(91) 99603-5471", address: "Av. Cônego Batista Campos, 33 – Barcarena/PA, CEP 68.445-000",
-      anota: "Anota: Adan Maia", stone: "Vila Ton: Thiago through 06/11; Vila Stone: Ana Paula from 07/11.",
+      anota: "Anota: Adan", stone: "Vila Ton: Thiago through 06/11; Vila Stone: Ana Paula from 07/11.",
       fixed: [ { k: "rent1", who: "Locador / Landlord", amt: "R$ 750, dia 5 / day 5. Último 05/12, próximo ~05/01.", total: 750 },
                { k: "rent2", who: "Locador / Landlord", amt: "R$ 750, dia 24 / day 24. Último 24/11, próximo ~24/12.", total: 750 },
                { k: "energy", who: "Equatorial", amt: "R$ 550 – 700 (Oct paid R$ 639,29)", total: 625 },
@@ -1338,7 +1338,7 @@ window.PDATA = {
           "2026-11-05"
         ],
         "periodLabel": "Nov 1–5, 2026",
-        "source": "Anota Relatório de Itens → Principais + Adicionais (Anota Barcarena: Fabiana Valente Maia; Anota Vila: Adan Maia); duplicate names merged",
+        "source": "Anota Relatório de Itens → Principais + Adicionais (Anota Barcarena: Fabiana; Anota Vila: Adan); duplicate names merged",
         "combined": {
           "principais": [
             {
@@ -3085,7 +3085,7 @@ window.PDATA = {
           "2026-10-31"
         ],
         "periodLabel": "October 2026",
-        "source": "Anota Relatório de Itens → Principais + Adicionais (Anota Barcarena: Fabiana Valente Maia; Anota Vila: Adan Maia); duplicate names merged",
+        "source": "Anota Relatório de Itens → Principais + Adicionais (Anota Barcarena: Fabiana; Anota Vila: Adan); duplicate names merged",
         "combined": {
           "principais": [
             {
@@ -5537,7 +5537,7 @@ window.PDATA = {
         "2026-11-05"
       ],
       "periodLabel": "Nov 1–5, 2026",
-      "source": "Anota Relatório de Itens → Principais + Adicionais (Anota Barcarena: Fabiana Valente Maia; Anota Vila: Adan Maia); duplicate names merged",
+      "source": "Anota Relatório de Itens → Principais + Adicionais (Anota Barcarena: Fabiana; Anota Vila: Adan); duplicate names merged",
       "combined": {
         "principais": [
           {
@@ -7284,7 +7284,7 @@ window.PDATA = {
         "2026-10-31"
       ],
       "periodLabel": "October 2026",
-      "source": "Anota Relatório de Itens → Principais + Adicionais (Anota Barcarena: Fabiana Valente Maia; Anota Vila: Adan Maia); duplicate names merged",
+      "source": "Anota Relatório de Itens → Principais + Adicionais (Anota Barcarena: Fabiana; Anota Vila: Adan); duplicate names merged",
       "combined": {
         "principais": [
           {
@@ -9729,7 +9729,7 @@ window.PDATA = {
     }
   },
   /* Latest month. drinks and gm split out from people since 2026-11-03. */
-  stone: { period: "2026-10-01/2026-11-09", source: "Stone/Ton statements 01/10 to 09/11/2026, issued 09/11/2026 (Barcarena Stone and Vila Stone: Ana Paula; Vila Ton: Lucas). Reconciled line by line. Vila book combines Ton plus the new Vila Stone account that started taking sales on 29/10 and became the sales account from 07/11. Window is 40 days; September under it is a 30-day month. Beverage supplier: Jonas Miranda and manager pay: Lucas figures are net of same-day Pix returns.",
+  stone: { period: "2026-10-01/2026-11-09", source: "Stone/Ton statements 01/10 to 09/11/2026, issued 09/11/2026 (Barcarena Stone and Vila Stone: Ana Paula; Vila Ton: Lucas). Reconciled line by line. Vila book combines Ton plus the new Vila Stone account that started taking sales on 29/10 and became the sales account from 07/11. Window is 40 days; September under it is a 30-day month. Beverage supplier: Jonas and manager pay: Lucas figures are net of same-day Pix returns.",
     bar: { open: 1460.21, inflow: 80910.03, outflow: 76619.41, close: 5750.83, sales: 77455.33, pixMaq: 35860.22, card: 41595.11,
            suppliers: 37680.60, drinks: 7221, utilities: 1184.73, rent: 1600, gm: 6480, people: 6325.45, personal: 12450, fees: 265.53, low: "R$ 6,28 (29/10)" },
     vila: { open: 800.07, inflow: 32569.03, outflow: 31375.39, close: 1993.71, sales: 29549.20, pixMaq: 12838.05, card: 16711.15,
@@ -9759,7 +9759,7 @@ window.PDATA = {
       "store": "bar",
       "type": "out",
       "category": "drinks",
-      "label": "Fornecedor de bebidas: Jonas Miranda / Beverage supplier: Jonas Miranda (14:38)",
+      "label": "Fornecedor de bebidas: Jonas / Beverage supplier: Jonas (14:38)",
       "amount": 1000.0,
       "source": "Stone extrato 12/12/2026"
     },
@@ -9795,7 +9795,7 @@ window.PDATA = {
       "store": "vila",
       "type": "out",
       "category": "drinks",
-      "label": "Fornecedor de bebidas: Jonas Miranda / Beverage supplier: Jonas Miranda (14:37)",
+      "label": "Fornecedor de bebidas: Jonas / Beverage supplier: Jonas (14:37)",
       "amount": 420.0,
       "source": "Stone extrato 12/12/2026"
     }
@@ -10164,20 +10164,20 @@ window.PDATA = {
 },
   debt: { asOf: "2026-11-03", source: "Manager: Lucas, WhatsApp 2026-11-02/03", boutique: 32724, bar: 24325, vila: 8399, loans: 0,
     weekly: 1000, start: "2026-11-10",
-    drinks: { name: "Fornecedor de bebidas / Beverage supplier: Jonas Miranda", amount: 1752, store: "both", vila: 450, bar: 1302, range: "Vila about R$ 400 to 500, Barcarena the rest (about R$ 1.252 to 1.352); split approximate (manager: Lucas, 03/11)", terms: "paid weekly; outside the Boutique R$ 32.724. Unknown: does Friday Pix pay down this balance or only weekly purchases?" },
-    onlyTheseTwo: true, paidOff: ["Mateus Supermercados", "Atacadão", "Mercurio Alimentos"], paidOffNote: "Manager: Lucas, 03/11: only Boutique and the beverage supplier: Jonas Miranda remain; Mateus, Atacadão, Mercurio already paid." },
+    drinks: { name: "Fornecedor de bebidas / Beverage supplier: Jonas", amount: 1752, store: "both", vila: 450, bar: 1302, range: "Vila about R$ 400 to 500, Barcarena the rest (about R$ 1.252 to 1.352); split approximate (manager: Lucas, 03/11)", terms: "paid weekly; outside the Boutique R$ 32.724. Unknown: does Friday Pix pay down this balance or only weekly purchases?" },
+    onlyTheseTwo: true, paidOff: ["Mateus Supermercados", "Atacadão", "Mercurio Alimentos"], paidOffNote: "Manager: Lucas, 03/11: only Boutique and the beverage supplier: Jonas remain; Mateus, Atacadão, Mercurio already paid." },
   staff: [
     { name: "Folha / diárias: Thiago", store: "vila", pay: "R$ 125/day (diária), almost every day + R$ 100/week gas allowance", daily: 125, fuel: 100, fuelPer: "week",
       estMonth: [3680, 4180], seenOct: 3633, note: "Manager: Lucas, 03/11: diária R$ 125 + R$ 100/week gas. Est. month about 26 to 30 days x R$ 125 + about 4.3 x R$ 100. Folha / diárias: Thiago R$ 3.633 in Oct. Still unconfirmed whether that Pix is the diária." },
-    { name: "Gerente / Manager: Lucas Lima Maia", store: "bar", pay: "Probable GM pay R$ 1.080/week from Barcarena Stone (not confirmed)", weekly: 1080, seenOct: 4320 }
+    { name: "Gerente / Manager: Lucas", store: "bar", pay: "Probable GM pay R$ 1.080/week from Barcarena Stone (not confirmed)", weekly: 1080, seenOct: 4320 }
   ],
   logins: [
-    { sys: "Anota AI", store: "bar", user: "Anota: Fabiana Maia", email: null },
-    { sys: "Anota AI", store: "both", user: "Gerente / Manager: Lucas Maia", email: null },
+    { sys: "Anota AI", store: "bar", user: "Anota: Fabiana", email: null },
+    { sys: "Anota AI", store: "both", user: "Gerente / Manager: Lucas", email: null },
     { sys: "Anota AI", store: "vila", user: "Vila (historical)", email: null },
-    { sys: "Stone", store: "bar", user: "Gerente / Manager: Lucas Maia; Proprietário / Owner: Ana Paula Dircks", email: null },
-    { sys: "Ton", store: "vila", user: "Gerente / Manager: Lucas Maia", email: null },
-    { sys: "Stone", store: "vila", user: "Proprietário / Owner: Ana Paula Dircks", email: null }
+    { sys: "Stone", store: "bar", user: "Gerente / Manager: Lucas; Proprietário / Owner: Paula", email: null },
+    { sys: "Ton", store: "vila", user: "Gerente / Manager: Lucas", email: null },
+    { sys: "Stone", store: "vila", user: "Proprietário / Owner: Paula", email: null }
   ],
   loginNote: "Emails and access holders only. Passwords are never stored in Paulista OS.",
   notes: [
@@ -10203,7 +10203,7 @@ window.PDATA = {
   ],
   suppliers: [
     { name: "Boutique dos Frios Comércio Atacadista", role: "primary", bar: 13515.30, vila: 4700.00, barOct: 13900, vilaOct: 5650 },
-    { name: "Fornecedor de bebidas / Beverage supplier: Jonas Miranda", role: "secondary", bar: 6265, vila: 1143, barOct: 5919, vilaOct: 1852 },
+    { name: "Fornecedor de bebidas / Beverage supplier: Jonas", role: "secondary", bar: 6265, vila: 1143, barOct: 5919, vilaOct: 1852 },
     { name: "Mateus Supermercados", role: "secondary", bar: 5879.97, vila: 1252.11, barOct: 8957.40, vilaOct: 572.63 },
     { name: "Atacadão", role: "secondary", bar: 3559.10, vila: null, barOct: 2144.07, vilaOct: 610.64 },
     { name: "Mercurio Alimentos", role: "secondary", bar: null, vila: null, barOct: 1379.64, vilaOct: 363 }
@@ -10221,7 +10221,7 @@ window.PDATA = {
     { id: "s2", date: "2026-11-04", store: "vila", type: "rent", desc: { en: "Vila. Landlord: rent part 1", pt: "Vila. Locador: aluguel parte 1" }, amount: 750 },
     { id: "s3", date: "2026-11-10", store: "bar", type: "rent", desc: { en: "Barcarena. Landlord: rent part 1", pt: "Barcarena. Locador: aluguel parte 1" }, amount: 900 },
     { id: "s5", date: "2026-11-10", store: "both", type: "other", desc: { en: "System fee (due day 10). Probably Tuna R$ 279,99 per store. Confirm amount.", pt: "Mensalidade do sistema (vence dia 10). Provável Tuna R$ 279,99 por loja. Confirmar valor." }, amount: null },
-    { id: "s6", date: "2026-11-06", store: "both", type: "supplier", desc: { en: "Beverage supplier: Jonas Miranda weekly payment. Confirm amount and whether it pays down the R$ 1.752 balance (about Vila 450 / Bar 1.302)", pt: "Fornecedor de bebidas: Jonas Miranda, pagamento semanal. Confirmar valor e se abate o saldo de R$ 1.752 (cerca de Vila 450 / Bar 1.302)" }, amount: null },
+    { id: "s6", date: "2026-11-06", store: "both", type: "supplier", desc: { en: "Beverage supplier: Jonas weekly payment. Confirm amount and whether it pays down the R$ 1.752 balance (about Vila 450 / Bar 1.302)", pt: "Fornecedor de bebidas: Jonas, pagamento semanal. Confirmar valor e se abate o saldo de R$ 1.752 (cerca de Vila 450 / Bar 1.302)" }, amount: null },
     { id: "s7", date: "2026-11-05", store: "both", type: "buy", desc: { en: "Dough mixer part. Manager: Lucas quoting at a Vila store on 04/11", pt: "Peça da masseira. Gerente: Lucas orçando em loja da Vila em 04/11" }, amount: null },
     { id: "s8", date: "2026-11-20", store: "bar", type: "rent", desc: { en: "Barcarena. Landlord: rent part 2", pt: "Barcarena. Locador: aluguel parte 2" }, amount: 700 },
     { id: "s9", date: "2026-11-23", store: "vila", type: "rent", desc: { en: "Vila. Landlord: rent part 2", pt: "Vila. Locador: aluguel parte 2" }, amount: 750 },

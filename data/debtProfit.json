@@ -478,14 +478,14 @@
           "lastPaidAmount": 1700.0,
           "status": "rule",
           "confidence": "high",
-          "note": "Recurring Monday owner draw, typically R$ 2.000,00 (last was an owner transfer of R$ 1.800,00 on Nov 16 to Proprietária / Owner: Ana Paula Maia Dircks, already paid. That Pix is a transfer, not a separate bill). Some weeks have smaller extra mid-week draws. Weekly totals including extras range R$ 1.800,00 to R$ 2.800,00, median R$ 2.040,00. Discretionary, but regular enough that excluding it would understate cash needs. Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. The R$ 1.800/week cap stays for other weeks.",
+          "note": "Recurring Monday owner draw, typically R$ 2.000,00 (last was an owner transfer of R$ 1.800,00 on Nov 16 to Proprietária / Owner: Paula, already paid. That Pix is a transfer, not a separate bill). Some weeks have smaller extra mid-week draws. Weekly totals including extras range R$ 1.800,00 to R$ 2.800,00, median R$ 2.040,00. Discretionary, but regular enough that excluding it would understate cash needs. Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. The R$ 1.800/week cap stays for other weeks.",
           "nextExpectedDate": "2026-12-14"
         },
         {
           "id": "bar-beverages",
           "label": {
-            "en": "Beverage supplier: Jonas Miranda",
-            "pt": "Fornecedor de bebidas: Jonas Miranda"
+            "en": "Beverage supplier: Jonas",
+            "pt": "Fornecedor de bebidas: Jonas"
           },
           "category": "supplier",
           "cadence": "weekly",
@@ -1161,8 +1161,8 @@
           "severity": "info",
           "date": "2026-12-12",
           "text": {
-            "en": "Balance fell from R$ 3.720,45 to R$ 2.572,58 (-R$ 1.147,87) since 11/12 08:12: sales in R$ 2.269,62, out R$ 3.417,49: Supplier: Mateus Supermercados R$ 405,85 (10:39) and R$ 1.011,49 (10:42), Beverage supplier: Jonas Miranda R$ 1.000,00 (14:38, the soda), Landlord: rent part 1 R$ 900,00 (14:40), Supplier: Lider R$ 100,15 (20:15, seen before on 02/10). No single outflow over R$ 2.000,00, no new payee over R$ 500,00. Balance is R$ 572,58 above the R$ 2.000,00 floor.",
-            "pt": "O saldo caiu de R$ 3.720,45 para R$ 2.572,58 (-R$ 1.147,87) desde 11/12 08h12: vendas R$ 2.269,62, saídas R$ 3.417,49: Fornecedor: Mateus Supermercados R$ 405,85 (10h39) e R$ 1.011,49 (10h42), Fornecedor de bebidas: Jonas Miranda R$ 1.000,00 (14h38, o refrigerante), Proprietário: aluguel parte 1 R$ 900,00 (14h40), Fornecedor: Lider R$ 100,15 (20h15, já visto em 02/10). Nenhuma saída acima de R$ 2.000,00, nenhum beneficiário novo acima de R$ 500,00. O saldo está R$ 572,58 acima do piso de R$ 2.000,00."
+            "en": "Balance fell from R$ 3.720,45 to R$ 2.572,58 (-R$ 1.147,87) since 11/12 08:12: sales in R$ 2.269,62, out R$ 3.417,49: Supplier: Mateus Supermercados R$ 405,85 (10:39) and R$ 1.011,49 (10:42), Beverage supplier: Jonas R$ 1.000,00 (14:38, the soda), Landlord: rent part 1 R$ 900,00 (14:40), Supplier: Lider R$ 100,15 (20:15, seen before on 02/10). No single outflow over R$ 2.000,00, no new payee over R$ 500,00. Balance is R$ 572,58 above the R$ 2.000,00 floor.",
+            "pt": "O saldo caiu de R$ 3.720,45 para R$ 2.572,58 (-R$ 1.147,87) desde 11/12 08h12: vendas R$ 2.269,62, saídas R$ 3.417,49: Fornecedor: Mateus Supermercados R$ 405,85 (10h39) e R$ 1.011,49 (10h42), Fornecedor de bebidas: Jonas R$ 1.000,00 (14h38, o refrigerante), Proprietário: aluguel parte 1 R$ 900,00 (14h40), Fornecedor: Lider R$ 100,15 (20h15, já visto em 02/10). Nenhuma saída acima de R$ 2.000,00, nenhum beneficiário novo acima de R$ 500,00. O saldo está R$ 572,58 acima do piso de R$ 2.000,00."
           },
           "category": "cash"
         },
@@ -1330,8 +1330,8 @@
             "id": "var-beverages",
             "kind": "out",
             "label": {
-              "en": "Beverage supplier: Jonas Miranda, 28-day average per day",
-              "pt": "Fornecedor de bebidas: Jonas Miranda, média diária de 28 dias"
+              "en": "Beverage supplier: Jonas, 28-day average per day",
+              "pt": "Fornecedor de bebidas: Jonas, média diária de 28 dias"
             },
             "amount": -704.83
           },
@@ -2222,8 +2222,8 @@
         {
           "id": "bar-beverages",
           "label": {
-            "en": "Beverage supplier: Jonas Miranda",
-            "pt": "Fornecedor de bebidas: Jonas Miranda"
+            "en": "Beverage supplier: Jonas",
+            "pt": "Fornecedor de bebidas: Jonas"
           },
           "category": "supplier",
           "cadence": {
@@ -3137,7 +3137,7 @@
           "lastPaidAmount": 975.0,
           "status": "ok",
           "confidence": "low",
-          "note": "awaiting confirmation. The R$ 125/day rate is not visible as a daily Pix; withdrawals are lumpy. Weekly totals (excluding the partial first week) range R$ 11,00 to R$ 2.475,00, median R$ 840,00. Monthly totals were about R$ 3.587 in September and R$ 3.633 in October, close to 30 × R$ 125 = R$ 3.750, but payments are bunched. Last tickets on file were R$ 850,00 on Nov 9 and R$ 600,00 on Nov 15. Expected amount is the weekly total median, not a daily rate. Last week's total R$ 1.450,00 is more than 25% off the weekly median. A Nov 15 Pix of R$ 600,00 and a Nov 16 Pix of R$ 400,00 went to Unmapped payee: Thiago Efraim Lima Maia. Role unknown. Those Pix are not booked as this obligation and are not booked as staff pay. Pending Owner: Troy.",
+          "note": "awaiting confirmation. The R$ 125/day rate is not visible as a daily Pix; withdrawals are lumpy. Weekly totals (excluding the partial first week) range R$ 11,00 to R$ 2.475,00, median R$ 840,00. Monthly totals were about R$ 3.587 in September and R$ 3.633 in October, close to 30 × R$ 125 = R$ 3.750, but payments are bunched. Last tickets on file were R$ 850,00 on Nov 9 and R$ 600,00 on Nov 15. Expected amount is the weekly total median, not a daily rate. Last week's total R$ 1.450,00 is more than 25% off the weekly median. A Nov 15 Pix of R$ 600,00 and a Nov 16 Pix of R$ 400,00 went to Unmapped payee: Thiago. Role unknown. Those Pix are not booked as this obligation and are not booked as staff pay. Pending Owner: Troy.",
           "nextExpectedDate": "2026-12-14"
         },
         {
@@ -3163,8 +3163,8 @@
         {
           "id": "vila-beverages",
           "label": {
-            "en": "Beverage supplier: Jonas Miranda",
-            "pt": "Fornecedor de bebidas: Jonas Miranda"
+            "en": "Beverage supplier: Jonas",
+            "pt": "Fornecedor de bebidas: Jonas"
           },
           "category": "supplier",
           "cadence": "weekly",
@@ -3687,8 +3687,8 @@
           "severity": "info",
           "date": "2026-12-12",
           "text": {
-            "en": "Balance fell from R$ 2.056,12 to R$ 1.667,91 (-R$ 388,21) since 11/12 08:12: sales in R$ 1.132,59, out R$ 1.520,80 (Supplier: Atacadão R$ 1.100,80 at 11:23, Beverage supplier: Jonas Miranda R$ 420,00 at 14:37). Both are known payees. R$ 667,91 above the R$ 1.000,00 floor.",
-            "pt": "O saldo caiu de R$ 2.056,12 para R$ 1.667,91 (-R$ 388,21) desde 11/12 08h12: vendas R$ 1.132,59, saídas R$ 1.520,80 (Fornecedor: Atacadão R$ 1.100,80 às 11h23, Fornecedor de bebidas: Jonas Miranda R$ 420,00 às 14h37). Ambos já conhecidos. R$ 667,91 acima do piso de R$ 1.000,00."
+            "en": "Balance fell from R$ 2.056,12 to R$ 1.667,91 (-R$ 388,21) since 11/12 08:12: sales in R$ 1.132,59, out R$ 1.520,80 (Supplier: Atacadão R$ 1.100,80 at 11:23, Beverage supplier: Jonas R$ 420,00 at 14:37). Both are known payees. R$ 667,91 above the R$ 1.000,00 floor.",
+            "pt": "O saldo caiu de R$ 2.056,12 para R$ 1.667,91 (-R$ 388,21) desde 11/12 08h12: vendas R$ 1.132,59, saídas R$ 1.520,80 (Fornecedor: Atacadão R$ 1.100,80 às 11h23, Fornecedor de bebidas: Jonas R$ 420,00 às 14h37). Ambos já conhecidos. R$ 667,91 acima do piso de R$ 1.000,00."
           },
           "category": "cash"
         },
@@ -3858,8 +3858,8 @@
             "id": "var-beverages",
             "kind": "out",
             "label": {
-              "en": "Beverage supplier: Jonas Miranda, 28-day average per day",
-              "pt": "Fornecedor de bebidas: Jonas Miranda, média diária de 28 dias"
+              "en": "Beverage supplier: Jonas, 28-day average per day",
+              "pt": "Fornecedor de bebidas: Jonas, média diária de 28 dias"
             },
             "amount": -420.62
           },
@@ -4323,8 +4323,8 @@
         {
           "id": "vila-beverages",
           "label": {
-            "en": "Beverage supplier: Jonas Miranda",
-            "pt": "Fornecedor de bebidas: Jonas Miranda"
+            "en": "Beverage supplier: Jonas",
+            "pt": "Fornecedor de bebidas: Jonas"
           },
           "category": "supplier",
           "cadence": {
@@ -4937,8 +4937,8 @@
       "pt": "Taxa de plataforma iFood / Tuna da Vila (R$ 279,99, normalmente por volta do dia 11): não vista em 11/12. Vai ser paga pela Stone da Vila ou foi cobrada de outro jeito?"
     },
     {
-      "en": "Receipts for the 11/12 purchases: Barcarena Mateus R$ 405,85 + R$ 1.011,49 and Lider R$ 100,15; Vila Atacadão R$ 1.100,80; Beverage supplier: Jonas Miranda R$ 1.000,00 (Barcarena) and R$ 420,00 (Vila). Also the R$ 250,00 cash for small purchases (09/12).",
-      "pt": "Comprovantes das compras de 11/12: Barcarena Mateus R$ 405,85 + R$ 1.011,49 e Lider R$ 100,15; Vila Atacadão R$ 1.100,80; Fornecedor de bebidas: Jonas Miranda R$ 1.000,00 (Barcarena) e R$ 420,00 (Vila). E também os R$ 250,00 em dinheiro para coisas pequenas (09/12)."
+      "en": "Receipts for the 11/12 purchases: Barcarena Mateus R$ 405,85 + R$ 1.011,49 and Lider R$ 100,15; Vila Atacadão R$ 1.100,80; Beverage supplier: Jonas R$ 1.000,00 (Barcarena) and R$ 420,00 (Vila). Also the R$ 250,00 cash for small purchases (09/12).",
+      "pt": "Comprovantes das compras de 11/12: Barcarena Mateus R$ 405,85 + R$ 1.011,49 e Lider R$ 100,15; Vila Atacadão R$ 1.100,80; Fornecedor de bebidas: Jonas R$ 1.000,00 (Barcarena) e R$ 420,00 (Vila). E também os R$ 250,00 em dinheiro para coisas pequenas (09/12)."
     },
     {
       "en": "Next Wednesday 16/12: real restock amount per store (Barcarena assumed R$ 2.319,00 but 09/12 received was R$ 1.869,00; Vila assumed R$ 627,00, 09/12 received R$ 611,00). A lower restock raises the debt part of the Pix.",
@@ -5185,8 +5185,8 @@
           {
             "category": "beverages",
             "label": {
-              "en": "Beverage supplier: Jonas Miranda",
-              "pt": "Fornecedor de bebidas: Jonas Miranda"
+              "en": "Beverage supplier: Jonas",
+              "pt": "Fornecedor de bebidas: Jonas"
             },
             "amount": 1000.0,
             "count": 1
@@ -5263,8 +5263,8 @@
           {
             "category": "beverages",
             "label": {
-              "en": "Beverage supplier: Jonas Miranda",
-              "pt": "Fornecedor de bebidas: Jonas Miranda"
+              "en": "Beverage supplier: Jonas",
+              "pt": "Fornecedor de bebidas: Jonas"
             },
             "amount": 420.0,
             "count": 1
