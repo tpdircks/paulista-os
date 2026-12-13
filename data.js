@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-12",
+  asOf: "2026-12-13",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,76 +9740,58 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-  "date": "2026-12-12",
-  "source": "Stone reading 12/12/2026, 07:49 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
-  "bar": 2572.58,
-  "vila": 1667.91,
+  "date": "2026-12-13",
+  "source": "Stone reading 13/12/2026, 08:30 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
+  "bar": 4349.48,
+  "vila": 1774.81,
   "moves": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "store": "bar",
+      "type": "out",
+      "category": "people",
+      "label": "Equipe: Mayke / Staff: Mayke (19:18)",
+      "amount": 108.0,
+      "source": "Stone extrato 13/12/2026"
+    },
+    {
+      "date": "2026-12-12",
       "store": "bar",
       "type": "out",
       "category": "suppliers",
-      "label": "Fornecedor: Mateus Supermercados S.A. / Supplier: Mateus Supermercados S.A. (10:39 and 10:42)",
-      "amount": 1417.34,
-      "source": "Stone extrato 12/12/2026"
+      "label": "Fornecedor (papel não confirmado): M. R. Portugal da Silva / Supplier (role not confirmed): M. R. Portugal da Silva (19:44)",
+      "amount": 263.9,
+      "source": "Stone extrato 13/12/2026"
     },
     {
-      "date": "2026-12-11",
-      "store": "bar",
-      "type": "out",
-      "category": "drinks",
-      "label": "Fornecedor de bebidas: Jonas / Beverage supplier: Jonas (14:38)",
-      "amount": 1000.0,
-      "source": "Stone extrato 12/12/2026"
-    },
-    {
-      "date": "2026-12-11",
-      "store": "bar",
-      "type": "out",
-      "category": "rent",
-      "label": "Proprietário: aluguel parte 1 / Landlord: rent part 1 (14:40, one day late)",
-      "amount": 900.0,
-      "source": "Stone extrato 12/12/2026"
-    },
-    {
-      "date": "2026-12-11",
-      "store": "bar",
-      "type": "out",
-      "category": "suppliers",
-      "label": "Fornecedor: Lider Comercio e Industria Ltda / Supplier: Lider Comercio e Industria Ltda (20:15)",
-      "amount": 100.15,
-      "source": "Stone extrato 12/12/2026"
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "store": "vila",
       "type": "out",
-      "category": "suppliers",
-      "label": "Fornecedor: Atacadao S.A. / Supplier: Atacadao S.A. (11:23)",
-      "amount": 1100.8,
-      "source": "Stone extrato 12/12/2026"
+      "category": "gm",
+      "label": "Gerente: Thiago / Manager: Thiago (16:48 and 16:53)",
+      "amount": 35.0,
+      "source": "Stone extrato 13/12/2026"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "store": "vila",
       "type": "out",
-      "category": "drinks",
-      "label": "Fornecedor de bebidas: Jonas / Beverage supplier: Jonas (14:37)",
-      "amount": 420.0,
-      "source": "Stone extrato 12/12/2026"
+      "category": "people",
+      "label": "Equipe: Ruan / Staff: Ruan (23:33)",
+      "amount": 450.0,
+      "source": "Stone extrato 13/12/2026"
     }
   ]
 },
   cashSeries: {
-  "window": "2026-11-21 to 2026-12-11 (full days; 12/12 entries up to 07:49 are in sinceLastPull only)",
+  "window": "2026-11-22 to 2026-12-12 (full days; 13/12 entries up to 08:30 are in sinceLastPull only)",
   "bar": {
-    "window": "2026-11-21 to 2026-12-11 (full days; 12/12 entries up to 07:49 are in sinceLastPull only)",
-    "opening": 5794.27,
-    "closing": 2420.55,
-    "sales": 42062.23,
-    "out": 45870.3,
-    "net": -3373.72,
+    "window": "2026-11-22 to 2026-12-12 (full days; 13/12 entries up to 08:30 are in sinceLastPull only)",
+    "opening": 7385.49,
+    "closing": 4291.61,
+    "sales": 42122.47,
+    "out": 45650.7,
+    "net": -3093.88,
     "platform": 279.99,
     "days": [
       {
@@ -9979,16 +9961,24 @@ window.PDATA = {
         "net": -1248.37,
         "close": 2420.55,
         "platform": 0
+      },
+      {
+        "date": "2026-12-12",
+        "sales": 2242.96,
+        "out": 371.9,
+        "net": 1871.06,
+        "close": 4291.61,
+        "platform": 0
       }
     ]
   },
   "vila": {
-    "window": "2026-11-21 to 2026-12-11 (full days; 12/12 entries up to 07:49 are in sinceLastPull only)",
-    "opening": 1824.22,
-    "closing": 1667.91,
-    "sales": 20175.26,
-    "out": 20331.57,
-    "net": -156.31,
+    "window": "2026-11-22 to 2026-12-12 (full days; 13/12 entries up to 08:30 are in sinceLastPull only)",
+    "opening": 1051.24,
+    "closing": 1774.81,
+    "sales": 19930.14,
+    "out": 19206.57,
+    "net": 723.57,
     "platform": 0,
     "days": [
       {
@@ -10158,6 +10148,14 @@ window.PDATA = {
         "net": -388.21,
         "close": 1667.91,
         "platform": 0
+      },
+      {
+        "date": "2026-12-12",
+        "sales": 591.9,
+        "out": 485.0,
+        "net": 106.9,
+        "close": 1774.81,
+        "platform": 0
       }
     ]
   }
@@ -10194,7 +10192,7 @@ window.PDATA = {
     { k: "utilities09", store: "bar", en: "Energy: Equatorial was paid 09/12 by Pix from the Barcarena Stone account, R$ 1.071,32. Water: Águas de São Francisco was paid 09/12 by Pix from the same account, R$ 138,90. Receipts from Manager: Lucas.", pt: "Energia: Equatorial foi paga em 09/12 por Pix da conta Stone da Barcarena, R$ 1.071,32. Água: Águas de São Francisco foi paga em 09/12 por Pix da mesma conta, R$ 138,90. Recibos do Gerente: Lucas." },
     { k: "delivery09", store: "both", en: "Manager: Lucas, Lideres, 09/12, after today's delivery. Barcarena: previous R$ 19.703,00, delivered R$ 1.869,00, paid R$ 2.319,00, official debt R$ 19.280,00 (arithmetic R$ 19.253,00, R$ 27 diferença a conferir com Lucas). Vila: previous R$ 6.101,00, delivered R$ 611,00, paid R$ 3.197,00, current debt R$ 3.515,00.", pt: "Gerente: Lucas, Lideres, 09/12, depois da entrega de hoje. Barcarena: anterior R$ 19.703,00, entregue R$ 1.869,00, pago R$ 2.319,00, dívida oficial R$ 19.280,00 (conta R$ 19.253,00, R$ 27 diferença a conferir com Lucas). Vila: anterior R$ 6.101,00, entregue R$ 611,00, pago R$ 3.197,00, dívida atual R$ 3.515,00." },
     { k: "groups", store: "both", en: "Leadership now also sees the counter and kitchen WhatsApp groups (Balcão and Chef's) for product shortages. Manager: Lucas, Lideres, 09/12.", pt: "A liderança agora também vê os grupos de WhatsApp do balcão e da cozinha (Balcão e Chef's) para falta de produto. Gerente: Lucas, Lideres, 09/12." },
-    { k: "draw14", store: "bar", en: "Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. Monday 14/12 is R$ 0,00. The R$ 1.800/week cap stays for other weeks. Projected Wednesday 16/12 cash is R$ 4.265,71. Planned Pix is R$ 2.319,00 restock only, R$ 0,00 debt, because that cash is R$ 53,29 under the R$ 2.000 floor after restock. Rent part 1 was paid 11/12.", pt: "Owner: Troy e Owner: Paula não fazem retirada esta semana para acelerar a dívida. Segunda 14/12 é R$ 0,00. O limite de R$ 1.800/semana continua nas outras semanas. O caixa projetado na quarta 16/12 é R$ 4.265,71. O Pix planejado é R$ 2.319,00 só de reposição, R$ 0,00 de dívida, porque esse caixa fica R$ 53,29 abaixo do piso de R$ 2.000 depois da reposição. O aluguel parte 1 foi pago em 11/12." },
+    { k: "draw14", store: "bar", en: "Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. Monday 14/12 is R$ 0,00. The R$ 1.800/week cap stays for other weeks. Projected Wednesday 16/12 cash is R$ 5.232,68. Planned Pix is R$ 3.229,00: R$ 2.319,00 restock plus R$ 910,00 debt.", pt: "Owner: Troy e Owner: Paula não fazem retirada esta semana para acelerar a dívida. Segunda 14/12 é R$ 0,00. O limite de R$ 1.800/semana continua nas outras semanas. O caixa projetado na quarta 16/12 é R$ 5.232,68. O Pix planejado é R$ 3.229,00: R$ 2.319,00 de reposição mais R$ 910,00 de dívida." },
     { k: "vilaenergy", store: "vila", en: "Energy: Equatorial at Vila is R$ 669,00, about 10 days overdue. The utility usually tolerates 20 to 30 days before cutting. Plan: pay after weekend sales, Sunday 13/12 or Monday 14/12. Manager: Lucas, Lideres, 09/12.", pt: "Energia: Equatorial na Vila é R$ 669,00, cerca de 10 dias em atraso. A concessionária costuma tolerar 20 a 30 dias antes de cortar. Plano: pagar depois das vendas do fim de semana, domingo 13/12 ou segunda 14/12. Gerente: Lucas, Lideres, 09/12." },
     { k: "sales08", store: "bar", en: "Tuesday 08/12 was about 18 orders. Manager: Lucas is checking. Manager: Lucas, 09/12.", pt: "Terça 08/12 teve cerca de 18 pedidos. O Gerente: Lucas está conferindo. Gerente: Lucas, 09/12." },
     { k: "boutique", store: "both", en: "Boutique got R$ 19.550 in Oct (Bar 13.900 + Vila 5.650) and the debt is still R$ 32.724. The R$ 1.000/week must be on top of weekly purchases.", pt: "A Boutique recebeu R$ 19.550 em outubro (Bar 13.900 + Vila 5.650) e a dívida segue R$ 32.724. Os R$ 1.000/semana têm que ser além das compras da semana." },
