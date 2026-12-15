@@ -1,186 +1,133 @@
 {
-  "source": "Stone extrato CSV (Barcarena to 14/12 07:17, Vila to 14/12 00:10) + Stone home reading 14/12 about 06:50",
+  "source": "Stone extrato CSV (Barcarena to 15/12 08:08, Vila to 15/12 00:03) + Stone home reading 15/12 about 11:12",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-14",
-      "asOf": "2026-12-14T06:50:00-03:00",
-      "bankBalance": 6459.75,
+      "date": "2026-12-15",
+      "asOf": "2026-12-15T11:12:00-03:00",
+      "bankBalance": 7232.51,
       "reserva": null,
-      "sales7d": 13414.72,
+      "sales7d": 12850.86,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-13",
-      "yesterdayIn": 4414.74,
+      "yesterdayDate": "2026-12-14",
+      "yesterdayIn": 1301.77,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 1645.0,
-      "yesterdayNet": 2769.74,
+      "yesterdayOut": 1264.0,
+      "yesterdayNet": 37.77,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Manager: Lucas",
-            "pt": "Gerente: Lucas"
+            "en": "Staff: Vanderson",
+            "pt": "Equipe: Vanderson"
           },
-          "amount": 1080.0
+          "amount": 280.0
         },
         {
           "label": {
-            "en": "Unmapped payee: Pedro (role unknown)",
-            "pt": "Beneficiário sem mapeamento: Pedro (papel desconhecido)"
+            "en": "Unmapped payee: Matheus (role unknown)",
+            "pt": "Beneficiário sem mapeamento: Matheus (papel desconhecido)"
           },
-          "amount": 285.0
+          "amount": 197.0
         },
         {
           "label": {
-            "en": "Manager: Thiago (Vila), paid from Barcarena",
-            "pt": "Gerente: Thiago (Vila), pago pela Barcarena"
+            "en": "Staff: Kleymyson",
+            "pt": "Equipe: Kleymyson"
           },
-          "amount": 150.0
-        },
-        {
-          "label": {
-            "en": "Staff: Ruth",
-            "pt": "Equipe: Ruth"
-          },
-          "amount": 120.0
+          "amount": 165.0
         },
         {
           "label": {
             "en": "Staff: Luiz",
             "pt": "Equipe: Luiz"
           },
-          "amount": 10.0
+          "amount": 120.0
+        },
+        {
+          "label": {
+            "en": "Staff: Jadson",
+            "pt": "Equipe: Jadson"
+          },
+          "amount": 120.0
+        },
+        {
+          "label": {
+            "en": "Staff: Yan",
+            "pt": "Equipe: Yan"
+          },
+          "amount": 120.0
+        },
+        {
+          "label": {
+            "en": "Staff: Ketelley",
+            "pt": "Equipe: Ketelley"
+          },
+          "amount": 90.0
+        },
+        {
+          "label": {
+            "en": "Unmapped payee: Emilly (role unknown)",
+            "pt": "Beneficiário sem mapeamento: Emilly (papel desconhecido)"
+          },
+          "amount": 90.0
+        },
+        {
+          "label": {
+            "en": "Staff: Luis",
+            "pt": "Equipe: Luis"
+          },
+          "amount": 82.0
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-13T08:30:00-03:00",
-        "until": "2026-12-14T06:50:00-03:00",
+        "since": "2026-12-14T07:17:00-03:00",
+        "until": "2026-12-15T11:12:00-03:00",
         "cutoffNote": {
-          "en": "Cutoff is the 13/12 pull time (13/12 08:30). Times are Belém time as stamped in the Stone CSV (verified against Manager: Lucas receipt times).",
-          "pt": "O corte é o horário da coleta de 13/12 (13/12 08h30). Horários em Belém como no CSV da Stone (conferidos com os horários dos comprovantes do Gerente: Lucas)."
+          "en": "After the last row of the 14/12 pull. Times are Belém time as stamped in the Stone CSV.",
+          "pt": "Depois da última linha da coleta de 14/12. Horários em Belém como no CSV da Stone."
         },
-        "openingBalance": 4349.48,
-        "closingBalance": 6459.75,
-        "moneyIn": 4537.27,
-        "salesIn": 4537.27,
+        "openingBalance": 6459.75,
+        "closingBalance": 7232.51,
+        "moneyIn": 1254.76,
+        "salesIn": 1254.76,
         "nonSalesIn": 0.0,
-        "moneyInCount": 62,
-        "moneyOut": 2427.0,
-        "outflowCount": 12,
+        "moneyInCount": 17,
+        "moneyOut": 482.0,
+        "outflowCount": 3,
         "outflows": [
           {
-            "date": "2026-12-13",
-            "time": "08:50",
+            "date": "2026-12-14",
+            "time": "08:37",
             "label": {
-              "en": "Unmapped payee: Pedro (role unknown)",
-              "pt": "Beneficiário sem mapeamento: Pedro (papel desconhecido)"
+              "en": "Staff: Vanderson",
+              "pt": "Equipe: Vanderson"
             },
-            "amount": 250.0
-          },
-          {
-            "date": "2026-12-13",
-            "time": "10:53",
-            "label": {
-              "en": "Unmapped payee: Pedro (role unknown)",
-              "pt": "Beneficiário sem mapeamento: Pedro (papel desconhecido)"
-            },
-            "amount": 35.0
-          },
-          {
-            "date": "2026-12-13",
-            "time": "11:47",
-            "label": {
-              "en": "Manager: Thiago (Vila), paid from Barcarena",
-              "pt": "Gerente: Thiago (Vila), pago pela Barcarena"
-            },
-            "amount": 150.0
-          },
-          {
-            "date": "2026-12-13",
-            "time": "11:48",
-            "label": {
-              "en": "Staff: Ruth",
-              "pt": "Equipe: Ruth"
-            },
-            "amount": 120.0
-          },
-          {
-            "date": "2026-12-13",
-            "time": "17:31",
-            "label": {
-              "en": "Staff: Luiz",
-              "pt": "Equipe: Luiz"
-            },
-            "amount": 10.0
-          },
-          {
-            "date": "2026-12-13",
-            "time": "23:29",
-            "label": {
-              "en": "Manager: Lucas",
-              "pt": "Gerente: Lucas"
-            },
-            "amount": 1080.0
+            "amount": 280.0
           },
           {
             "date": "2026-12-14",
-            "time": "00:32",
+            "time": "09:00",
             "label": {
-              "en": "Unmapped payee: Matheus (role unknown)",
-              "pt": "Beneficiário sem mapeamento: Matheus (papel desconhecido)"
-            },
-            "amount": 197.0
-          },
-          {
-            "date": "2026-12-14",
-            "time": "00:40",
-            "label": {
-              "en": "Staff: Kleymyson",
-              "pt": "Equipe: Kleymyson"
-            },
-            "amount": 165.0
-          },
-          {
-            "date": "2026-12-14",
-            "time": "00:42",
-            "label": {
-              "en": "Staff: Ketelley",
-              "pt": "Equipe: Ketelley"
-            },
-            "amount": 90.0
-          },
-          {
-            "date": "2026-12-14",
-            "time": "00:43",
-            "label": {
-              "en": "Unmapped payee: Emilly (role unknown)",
-              "pt": "Beneficiário sem mapeamento: Emilly (papel desconhecido)"
-            },
-            "amount": 90.0
-          },
-          {
-            "date": "2026-12-14",
-            "time": "07:16",
-            "label": {
-              "en": "Staff: Luiz",
-              "pt": "Equipe: Luiz"
+              "en": "Staff: Yan",
+              "pt": "Equipe: Yan"
             },
             "amount": 120.0
           },
           {
             "date": "2026-12-14",
-            "time": "07:17",
+            "time": "23:42",
             "label": {
-              "en": "Staff: Jadson",
-              "pt": "Equipe: Jadson"
+              "en": "Staff: Luis",
+              "pt": "Equipe: Luis"
             },
-            "amount": 120.0
+            "amount": 82.0
           }
         ],
-        "net": 2110.27,
+        "net": 772.76,
         "note": {
-          "en": "Balance rose R$ 2.110,27 since the last pull (13/12 08:30 to 14/12 06:50): sales in R$ 4.537,27 (62 receipts; Sunday 13/12 was strong, R$ 4.414,74 money in for the day), out R$ 2.427,00 in 12 payments: Unmapped payee: Pedro (role unknown) R$ 250,00 (13/12 08:50); Unmapped payee: Pedro (role unknown) R$ 35,00 (13/12 10:53); Manager: Thiago (Vila), paid from Barcarena R$ 150,00 (13/12 11:47); Staff: Ruth R$ 120,00 (13/12 11:48); Staff: Luiz R$ 10,00 (13/12 17:31); Manager: Lucas R$ 1.080,00 (13/12 23:29); Unmapped payee: Matheus (role unknown) R$ 197,00 (14/12 00:32); Staff: Kleymyson R$ 165,00 (14/12 00:40); Staff: Ketelley R$ 90,00 (14/12 00:42); Unmapped payee: Emilly (role unknown) R$ 90,00 (14/12 00:43); Staff: Luiz R$ 120,00 (14/12 07:16); Staff: Jadson R$ 120,00 (14/12 07:17). Manager: Lucas weekly pay R$ 1.080,00 paid 13/12 23:29. No Boutique, owner, rent, gas or utility payment. Owner draw Monday 14/12: none (R$ 0,00 per Owner: Troy).",
-          "pt": "O saldo subiu R$ 2.110,27 desde a última coleta (13/12 08h30 a 14/12 06h50): vendas R$ 4.537,27 (62 recebimentos; o domingo 13/12 foi forte, R$ 4.414,74 de entradas no dia), saídas R$ 2.427,00 em 12 pagamentos: Beneficiário sem mapeamento: Pedro (papel desconhecido) R$ 250,00 (13/12 08h50); Beneficiário sem mapeamento: Pedro (papel desconhecido) R$ 35,00 (13/12 10h53); Gerente: Thiago (Vila), pago pela Barcarena R$ 150,00 (13/12 11h47); Equipe: Ruth R$ 120,00 (13/12 11h48); Equipe: Luiz R$ 10,00 (13/12 17h31); Gerente: Lucas R$ 1.080,00 (13/12 23h29); Beneficiário sem mapeamento: Matheus (papel desconhecido) R$ 197,00 (14/12 00h32); Equipe: Kleymyson R$ 165,00 (14/12 00h40); Equipe: Ketelley R$ 90,00 (14/12 00h42); Beneficiário sem mapeamento: Emilly (papel desconhecido) R$ 90,00 (14/12 00h43); Equipe: Luiz R$ 120,00 (14/12 07h16); Equipe: Jadson R$ 120,00 (14/12 07h17). Pagamento semanal do Gerente: Lucas R$ 1.080,00 feito em 13/12 23h29. Nenhum pagamento de Boutique, retirada, aluguel, gás ou contas. Retirada de segunda 14/12: nenhuma (R$ 0,00 segundo o Owner: Troy)."
+          "en": "Balance +R$ 772,76 since the 14/12 pull: sales in R$ 1.254,76 (17 receipts), out R$ 482,00 to mapped staff. No Boutique, owner, rent, gas or utility payment.",
+          "pt": "Saldo +R$ 772,76 desde a coleta de 14/12: vendas R$ 1.254,76 (17 recebimentos), saídas R$ 482,00 para equipe mapeada. Nenhum pagamento de Boutique, retirada, aluguel, gás ou contas."
         }
       },
       "lastWednesday": {
@@ -194,14 +141,14 @@
       "thisWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 3289.49,
-        "recommendedDebtPix": 3280.0,
+        "maxSafeDebtPayment": 3418.35,
+        "recommendedDebtPix": 3410.0,
         "restockPix": 2319.0,
-        "recommendedTotalPix": 5599.0,
+        "recommendedTotalPix": 5729.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 7.608,49 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 3.289,49. It rests on sales money-in of R$ 1.757,08 a day (14-day average less 10%), no owner draw on Monday 14/12 (Owner: Troy) and gas plus internet still to be paid. Room is up from R$ 913,68 yesterday: Sunday 13/12 brought R$ 4.414,74 in, and Manager: Lucas pay (R$ 1.080,00) is already out of the balance.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 7.608,49 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 3.289,49. Depende de entradas de vendas de R$ 1.757,08 por dia (média de 14 dias menos 10%), de nenhuma retirada na segunda 14/12 (Owner: Troy) e de gás e internet ainda por pagar. A folga subiu de R$ 913,68 ontem: o domingo 13/12 trouxe R$ 4.414,74 de entradas, e o pagamento do Gerente: Lucas (R$ 1.080,00) já saiu do saldo."
+          "en": "Projected cash Wednesday 16/12 morning R$ 7.737,35 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 3.418,35. Up from R$ 3.289,49 yesterday: Monday closed R$ 117,27 above projection because the assumed gas (R$ 216,00, still in the forecast) was not paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 7.737,35 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 3.418,35. Acima dos R$ 3.289,49 de ontem: a segunda fechou R$ 117,27 acima da projeção porque o gás assumido (R$ 216,00, ainda na previsão) não foi pago."
         }
       },
       "debtRemaining": 19280.0,
@@ -212,14 +159,14 @@
       "nextWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 3289.49,
-        "recommendedDebtPix": 3280.0,
+        "maxSafeDebtPayment": 3418.35,
+        "recommendedDebtPix": 3410.0,
         "restockPix": 2319.0,
-        "recommendedTotalPix": 5599.0,
+        "recommendedTotalPix": 5729.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 7.608,49 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 3.289,49. It rests on sales money-in of R$ 1.757,08 a day (14-day average less 10%), no owner draw on Monday 14/12 (Owner: Troy) and gas plus internet still to be paid. Room is up from R$ 913,68 yesterday: Sunday 13/12 brought R$ 4.414,74 in, and Manager: Lucas pay (R$ 1.080,00) is already out of the balance.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 7.608,49 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 3.289,49. Depende de entradas de vendas de R$ 1.757,08 por dia (média de 14 dias menos 10%), de nenhuma retirada na segunda 14/12 (Owner: Troy) e de gás e internet ainda por pagar. A folga subiu de R$ 913,68 ontem: o domingo 13/12 trouxe R$ 4.414,74 de entradas, e o pagamento do Gerente: Lucas (R$ 1.080,00) já saiu do saldo."
+          "en": "Projected cash Wednesday 16/12 morning R$ 7.737,35 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 3.418,35. Up from R$ 3.289,49 yesterday: Monday closed R$ 117,27 above projection because the assumed gas (R$ 216,00, still in the forecast) was not paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 7.737,35 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 3.418,35. Acima dos R$ 3.289,49 de ontem: a segunda fechou R$ 117,27 acima da projeção porque o gás assumido (R$ 216,00, ainda na previsão) não foi pago."
         }
       },
       "debtPendingConfirmation": {
@@ -237,66 +184,137 @@
     },
     {
       "id": "vila",
-      "date": "2026-12-14",
-      "asOf": "2026-12-14T06:50:00-03:00",
-      "bankBalance": 2298.22,
+      "date": "2026-12-15",
+      "asOf": "2026-12-15T11:12:00-03:00",
+      "bankBalance": 1636.03,
       "reserva": null,
-      "sales7d": 5600.6,
+      "sales7d": 5917.59,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-13",
-      "yesterdayIn": 1778.4,
+      "yesterdayDate": "2026-12-14",
+      "yesterdayIn": 742.13,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 279.99,
-      "yesterdayNet": 1498.41,
+      "yesterdayOut": 1710.0,
+      "yesterdayNet": -967.87,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Platform fee: iFood / Tuna",
-            "pt": "Taxa de plataforma: iFood / Tuna"
+            "en": "Manager: Thiago",
+            "pt": "Gerente: Thiago"
           },
-          "amount": 279.99
+          "amount": 975.0
+        },
+        {
+          "label": {
+            "en": "Supplies buyer: Adan (supplier)",
+            "pt": "Comprador de insumos: Adan (fornecedor)"
+          },
+          "amount": 349.0
+        },
+        {
+          "label": {
+            "en": "Staff: Artur",
+            "pt": "Equipe: Artur"
+          },
+          "amount": 160.0
+        },
+        {
+          "label": {
+            "en": "Staff: Gustavo",
+            "pt": "Equipe: Gustavo"
+          },
+          "amount": 126.0
+        },
+        {
+          "label": {
+            "en": "Unmapped payee: Jailton (role unknown)",
+            "pt": "Beneficiário sem mapeamento: Jailton (papel desconhecido)"
+          },
+          "amount": 71.99
+        },
+        {
+          "label": {
+            "en": "Staff: Adiel",
+            "pt": "Equipe: Adiel"
+          },
+          "amount": 28.01
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-13T08:30:00-03:00",
-        "until": "2026-12-14T06:50:00-03:00",
+        "since": "2026-12-14T07:17:00-03:00",
+        "until": "2026-12-15T11:12:00-03:00",
         "cutoffNote": {
-          "en": "Cutoff is the 13/12 pull time (13/12 08:30). Times are Belém time as stamped in the Stone CSV (verified against Manager: Lucas receipt times).",
-          "pt": "O corte é o horário da coleta de 13/12 (13/12 08h30). Horários em Belém como no CSV da Stone (conferidos com os horários dos comprovantes do Gerente: Lucas)."
+          "en": "After the last row of the 14/12 pull. Times are Belém time as stamped in the Stone CSV.",
+          "pt": "Depois da última linha da coleta de 14/12. Horários em Belém como no CSV da Stone."
         },
-        "openingBalance": 1774.81,
-        "closingBalance": 2298.22,
-        "moneyIn": 1778.4,
-        "salesIn": 1778.4,
+        "openingBalance": 2298.22,
+        "closingBalance": 1636.03,
+        "moneyIn": 742.13,
+        "salesIn": 742.13,
         "nonSalesIn": 0.0,
-        "moneyInCount": 24,
-        "moneyOut": 1254.99,
-        "outflowCount": 2,
+        "moneyInCount": 8,
+        "moneyOut": 1404.32,
+        "outflowCount": 6,
         "outflows": [
           {
-            "date": "2026-12-13",
-            "time": "18:29",
+            "date": "2026-12-14",
+            "time": "08:41",
             "label": {
-              "en": "Platform fee: iFood / Tuna",
-              "pt": "Taxa de plataforma: iFood / Tuna"
+              "en": "Staff: Gustavo",
+              "pt": "Equipe: Gustavo"
             },
-            "amount": 279.99
+            "amount": 126.0
           },
           {
             "date": "2026-12-14",
-            "time": "00:10",
+            "time": "18:27",
             "label": {
-              "en": "Manager: Thiago",
-              "pt": "Gerente: Thiago"
+              "en": "Staff: Artur",
+              "pt": "Equipe: Artur"
             },
-            "amount": 975.0
+            "amount": 160.0
+          },
+          {
+            "date": "2026-12-14",
+            "time": "21:02",
+            "label": {
+              "en": "Staff: Adiel",
+              "pt": "Equipe: Adiel"
+            },
+            "amount": 28.01
+          },
+          {
+            "date": "2026-12-14",
+            "time": "21:47",
+            "label": {
+              "en": "Unmapped payee: Jailton (role unknown)",
+              "pt": "Beneficiário sem mapeamento: Jailton (papel desconhecido)"
+            },
+            "amount": 71.99
+          },
+          {
+            "date": "2026-12-14",
+            "time": "22:43",
+            "label": {
+              "en": "Supplies buyer: Adan (supplier)",
+              "pt": "Comprador de insumos: Adan (fornecedor)"
+            },
+            "amount": 349.0
+          },
+          {
+            "date": "2026-12-15",
+            "time": "00:03",
+            "label": {
+              "en": "Energy: Equatorial",
+              "pt": "Energia: Equatorial"
+            },
+            "amount": 669.32
           }
         ],
-        "net": 523.41,
+        "net": -662.19,
         "note": {
-          "en": "Balance rose R$ 523,41 since the last pull: sales in R$ 1.778,40 (24 receipts), out R$ 1.254,99: Platform fee: iFood / Tuna R$ 279,99 (13/12 18:29); Manager: Thiago R$ 975,00 (14/12 00:10). The platform fee is now paid (two days late). Manager: Thiago R$ 975,00 is his normal weekly pay (same amount on 07/12 00:47). Energy (R$ 669,00) is still not paid; no gas, internet, owner or Boutique payment.",
-          "pt": "O saldo subiu R$ 523,41 desde a última coleta: vendas R$ 1.778,40 (24 recebimentos), saídas R$ 1.254,99: Taxa de plataforma: iFood / Tuna R$ 279,99 (13/12 18h29); Gerente: Thiago R$ 975,00 (14/12 00h10). A taxa de plataforma agora está paga (dois dias de atraso). Gerente: Thiago R$ 975,00 é o pagamento semanal normal dele (mesmo valor em 07/12 00h47). A energia (R$ 669,00) ainda não foi paga; nenhum pagamento de gás, internet, retirada ou Boutique."
+          "en": "Balance -R$ 662,19 since the 14/12 pull: sales in R$ 742,13 (8 receipts), out R$ 1.404,32. Energy paid R$ 669,32 at 15/12 00:03; two R$ 527,26 attempts were returned (net R$ 0,00, excluded).",
+          "pt": "Saldo -R$ 662,19 desde a coleta de 14/12: vendas R$ 742,13 (8 recebimentos), saídas R$ 1.404,32. Energia paga R$ 669,32 em 15/12 00h03; duas tentativas de R$ 527,26 voltaram (líquido R$ 0,00, excluídas)."
         }
       },
       "lastWednesday": {
@@ -310,14 +328,14 @@
       "thisWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 800.25,
-        "recommendedDebtPix": 800.0,
+        "maxSafeDebtPayment": 375.99,
+        "recommendedDebtPix": 370.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 1427.0,
+        "recommendedTotalPix": 997.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 2.427,25 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 800,25. It rests on sales money-in of R$ 920,25 a day (14-day average less 10%), the R$ 669,00 energy bill (still unpaid), internet and the weekly R$ 216,00 gas still to be paid. Room is up from R$ 0,00 yesterday: Sunday 13/12 brought R$ 1.778,40 in, the platform fee (R$ 279,99) is paid and Manager: Thiago pay (R$ 975,00) is already out of the balance.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.427,25 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 800,25. Depende de entradas de vendas de R$ 920,25 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 (ainda não paga), da internet e do gás semanal de R$ 216,00 ainda por pagar. A folga subiu de R$ 0,00 ontem: o domingo 13/12 trouxe R$ 1.778,40 de entradas, a taxa de plataforma (R$ 279,99) está paga e o pagamento do Gerente: Thiago (R$ 975,00) já saiu do saldo."
+          "en": "Projected cash Wednesday 16/12 morning R$ 2.002,99 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 375,99. Down from R$ 800,25 yesterday: Monday money in R$ 742,13 (R$ 920,25 a day assumed) and R$ 735,00 of Monday payments; energy is paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.002,99 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 375,99. Abaixo dos R$ 800,25 de ontem: entradas de segunda R$ 742,13 (R$ 920,25 por dia assumidos) e R$ 735,00 de pagamentos na segunda; a energia está paga."
         }
       },
       "debtRemaining": 3515.0,
@@ -328,14 +346,14 @@
       "nextWednesday": {
         "date": "2026-12-16",
         "projected": true,
-        "maxSafeDebtPayment": 800.25,
-        "recommendedDebtPix": 800.0,
+        "maxSafeDebtPayment": 375.99,
+        "recommendedDebtPix": 370.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 1427.0,
+        "recommendedTotalPix": 997.0,
         "bindingConstraint": {
           "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 2.427,25 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 800,25. It rests on sales money-in of R$ 920,25 a day (14-day average less 10%), the R$ 669,00 energy bill (still unpaid), internet and the weekly R$ 216,00 gas still to be paid. Room is up from R$ 0,00 yesterday: Sunday 13/12 brought R$ 1.778,40 in, the platform fee (R$ 279,99) is paid and Manager: Thiago pay (R$ 975,00) is already out of the balance.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.427,25 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 800,25. Depende de entradas de vendas de R$ 920,25 por dia (média de 14 dias menos 10%), da conta de energia de R$ 669,00 (ainda não paga), da internet e do gás semanal de R$ 216,00 ainda por pagar. A folga subiu de R$ 0,00 ontem: o domingo 13/12 trouxe R$ 1.778,40 de entradas, a taxa de plataforma (R$ 279,99) está paga e o pagamento do Gerente: Thiago (R$ 975,00) já saiu do saldo."
+          "en": "Projected cash Wednesday 16/12 morning R$ 2.002,99 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 375,99. Down from R$ 800,25 yesterday: Monday money in R$ 742,13 (R$ 920,25 a day assumed) and R$ 735,00 of Monday payments; energy is paid.",
+          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.002,99 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 375,99. Abaixo dos R$ 800,25 de ontem: entradas de segunda R$ 742,13 (R$ 920,25 por dia assumidos) e R$ 735,00 de pagamentos na segunda; a energia está paga."
         }
       },
       "reservaLastKnown": 2043.97,
