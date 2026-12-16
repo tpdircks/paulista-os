@@ -776,7 +776,7 @@
       <div class="kpis sm">
         ${kpi(t("morning_bank"), bank == null ? esc(t("dp_na")) : dpMoney(bank))}
         ${kpi(t("dp_reserva"), reservaTxt, reservaSub)}
-        ${kpi(t("morning_sales7"), sales == null ? esc(t("dp_na")) : dpMoney(sales))}
+        ${kpi(t("morning_sales7"), sales == null ? esc(t("dp_na")) : dpMoney(sales), dpNum(row.moneyIn7dChange) == null ? "" : esc((row.moneyIn7dChange > 0 ? "+" : "") + dpPct(row.moneyIn7dChange)))}
         ${dpNum(row.receivables18m) == null ? "" : kpi(t("morning_recv"), dpMoney(row.receivables18m))}
         ${kpi(inLabel, yIn == null ? esc(t("dp_na")) : dpMoney(yIn), esc(inSub))}
         ${kpi(t("morning_out"), yOut == null ? esc(t("dp_na")) : dpMoney(yOut), esc(when))}
@@ -787,7 +787,7 @@
         ${wedTotal != null ? kpi(wedLabel, dpMoney(wedTotal), esc(wedSplit)) : kpi(record != null ? t("dp_approved") : t("morning_extra"), suggested == null ? esc(t("dp_na")) : dpMoney(suggested), esc(record != null ? fill(t(store && store.restockBasis === "cap" ? "dp_approved_cap" : "dp_approved_restock"), { date: projected.payDate ? fmtStartLong(projected.payDate) : "", restock: dpMoney(dpRestockAmt(store)) }) : (projected.payDate ? fmtStartLong(projected.payDate) : "")))}
       </div>
       <p class="hint">${esc(t("morning_room"))}</p>
-      ${pending ? `<p class="hint">${esc(pending)}</p>` : ""}${floorLine}${sinceLine}
+      ${pending ? `<p class="hint">${esc(pending)}</p>` : ""}${floorLine}${wed && dpPublic(wed.restockStatus) ? `<p class="hint">${esc(dpPublic(wed.restockStatus))}</p>` : ""}${wed && dpPublic(wed.bindingConstraint) ? `<p class="hint">${esc(dpPublic(wed.bindingConstraint))}</p>` : ""}${sinceLine}
       ${wedTotal != null ? "" : (record != null && modelExtra != null && Math.abs(record - modelExtra) > 0.009 ? `<p class="hint">${esc(fill(t("dp_model_note"), { extra: dpMoney(modelExtra) }))}</p>` : "")}
       ${wedTotal != null || !dpWhyText(projected) ? "" : `<p class="hint">${esc(dpWhyText(projected))}</p>`}
       ${outs ? `<h3>${esc(t("morning_outflows"))}</h3><ul class="mouts">${outs}</ul>` : ""}
@@ -915,15 +915,15 @@
     const cap = dpNum(pay.weeklyCapacity4WeekAverage);
     const sensMap = pay.sensitivityByDebt && typeof pay.sensitivityByDebt === "object" ? pay.sensitivityByDebt : null;
     const sens = sensMap ? Object.keys(sensMap).map((k) => dpMoney(Number(k)) + ": " + (dpValid(sensMap[k]) ? fmtStart(sensMap[k]) : t("dp_not_reachable"))).join("; ") : "";
-    const low = pay.conservative && typeof pay.conservative === "object" ? pay.conservative : {};
-    const lowDate = dpValid(low.payoffDate) ? fmtStart(low.payoffDate) : t("dp_not_reachable");
-    const lowLabel = dpPublic(low.basis) || "Sales 10% lower";
+    const low = pay.conservative && typeof pay.conservative === "object" ? pay.conservative : null;
+    const lowDate = low ? (dpValid(low.payoffDate) ? fmtStart(low.payoffDate) : t("dp_not_reachable")) : "";
+    const lowLabel = low ? (dpPublic(low.basis) || "Sales 10% lower") : "";
     const zero = pay.ifOwnerDrawsStayZero && typeof pay.ifOwnerDrawsStayZero === "object" ? pay.ifOwnerDrawsStayZero : null;
     const zeroNote = zero ? dpPublic(zero.note) : "";
     const zeroDate = zero && dpValid(zero.payoffDate) ? fmtStart(zero.payoffDate) : "";
     return `<p class="hint"><b>${esc(t("dp_payoff_proj"))}</b> ${esc(date)}${weeks ? " · " + esc(weeks) : ""}${cap == null ? "" : " · " + esc(dpMoney(cap))}</p>` +
       (sens ? `<p class="hint">${esc(t("dp_sensitivity"))}: ${esc(sens)}</p>` : "") +
-      `<p class="hint">${esc(lowLabel)}: ${esc(lowDate)}</p>` +
+      (low ? `<p class="hint">${esc(lowLabel)}: ${esc(lowDate)}</p>` : "") +
       (zero && (zeroNote || zeroDate) ? `<p class="hint">${esc(zeroNote)}${zeroDate ? " " + esc(zeroDate) : ""}</p>` : "");
   }
   function dpAltLine(w) {
@@ -981,7 +981,7 @@
     const lines = dpLines(w.breakdown);
     const check = dpLines(w.wednesdayMorningCheck && w.wednesdayMorningCheck.lines);
     const checkNote = dpPublic(w.wednesdayMorningCheck && w.wednesdayMorningCheck.note);
-    const recNote = dpPublic(w.recommendedNote);
+    const recNote = dpPublic(w.recommendedNote) || dpPublic(w.restockStatus);
     return `<h3>${esc(title)}</h3><div class="kpis sm">${kpi(wedLabel, total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_est"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}${recNote ? `<p class="hint">${esc(recNote)}</p>` : ""}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${dpAltLine(w)}${dpChecks(w)}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3>${checkNote ? `<p class="hint">${esc(checkNote)}</p>` : ""}<ul class="mouts">${check}</ul>` : ""}${dpPayoffText(w.payoff)}${dpOwnerBlock(store)}${dpPlan(w.payoff && w.payoff.plan)}`;
   }
   function dpFloorBits(store) {
