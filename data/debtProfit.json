@@ -52,26 +52,40 @@
               "pt": "A Stone confirma R$ 2.319,00 para o Fornecedor: Boutique dos Frios habitual em 09/12. O Gerente: Lucas informou recebido R$ 1.869,00 (então R$ 450,00 da dívida antiga) e dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 a menos; pendente de confirmação do Gerente: Lucas, então fica R$ 19.280,00."
             },
             "reportedDebtPortion": 450.0
+          },
+          {
+            "date": "2026-12-16",
+            "amount": 2655.0,
+            "pixAmount": 4789.0,
+            "receivedReported": 2134.0,
+            "splitKnown": true,
+            "estimated": false,
+            "stoneVerified": false,
+            "source": "Receipt from Manager: Lucas, Stone extrato check pending 17/12",
+            "note": {
+              "en": "Receipt from Manager: Lucas, 16/12 16:29. Pix R$ 4.789,00 = order R$ 2.134,00 (mozzarella 49.7 kg x R$ 36,00 = R$ 1.789,00; presunto 6 kg x R$ 25,00 = R$ 150,00; peru 3 kg x R$ 65,00 = R$ 195,00) + R$ 2.655,00 on the old debt. Owner: Troy had approved the order plus R$ 3.000,00. Manager: Lucas included presunto and peru in the order, so the debt part ended at R$ 2.655,00. Debt now R$ 16.625,00 (Owner: Troy). Manager: Lucas's list says R$ 16.598,00, the same R$ 27 gap, not adopted. Stone extrato check is pending on 17/12.",
+              "pt": "Recibo do Gerente: Lucas, 16/12 16h29. Pix R$ 4.789,00 = pedido R$ 2.134,00 (mussarela 49,7 kg x R$ 36,00 = R$ 1.789,00; presunto 6 kg x R$ 25,00 = R$ 150,00; peru 3 kg x R$ 65,00 = R$ 195,00) + R$ 2.655,00 da dívida antiga. O Owner: Troy tinha aprovado o pedido mais R$ 3.000,00. O Gerente: Lucas incluiu presunto e peru no pedido, então a parte da dívida ficou em R$ 2.655,00. Dívida atual R$ 16.625,00 (Owner: Troy). A lista do Gerente: Lucas diz R$ 16.598,00, a mesma diferença de R$ 27, não adotada. Conferência do extrato da Stone fica para 17/12."
+            }
           }
         ],
         "confirmedLabel": {
-          "en": "Manager: Lucas, 09/12 evening",
-          "pt": "Gerente: Lucas, noite de 09/12"
+          "en": "Owner: Troy, afternoon 16/12",
+          "pt": "Owner: Troy, tarde de 16/12"
         },
-        "currentDebtEstimate": 19280.0,
+        "currentDebtEstimate": 16625.0,
         "currentDebtRange": [
-          19253.0,
-          19280.0
+          16598.0,
+          16625.0
         ],
-        "osShownNow": 19280.0,
+        "osShownNow": 16625.0,
         "updatedOn": "2026-12-16",
         "estimateBasis": {
-          "en": "Manager: Lucas, 09/12 evening: debt before R$ 19.703,00, received R$ 1.869,00, paid R$ 2.319,00, debt now R$ 19.280,00. Owner: Troy arithmetic gives R$ 19.253,00 (R$ 27 lower); Lucas has not confirmed it, so R$ 19.280,00 is kept and R$ 19.253,00 is the low end. No Boutique payment since 09/12.",
-          "pt": "Gerente: Lucas, noite de 09/12: dívida antes R$ 19.703,00, recebido R$ 1.869,00, pago R$ 2.319,00, dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (R$ 27 a menos); o Lucas não confirmou, então fica R$ 19.280,00 e R$ 19.253,00 é a ponta baixa. Nenhum pagamento à Boutique desde 09/12."
+          "en": "Owner: Troy, afternoon 16/12: debt R$ 16.625,00 after the receipt Pix R$ 4.789,00 (order R$ 2.134,00 + debt R$ 2.655,00). Manager: Lucas's list says R$ 16.598,00, R$ 27 lower, the same gap as before. Not adopted. Stone extrato check pending 17/12.",
+          "pt": "Owner: Troy, tarde de 16/12: dívida R$ 16.625,00 depois do Pix do recibo R$ 4.789,00 (pedido R$ 2.134,00 + dívida R$ 2.655,00). A lista do Gerente: Lucas diz R$ 16.598,00, R$ 27 a menos, a mesma diferença de antes. Não adotada. Conferência do extrato da Stone pendente em 17/12."
         },
         "note": {
-          "en": "Stone confirms R$ 2.319,00 to the usual Supplier: Boutique dos Frios on 09/12. Manager: Lucas reported received R$ 1.869,00 (so R$ 450,00 on the old debt) and debt now R$ 19.280,00. Owner: Troy math is R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 lower; pending Manager: Lucas confirmation, so R$ 19.280,00 stays.",
-          "pt": "A Stone confirma R$ 2.319,00 para o Fornecedor: Boutique dos Frios habitual em 09/12. O Gerente: Lucas informou recebido R$ 1.869,00 (então R$ 450,00 da dívida antiga) e dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 a menos; pendente de confirmação do Gerente: Lucas, então fica R$ 19.280,00."
+          "en": "Receipt from Manager: Lucas, 16/12 16:29. Pix R$ 4.789,00 = order R$ 2.134,00 (mozzarella 49.7 kg x R$ 36,00 = R$ 1.789,00; presunto 6 kg x R$ 25,00 = R$ 150,00; peru 3 kg x R$ 65,00 = R$ 195,00) + R$ 2.655,00 on the old debt. Owner: Troy had approved the order plus R$ 3.000,00. Manager: Lucas included presunto and peru in the order, so the debt part ended at R$ 2.655,00. Debt now R$ 16.625,00 (Owner: Troy). Manager: Lucas's list says R$ 16.598,00, the same R$ 27 gap, not adopted. Stone extrato check is pending on 17/12.",
+          "pt": "Recibo do Gerente: Lucas, 16/12 16h29. Pix R$ 4.789,00 = pedido R$ 2.134,00 (mussarela 49,7 kg x R$ 36,00 = R$ 1.789,00; presunto 6 kg x R$ 25,00 = R$ 150,00; peru 3 kg x R$ 65,00 = R$ 195,00) + R$ 2.655,00 da dívida antiga. O Owner: Troy tinha aprovado o pedido mais R$ 3.000,00. O Gerente: Lucas incluiu presunto e peru no pedido, então a parte da dívida ficou em R$ 2.655,00. Dívida atual R$ 16.625,00 (Owner: Troy). A lista do Gerente: Lucas diz R$ 16.598,00, a mesma diferença de R$ 27, não adotada. Conferência do extrato da Stone fica para 17/12."
         },
         "paymentsUpdate": [
           {
@@ -86,13 +100,26 @@
               "en": "Stone confirms R$ 2.319,00 to the usual Supplier: Boutique dos Frios on 09/12. Manager: Lucas reported received R$ 1.869,00 (so R$ 450,00 on the old debt) and debt now R$ 19.280,00. Owner: Troy math is R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 lower; pending Manager: Lucas confirmation, so R$ 19.280,00 stays.",
               "pt": "A Stone confirma R$ 2.319,00 para o Fornecedor: Boutique dos Frios habitual em 09/12. O Gerente: Lucas informou recebido R$ 1.869,00 (então R$ 450,00 da dívida antiga) e dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 a menos; pendente de confirmação do Gerente: Lucas, então fica R$ 19.280,00."
             }
+          },
+          {
+            "date": "2026-12-16",
+            "amount": 2655.0,
+            "pixAmount": 4789.0,
+            "receivedReported": 2134.0,
+            "splitKnown": true,
+            "estimated": false,
+            "stoneVerified": false,
+            "note": {
+              "en": "Receipt from Manager: Lucas, 16/12 16:29. Pix R$ 4.789,00 = order R$ 2.134,00 (mozzarella 49.7 kg x R$ 36,00 = R$ 1.789,00; presunto 6 kg x R$ 25,00 = R$ 150,00; peru 3 kg x R$ 65,00 = R$ 195,00) + R$ 2.655,00 on the old debt. Owner: Troy had approved the order plus R$ 3.000,00. Manager: Lucas included presunto and peru in the order, so the debt part ended at R$ 2.655,00. Debt now R$ 16.625,00 (Owner: Troy). Manager: Lucas's list says R$ 16.598,00, the same R$ 27 gap, not adopted. Stone extrato check is pending on 17/12.",
+              "pt": "Recibo do Gerente: Lucas, 16/12 16h29. Pix R$ 4.789,00 = pedido R$ 2.134,00 (mussarela 49,7 kg x R$ 36,00 = R$ 1.789,00; presunto 6 kg x R$ 25,00 = R$ 150,00; peru 3 kg x R$ 65,00 = R$ 195,00) + R$ 2.655,00 da dívida antiga. O Owner: Troy tinha aprovado o pedido mais R$ 3.000,00. O Gerente: Lucas incluiu presunto e peru no pedido, então a parte da dívida ficou em R$ 2.655,00. Dívida atual R$ 16.625,00 (Owner: Troy). A lista do Gerente: Lucas diz R$ 16.598,00, a mesma diferença de R$ 27, não adotada. Conferência do extrato da Stone fica para 17/12."
+            }
           }
         ],
         "pendingConfirmation": {
-          "amount": 19253.0,
+          "amount": 16598.0,
           "note": {
-            "en": "R$ 19.253,00 is Owner: Troy arithmetic (R$ 27 lower). Not confirmed by Manager: Lucas; keep R$ 19.280,00 as the debt.",
-            "pt": "R$ 19.253,00 é a conta do Owner: Troy (R$ 27 a menos). Não confirmado pelo Gerente: Lucas; manter R$ 19.280,00 como a dívida."
+            "en": "R$ 16.598,00 is Manager: Lucas's list (R$ 27 lower). Not adopted. Keep R$ 16.625,00 as the debt.",
+            "pt": "R$ 16.598,00 é a lista do Gerente: Lucas (R$ 27 a menos). Não adotada. Manter R$ 16.625,00 como a dívida."
           }
         }
       },
@@ -101,7 +128,12 @@
         "floorBefore10th": 3500,
         "weeklyExtraTarget": 2000,
         "payDay": "Wednesday",
-        "floorWindowDays": 7
+        "floorWindowDays": 7,
+        "floorFrom23Dec": 3500.0,
+        "floorFrom23DecNote": {
+          "en": "From 23/12 the Barcarena floor is R$ 3.500,00.",
+          "pt": "A partir de 23/12 o piso da Barcarena é R$ 3.500,00."
+        }
       },
       "weeklyOrderSeparate": 2800,
       "plan": [
@@ -350,20 +382,20 @@
           "category": "debt",
           "cadence": "weekly",
           "dueWeekday": "Wednesday",
-          "expectedAmount": 5309.0,
+          "expectedAmount": 4789.0,
           "amountRange": [
             1300,
             5000
           ],
-          "lastPaidDate": "2026-12-09",
-          "lastPaidAmount": 2319.0,
-          "status": "due-today",
+          "lastPaidDate": "2026-12-16",
+          "lastPaidAmount": 4789.0,
+          "status": "paid-this-week",
           "confidence": "high",
           "note": {
-            "en": "Wednesday Pix today. Recommended R$ 5.309,00 = R$ 2.319,00 restock (estimate) + R$ 2.990,00 debt. Waiting for the Boutique totals from Manager: Lucas.",
-            "pt": "Pix de quarta hoje. Recomendado R$ 5.309,00 = R$ 2.319,00 de reposição (estimativa) + R$ 2.990,00 da dívida. Aguardando os totais da Boutique do Gerente: Lucas."
+            "en": "Paid 16/12 16:29 per receipt from Manager: Lucas: Pix R$ 4.789,00 = order R$ 2.134,00 + debt R$ 2.655,00. Stone extrato check pending 17/12. Next Wednesday 23/12.",
+            "pt": "Pago em 16/12 16h29 segundo recibo do Gerente: Lucas: Pix R$ 4.789,00 = pedido R$ 2.134,00 + dívida R$ 2.655,00. Conferência do extrato da Stone pendente em 17/12. Próxima quarta 23/12."
           },
-          "nextExpectedDate": "2026-12-16"
+          "nextExpectedDate": "2026-12-23"
         },
         {
           "id": "bar-rent-1",
@@ -1093,6 +1125,38 @@
             "en": "Bills 16/12 to 22/12: internet about R$ 104,53, gas about R$ 216,00, rent part 2 R$ 700,00 (21/12), Manager: Lucas R$ 1.080,00 (21/12), owner draw R$ 1.500,00 (21/12) = R$ 3.600,53 plus about R$ 7.639,01 of weekly variable spend. After the recommended Pix only R$ 9,44 is above the floor, so these rely on sales (about R$ 1.724,90 a day expected). Lowest projected day end R$ 2.210,59 on 21/12.",
             "pt": "Contas de 16/12 a 22/12: internet cerca de R$ 104,53, gás cerca de R$ 216,00, aluguel parte 2 R$ 700,00 (21/12), Gerente: Lucas R$ 1.080,00 (21/12), retirada R$ 1.500,00 (21/12) = R$ 3.600,53 mais cerca de R$ 7.639,01 de gastos variáveis da semana. Depois do Pix recomendado só R$ 9,44 fica acima do piso, então dependem das vendas (cerca de R$ 1.724,90 por dia esperados). Menor saldo projetado de fim de dia R$ 2.210,59 em 21/12."
           }
+        },
+        {
+          "date": "2026-12-16",
+          "severity": "warn",
+          "text": {
+            "en": "Boutique Pix sent 16/12 16:29 per receipt from Manager: Lucas: R$ 4.789,00 = order R$ 2.134,00 + debt R$ 2.655,00. Debt now R$ 16.625,00 (Owner: Troy). Manager: Lucas's list says R$ 16.598,00 and is not adopted. Stone extrato check pending 17/12.",
+            "pt": "Pix da Boutique enviado em 16/12 16h29 segundo recibo do Gerente: Lucas: R$ 4.789,00 = pedido R$ 2.134,00 + dívida R$ 2.655,00. Dívida atual R$ 16.625,00 (Owner: Troy). A lista do Gerente: Lucas diz R$ 16.598,00 e não foi adotada. Conferência do extrato da Stone pendente em 17/12."
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "severity": "info",
+          "text": {
+            "en": "Hours, Owner: Troy 16/12: Barcarena closed 24/12 and 31/12. Open 25/12 and 01/01, 18:00 to 23:00, with a smaller crew. Manager: Lucas will tell the staff and post the hours.",
+            "pt": "Horário, Owner: Troy 16/12: Barcarena fechada em 24/12 e 31/12. Aberta em 25/12 e 01/01, 18h às 23h, com equipe menor. O Gerente: Lucas avisa a equipe e publica o horário."
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "severity": "info",
+          "text": {
+            "en": "Pest control: Caripy annual contract, R$ 250,00 per quarter. Owner: Troy approved signing after the dates are corrected (draft 13/10/2026 to 12/10/2027) and asked if rodent control can be included and at what price. Waiting on Manager: Lucas.",
+            "pt": "Dedetização: contrato anual da Caripy, R$ 250,00 por trimestre. O Owner: Troy aprovou assinar depois de corrigir as datas (rascunho 13/10/2026 a 12/10/2027) e perguntou se a desratização entra e por qual preço. Aguardando o Gerente: Lucas."
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "severity": "info",
+          "text": {
+            "en": "Kitchen restock list from Staff: Felipe (Barcarena kitchen), 16/12: olives, cream cheese, chocolate, sprinkles (granulado). No prices yet.",
+            "pt": "Lista de reposição da cozinha da Equipe: Felipe (cozinha da Barcarena), 16/12: azeitona, cream cheese, chocolate, granulado. Ainda sem preços."
+          }
         }
       ],
       "restockBasis": "median",
@@ -1116,9 +1180,9 @@
           ],
           "thisWeek": {
             "date": "2026-12-16",
-            "debtExtra": 2990.0,
-            "restockAssumed": 2319.0,
-            "totalBoutiquePix": 5309.0,
+            "debtExtra": 2655.0,
+            "restockAssumed": 2134.0,
+            "totalBoutiquePix": 4789.0,
             "maxSafeExact": 2999.44,
             "projected": false
           },
@@ -1613,9 +1677,9 @@
         ],
         "maxSafeDebtPayment": 2999.44,
         "weekToNextWednesdayResult": 3834.22,
-        "recommendedDebtPix": 2990.0,
-        "restockPix": 2319.0,
-        "recommendedTotalPix": 5309.0,
+        "recommendedDebtPix": 2655.0,
+        "restockPix": 2134.0,
+        "recommendedTotalPix": 4789.0,
         "maxTotalPix": 5318.44,
         "bindingConstraint": {
           "id": "wednesdayMorningCash",
@@ -1920,8 +1984,8 @@
           ]
         },
         "restockStatus": {
-          "en": "Estimated until Manager: Lucas sends the Boutique totals",
-          "pt": "Estimativa até o Gerente: Lucas enviar os totais da Boutique"
+          "en": "Paid per receipt from Manager: Lucas. Stone extrato check pending 17/12.",
+          "pt": "Pago segundo recibo do Gerente: Lucas. Conferência do extrato da Stone pendente em 17/12."
         },
         "rule": {
           "en": "Max safe paydown each Wednesday (approved by Owner: Troy, 08/12)",
@@ -1964,23 +2028,23 @@
             5000.0
           ],
           "paymentsSeen": 14,
-          "lastPaidDate": "2026-12-09",
-          "lastPaidAmount": 2319.0,
-          "nextExpectedDate": "2026-12-16",
+          "lastPaidDate": "2026-12-16",
+          "lastPaidAmount": 4789.0,
+          "nextExpectedDate": "2026-12-23",
           "nextExpectedNote": {
             "en": "Next Wednesday 16/12.",
             "pt": "Próxima quarta 16/12."
           },
-          "status": "due-today",
+          "status": "paid-this-week",
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Wednesday Pix today. Recommended R$ 5.309,00 = R$ 2.319,00 restock (estimate) + R$ 2.990,00 debt. Waiting for the Boutique totals from Manager: Lucas.",
-            "pt": "Pix de quarta hoje. Recomendado R$ 5.309,00 = R$ 2.319,00 de reposição (estimativa) + R$ 2.990,00 da dívida. Aguardando os totais da Boutique do Gerente: Lucas."
+            "en": "Paid 16/12 16:29 per receipt from Manager: Lucas: Pix R$ 4.789,00 = order R$ 2.134,00 + debt R$ 2.655,00. Stone extrato check pending 17/12. Next Wednesday 23/12.",
+            "pt": "Pago em 16/12 16h29 segundo recibo do Gerente: Lucas: Pix R$ 4.789,00 = pedido R$ 2.134,00 + dívida R$ 2.655,00. Conferência do extrato da Stone pendente em 17/12. Próxima quarta 23/12."
           },
           "last28DaysTotal": 12338.0,
           "avgPerWeek28Days": 3084.5,
-          "expectedAmount": 5309.0
+          "expectedAmount": 4789.0
         },
         {
           "id": "bar-rent-1",
@@ -2642,8 +2706,8 @@
         {
           "id": "bar-pest",
           "label": {
-            "en": "Pest control: Caripy (one-off so far)",
-            "pt": "Dedetização: Caripy (único até agora)"
+            "en": "Pest control: Caripy (annual contract, not signed)",
+            "pt": "Dedetização: Caripy (contrato anual, não assinado)"
           },
           "category": "service",
           "cadence": {
@@ -2660,15 +2724,15 @@
           "lastPaidAmount": 250.0,
           "nextExpectedDate": null,
           "nextExpectedNote": {
-            "en": "Unknown. Possibly periodic.",
-            "pt": "Desconhecido. Talvez periódico."
+            "en": "Waiting on Manager: Lucas for corrected dates.",
+            "pt": "Aguardando o Gerente: Lucas corrigir as datas."
           },
-          "status": "one-off",
+          "status": "waiting",
           "confidence": "low",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Pest control R$ 250,00 on 13/10.",
-            "pt": "Dedetização R$ 250,00 em 13/10."
+            "en": "Annual contract quoted: R$ 250,00 per quarter (R$ 300,00 per visit without a contract). Redo within 48 hours if an inspection after 15 days still shows the problem. Cancellation penalty 10%. Owner: Troy approved signing once the dates are corrected (the draft says 13/10/2026 to 12/10/2027) and asked whether rodent control can be included and at what price. Waiting on Manager: Lucas. Not signed.",
+            "pt": "Contrato anual orçado: R$ 250,00 por trimestre (R$ 300,00 por visita sem contrato). Refazer em 48 horas se a inspeção depois de 15 dias ainda mostrar o problema. Multa de cancelamento 10%. O Owner: Troy aprovou assinar quando as datas forem corrigidas (o rascunho diz 13/10/2026 a 12/10/2027) e perguntou se a desratização pode entrar e por qual preço. Aguardando o Gerente: Lucas. Não assinado."
           },
           "last28DaysTotal": 0.0,
           "avgPerWeek28Days": 0.0,
@@ -2983,26 +3047,40 @@
               "en": "Stone confirms R$ 3.197,00 to Boutique dos Frios LTDA (second registration) on 09/12. Manager: Lucas reported received R$ 611,00, so R$ 2.586,00 went to the old debt: R$ 6.101,00 to R$ 3.515,00.",
               "pt": "A Stone confirma R$ 3.197,00 para Boutique dos Frios LTDA (segundo cadastro) em 09/12. O Gerente: Lucas informou recebido R$ 611,00, então R$ 2.586,00 abateram a dívida antiga: R$ 6.101,00 para R$ 3.515,00."
             }
+          },
+          {
+            "date": "2026-12-16",
+            "amount": 500.0,
+            "pixAmount": 1262.0,
+            "receivedReported": 762.0,
+            "splitKnown": true,
+            "estimated": false,
+            "stoneVerified": false,
+            "source": "Receipt from Manager: Lucas, Stone extrato check pending 17/12",
+            "note": {
+              "en": "Receipt from Manager: Lucas, 16/12 16:26. Pix R$ 1.262,00 = order R$ 762,00 (mozzarella 16.6 kg = R$ 597,00; presunto 4 kg = R$ 100,00; peru 1 kg = R$ 65,00) + R$ 500,00 on the old debt. Owner: Troy had approved R$ 1.097,00. Debt now R$ 3.015,00. Stone extrato check is pending on 17/12.",
+              "pt": "Recibo do Gerente: Lucas, 16/12 16h26. Pix R$ 1.262,00 = pedido R$ 762,00 (mussarela 16,6 kg = R$ 597,00; presunto 4 kg = R$ 100,00; peru 1 kg = R$ 65,00) + R$ 500,00 da dívida antiga. O Owner: Troy tinha aprovado R$ 1.097,00. Dívida atual R$ 3.015,00. Conferência do extrato da Stone fica para 17/12."
+            }
           }
         ],
         "confirmedLabel": {
-          "en": "Manager: Lucas, 09/12 evening",
-          "pt": "Gerente: Lucas, noite de 09/12"
+          "en": "Receipt from Manager: Lucas, afternoon 16/12",
+          "pt": "Recibo do Gerente: Lucas, tarde de 16/12"
         },
-        "currentDebtEstimate": 3515.0,
+        "currentDebtEstimate": 3015.0,
         "currentDebtRange": [
-          3515.0,
-          3515.0
+          3015.0,
+          3015.0
         ],
-        "osShownNow": 3515.0,
+        "osShownNow": 3015.0,
         "updatedOn": "2026-12-16",
         "estimateBasis": {
-          "en": "Manager: Lucas, 09/12 evening: debt before R$ 6.101,00, received R$ 611,00, paid R$ 3.197,00, debt now R$ 3.515,00. Owner: Troy math agrees. No Boutique payment since 09/12.",
-          "pt": "Gerente: Lucas, noite de 09/12: dívida antes R$ 6.101,00, recebido R$ 611,00, pago R$ 3.197,00, dívida atual R$ 3.515,00. A conta do Owner: Troy confere. Nenhum pagamento à Boutique desde 09/12."
+          "en": "Receipt from Manager: Lucas, afternoon 16/12: Pix R$ 1.262,00 (order R$ 762,00 + debt R$ 500,00). Debt now R$ 3.015,00. Stone extrato check pending 17/12.",
+          "pt": "Recibo do Gerente: Lucas, tarde de 16/12: Pix R$ 1.262,00 (pedido R$ 762,00 + dívida R$ 500,00). Dívida atual R$ 3.015,00. Conferência do extrato da Stone pendente em 17/12."
         },
         "note": {
-          "en": "Stone confirms R$ 3.197,00 to Boutique dos Frios LTDA (second registration) on 09/12. Manager: Lucas reported received R$ 611,00, so R$ 2.586,00 went to the old debt: R$ 6.101,00 to R$ 3.515,00.",
-          "pt": "A Stone confirma R$ 3.197,00 para Boutique dos Frios LTDA (segundo cadastro) em 09/12. O Gerente: Lucas informou recebido R$ 611,00, então R$ 2.586,00 abateram a dívida antiga: R$ 6.101,00 para R$ 3.515,00."
+          "en": "Receipt from Manager: Lucas, 16/12 16:26. Pix R$ 1.262,00 = order R$ 762,00 (mozzarella 16.6 kg = R$ 597,00; presunto 4 kg = R$ 100,00; peru 1 kg = R$ 65,00) + R$ 500,00 on the old debt. Owner: Troy had approved R$ 1.097,00. Debt now R$ 3.015,00. Stone extrato check is pending on 17/12.",
+          "pt": "Recibo do Gerente: Lucas, 16/12 16h26. Pix R$ 1.262,00 = pedido R$ 762,00 (mussarela 16,6 kg = R$ 597,00; presunto 4 kg = R$ 100,00; peru 1 kg = R$ 65,00) + R$ 500,00 da dívida antiga. O Owner: Troy tinha aprovado R$ 1.097,00. Dívida atual R$ 3.015,00. Conferência do extrato da Stone fica para 17/12."
         },
         "paymentsUpdate": [
           {
@@ -3017,6 +3095,19 @@
               "en": "Stone confirms R$ 3.197,00 to Boutique dos Frios LTDA (second registration) on 09/12. Manager: Lucas reported received R$ 611,00, so R$ 2.586,00 went to the old debt: R$ 6.101,00 to R$ 3.515,00.",
               "pt": "A Stone confirma R$ 3.197,00 para Boutique dos Frios LTDA (segundo cadastro) em 09/12. O Gerente: Lucas informou recebido R$ 611,00, então R$ 2.586,00 abateram a dívida antiga: R$ 6.101,00 para R$ 3.515,00."
             }
+          },
+          {
+            "date": "2026-12-16",
+            "amount": 500.0,
+            "pixAmount": 1262.0,
+            "receivedReported": 762.0,
+            "splitKnown": true,
+            "estimated": false,
+            "stoneVerified": false,
+            "note": {
+              "en": "Receipt from Manager: Lucas, 16/12 16:26. Pix R$ 1.262,00 = order R$ 762,00 (mozzarella 16.6 kg = R$ 597,00; presunto 4 kg = R$ 100,00; peru 1 kg = R$ 65,00) + R$ 500,00 on the old debt. Owner: Troy had approved R$ 1.097,00. Debt now R$ 3.015,00. Stone extrato check is pending on 17/12.",
+              "pt": "Recibo do Gerente: Lucas, 16/12 16h26. Pix R$ 1.262,00 = pedido R$ 762,00 (mussarela 16,6 kg = R$ 597,00; presunto 4 kg = R$ 100,00; peru 1 kg = R$ 65,00) + R$ 500,00 da dívida antiga. O Owner: Troy tinha aprovado R$ 1.097,00. Dívida atual R$ 3.015,00. Conferência do extrato da Stone fica para 17/12."
+            }
           }
         ]
       },
@@ -3025,7 +3116,12 @@
         "floorBefore10th": 1500,
         "weeklyExtraTarget": 500,
         "payDay": "Wednesday",
-        "floorWindowDays": 7
+        "floorWindowDays": 7,
+        "floorFrom23Dec": 1500.0,
+        "floorFrom23DecNote": {
+          "en": "From 23/12 the Vila floor is R$ 1.500,00.",
+          "pt": "A partir de 23/12 o piso da Vila é R$ 1.500,00."
+        }
       },
       "weeklyOrderSeparate": 700,
       "plan": [
@@ -3086,20 +3182,20 @@
           "category": "debt",
           "cadence": "weekly",
           "dueWeekday": "Thursday",
-          "expectedAmount": 1477.0,
+          "expectedAmount": 1262.0,
           "amountRange": [
             500,
             2000
           ],
-          "lastPaidDate": "2026-12-09",
-          "lastPaidAmount": 3197.0,
-          "status": "due-today",
+          "lastPaidDate": "2026-12-16",
+          "lastPaidAmount": 1262.0,
+          "status": "paid-this-week",
           "confidence": "high",
           "note": {
-            "en": "Wednesday Pix today. Recommended R$ 1.477,00 = R$ 627,00 restock (estimate) + R$ 850,00 debt (max safe R$ 859,12). Owner: Troy told Manager: Lucas restock + R$ 500,00, which also fits.",
-            "pt": "Pix de quarta hoje. Recomendado R$ 1.477,00 = R$ 627,00 de reposição (estimativa) + R$ 850,00 da dívida (máximo seguro R$ 859,12). O Owner: Troy disse ao Gerente: Lucas reposição + R$ 500,00, que também cabe."
+            "en": "Paid 16/12 16:26 per receipt from Manager: Lucas: Pix R$ 1.262,00 = order R$ 762,00 + debt R$ 500,00. Stone extrato check pending 17/12. Next Wednesday 23/12.",
+            "pt": "Pago em 16/12 16h26 segundo recibo do Gerente: Lucas: Pix R$ 1.262,00 = pedido R$ 762,00 + dívida R$ 500,00. Conferência do extrato da Stone pendente em 17/12. Próxima quarta 23/12."
           },
-          "nextExpectedDate": "2026-12-16"
+          "nextExpectedDate": "2026-12-23"
         },
         {
           "id": "vila-rent-1",
@@ -3215,8 +3311,8 @@
           "status": "ok",
           "confidence": "low",
           "note": {
-            "en": "Weekly pay R$ 975,00 paid 14/12 00:10 (Sunday night), same amount as 07/12 00:47; normal for him. Next about 21/12.",
-            "pt": "Pagamento semanal R$ 975,00 feito em 14/12 00h10 (noite de domingo), mesmo valor de 07/12 00h47; normal para ele. Próximo por volta de 21/12."
+            "en": "Weekly pay R$ 975,00 paid 14/12 00:10. Next about 21/12. Owner: Troy authorized an advance of R$ 520,00 from Vila on 16/12. Manager: Lucas said he would send it. Not seen in Stone yet. Deduct it from Manager: Thiago's weekend pay.",
+            "pt": "Pagamento semanal R$ 975,00 feito em 14/12 00h10. Próximo por volta de 21/12. O Owner: Troy autorizou um adiantamento de R$ 520,00 da Vila em 16/12. O Gerente: Lucas disse que enviaria. Ainda não aparece na Stone. Descontar do pagamento de fim de semana do Gerente: Thiago."
           },
           "nextExpectedDate": "2026-12-21"
         },
@@ -3457,16 +3553,16 @@
             108,
             216
           ],
-          "lastPaidDate": "2026-12-08",
+          "lastPaidDate": "2026-12-16",
           "lastPaidAmount": 216.0,
-          "status": "due-soon",
+          "status": "ok",
           "confidence": "high",
           "note": {
-            "en": "Weekly, last 08/12 (8 days ago). Manager: Lucas says Vila keeps 4 cylinders and orders 2 when Manager: Thiago needs them.",
-            "pt": "Semanal, último 08/12 (há 8 dias). O Gerente: Lucas diz que a Vila tem 4 botijões e pede 2 quando o Gerente: Thiago precisa."
+            "en": "Paid 16/12 18:11: 2 cylinders, R$ 108,00 each, R$ 216,00, Gas: Vitinho Gás. Weekly. Next about 23/12.",
+            "pt": "Pago em 16/12 18h11: 2 botijões, R$ 108,00 cada, R$ 216,00, Gás: Vitinho Gás. Semanal. Próximo por volta de 23/12."
           },
-          "nextExpectedDate": "2026-12-16",
-          "forecastAmountBefore16Dec": 216.0
+          "nextExpectedDate": "2026-12-23",
+          "forecastAmountBefore16Dec": 0.0
         }
       ],
       "alerts": [
@@ -3797,6 +3893,38 @@
             "en": "Money in last 7 days R$ 6.728,33 vs prior 7 R$ 8.554,50 (-21,3%), under the -30% alert line but worth watching. Internet (last 27/10) and phone (last 09/10) not seen in Stone: possibly overdue.",
             "pt": "Entradas dos últimos 7 dias R$ 6.728,33 vs 7 anteriores R$ 8.554,50 (-21,3%), abaixo da linha de alerta de -30%, mas vale acompanhar. Internet (último 27/10) e telefone (último 09/10) não aparecem na Stone: possivelmente atrasados."
           }
+        },
+        {
+          "date": "2026-12-16",
+          "severity": "warn",
+          "text": {
+            "en": "Boutique Pix sent 16/12 16:26 per receipt from Manager: Lucas: R$ 1.262,00 = order R$ 762,00 + debt R$ 500,00. Debt now R$ 3.015,00. Stone extrato check pending 17/12.",
+            "pt": "Pix da Boutique enviado em 16/12 16h26 segundo recibo do Gerente: Lucas: R$ 1.262,00 = pedido R$ 762,00 + dívida R$ 500,00. Dívida atual R$ 3.015,00. Conferência do extrato da Stone pendente em 17/12."
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "severity": "warn",
+          "text": {
+            "en": "Also on 16/12, not yet in the morning Stone pull: Gas: Vitinho Gás R$ 216,00 at 18:11 (2 cylinders, R$ 108,00 each) and a motoboy R$ 27,00 at 18:27 for 15/12. Manager: Thiago advance R$ 520,00 was authorized by Owner: Troy. Manager: Lucas said he would send it. Not seen in Stone. Deduct it from the weekend pay.",
+            "pt": "Também em 16/12, ainda fora da coleta da manhã na Stone: Gás: Vitinho Gás R$ 216,00 às 18h11 (2 botijões, R$ 108,00 cada) e motoboy R$ 27,00 às 18h27 referente a 15/12. Adiantamento do Gerente: Thiago R$ 520,00 autorizado pelo Owner: Troy. O Gerente: Lucas disse que enviaria. Ainda não aparece na Stone. Descontar do pagamento de fim de semana."
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "severity": "warn",
+          "text": {
+            "en": "After these payments Vila is estimated around R$ 500,00 before the 16/12 night sales, below the R$ 1.000,00 floor. Accepted for the short term. From 23/12 the floors are R$ 3.500,00 at Barcarena and R$ 1.500,00 at Vila. This is not a new Stone balance.",
+            "pt": "Depois desses pagamentos a Vila fica estimada em cerca de R$ 500,00 antes das vendas da noite de 16/12, abaixo do piso de R$ 1.000,00. Aceito no curto prazo. A partir de 23/12 os pisos são R$ 3.500,00 na Barcarena e R$ 1.500,00 na Vila. Isto não é um saldo novo da Stone."
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "severity": "info",
+          "text": {
+            "en": "Hours, Owner: Troy 16/12: Vila closed 24/12 and 31/12. Open 25/12 and 01/01, 18:00 to 22:30, with a smaller crew. May close early if it is slow by 20:00. Manager: Lucas will tell the staff and post the hours.",
+            "pt": "Horário, Owner: Troy 16/12: Vila fechada em 24/12 e 31/12. Aberta em 25/12 e 01/01, 18h às 22h30, com equipe menor. Pode fechar mais cedo se estiver fraca às 20h. O Gerente: Lucas avisa a equipe e publica o horário."
+          }
         }
       ],
       "restockBasis": "cap",
@@ -3820,9 +3948,9 @@
           ],
           "thisWeek": {
             "date": "2026-12-16",
-            "debtExtra": 850.0,
-            "restockAssumed": 627.0,
-            "totalBoutiquePix": 1477.0,
+            "debtExtra": 500.0,
+            "restockAssumed": 762.0,
+            "totalBoutiquePix": 1262.0,
             "maxSafeExact": 859.12,
             "projected": false
           },
@@ -4113,9 +4241,9 @@
         ],
         "maxSafeDebtPayment": 859.12,
         "weekToNextWednesdayResult": 3491.02,
-        "recommendedDebtPix": 850.0,
-        "restockPix": 627.0,
-        "recommendedTotalPix": 1477.0,
+        "recommendedDebtPix": 500.0,
+        "restockPix": 762.0,
+        "recommendedTotalPix": 1262.0,
         "maxTotalPix": 1486.12,
         "bindingConstraint": {
           "id": "wednesdayMorningCash",
@@ -4225,8 +4353,8 @@
           ]
         },
         "restockStatus": {
-          "en": "Estimated until Manager: Lucas sends the Boutique totals",
-          "pt": "Estimativa até o Gerente: Lucas enviar os totais da Boutique"
+          "en": "Paid per receipt from Manager: Lucas. Stone extrato check pending 17/12.",
+          "pt": "Pago segundo recibo do Gerente: Lucas. Conferência do extrato da Stone pendente em 17/12."
         },
         "rule": {
           "en": "Max safe paydown each Wednesday (approved by Owner: Troy, 08/12)",
@@ -4269,23 +4397,23 @@
             3197.0
           ],
           "paymentsSeen": 15,
-          "lastPaidDate": "2026-12-09",
-          "lastPaidAmount": 3197.0,
-          "nextExpectedDate": "2026-12-16",
+          "lastPaidDate": "2026-12-16",
+          "lastPaidAmount": 1262.0,
+          "nextExpectedDate": "2026-12-23",
           "nextExpectedNote": {
             "en": "Next Wednesday 16/12.",
             "pt": "Próxima quarta 16/12."
           },
-          "status": "due-today",
+          "status": "paid-this-week",
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Wednesday Pix today. Recommended R$ 1.477,00 = R$ 627,00 restock (estimate) + R$ 850,00 debt (max safe R$ 859,12). Owner: Troy told Manager: Lucas restock + R$ 500,00, which also fits.",
-            "pt": "Pix de quarta hoje. Recomendado R$ 1.477,00 = R$ 627,00 de reposição (estimativa) + R$ 850,00 da dívida (máximo seguro R$ 859,12). O Owner: Troy disse ao Gerente: Lucas reposição + R$ 500,00, que também cabe."
+            "en": "Paid 16/12 16:26 per receipt from Manager: Lucas: Pix R$ 1.262,00 = order R$ 762,00 + debt R$ 500,00. Stone extrato check pending 17/12. Next Wednesday 23/12.",
+            "pt": "Pago em 16/12 16h26 segundo recibo do Gerente: Lucas: Pix R$ 1.262,00 = pedido R$ 762,00 + dívida R$ 500,00. Conferência do extrato da Stone pendente em 17/12. Próxima quarta 23/12."
           },
           "last28DaysTotal": 6480.0,
           "avgPerWeek28Days": 1620.0,
-          "expectedAmount": 1477.0
+          "expectedAmount": 1262.0
         },
         {
           "id": "vila-water",
@@ -4415,8 +4543,8 @@
           "confidence": "medium",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Weekly pay R$ 975,00 paid 14/12 00:10 (Sunday night), same amount as 07/12 00:47; normal for him. Next about 21/12.",
-            "pt": "Pagamento semanal R$ 975,00 feito em 14/12 00h10 (noite de domingo), mesmo valor de 07/12 00h47; normal para ele. Próximo por volta de 21/12."
+            "en": "Weekly pay R$ 975,00 paid 14/12 00:10. Next about 21/12. Owner: Troy authorized an advance of R$ 520,00 from Vila on 16/12. Manager: Lucas said he would send it. Not seen in Stone yet. Deduct it from Manager: Thiago's weekend pay.",
+            "pt": "Pagamento semanal R$ 975,00 feito em 14/12 00h10. Próximo por volta de 21/12. O Owner: Troy autorizou um adiantamento de R$ 520,00 da Vila em 16/12. O Gerente: Lucas disse que enviaria. Ainda não aparece na Stone. Descontar do pagamento de fim de semana do Gerente: Thiago."
           },
           "last28DaysTotal": 4535.0,
           "avgPerWeek28Days": 1133.75,
@@ -5006,16 +5134,16 @@
             216.0
           ],
           "paymentsSeen": 10,
-          "lastPaidDate": "2026-12-08",
+          "lastPaidDate": "2026-12-16",
           "lastPaidAmount": 216.0,
-          "nextExpectedDate": "2026-12-16",
+          "nextExpectedDate": "2026-12-23",
           "nextExpectedNote": null,
-          "status": "due-soon",
+          "status": "ok",
           "confidence": "high",
-          "forecastAmountBefore16Dec": 216.0,
+          "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Weekly, last 08/12 (8 days ago). Manager: Lucas says Vila keeps 4 cylinders and orders 2 when Manager: Thiago needs them.",
-            "pt": "Semanal, último 08/12 (há 8 dias). O Gerente: Lucas diz que a Vila tem 4 botijões e pede 2 quando o Gerente: Thiago precisa."
+            "en": "Paid 16/12 18:11: 2 cylinders, R$ 108,00 each, R$ 216,00, Gas: Vitinho Gás. Weekly. Next about 23/12.",
+            "pt": "Pago em 16/12 18h11: 2 botijões, R$ 108,00 cada, R$ 216,00, Gás: Vitinho Gás. Semanal. Próximo por volta de 23/12."
           },
           "last28DaysTotal": 432.0,
           "avgPerWeek28Days": 108.0,
@@ -5086,8 +5214,8 @@
       "pt": "Listas da madrugada sem loja nem preço: balcão (Coca 1L, Coca Zero 1L e 2L, Tuchaua 2L, sachês de ketchup, panos de limpeza, desinfetante, água) e cozinha (frango, azeitona, Sazón, brigadeiro, chocolate, tomate, cream cheese, 2 botijões de gás). Qual loja compra cada item, a que preço, e quais itens entram no pedido Boutique de quarta?"
     },
     {
-      "en": "Wednesday 16/12: Boutique totals per store from Supplier: Cleuton before any Pix. Barcarena restock assumed R$ 2.319,00 (most it can send in total today R$ 5.318,44); Vila assumed R$ 627,00 (most in total R$ 1.486,12). A bigger order lowers the debt part one for one.",
-      "pt": "Quarta 16/12: totais da Boutique por loja do Fornecedor: Cleuton antes de qualquer Pix. Reposição da Barcarena assumida R$ 2.319,00 (o máximo total que ela pode enviar hoje é R$ 5.318,44); Vila assumida R$ 627,00 (máximo total R$ 1.486,12). Pedido maior reduz a parte da dívida na mesma medida."
+      "en": "Wednesday 16/12 Boutique Pix is on the receipts (Barcarena R$ 4.789,00 at 16:29, Vila R$ 1.262,00 at 16:26). Stone extrato check is still pending on 17/12.",
+      "pt": "O Pix da Boutique de quarta 16/12 está nos recibos (Barcarena R$ 4.789,00 às 16h29, Vila R$ 1.262,00 às 16h26). A conferência do extrato da Stone ainda fica para 17/12."
     },
     {
       "en": "Barcarena gas: the Pix to Unmapped payee: Mário for 3 cylinders, which day, how much, and from which account? Barcarena Stone shows no gas payment since 21/11.",
@@ -5096,6 +5224,22 @@
     {
       "en": "Vila internet (IBL, last seen 27/10) and phone (Claro, last seen 09/10): paid another way, or overdue?",
       "pt": "Internet da Vila (IBL, último visto 27/10) e telefone (Claro, último visto 09/10): pagos de outro jeito ou atrasados?"
+    },
+    {
+      "en": "Pest control: Caripy annual contract for Barcarena, R$ 250,00 per quarter. Please correct the dates (draft says 13/10/2026 to 12/10/2027) and say whether rodent control can be included and at what price. Owner: Troy approved signing after that.",
+      "pt": "Dedetização: contrato anual da Caripy para a Barcarena, R$ 250,00 por trimestre. Corrigir as datas (o rascunho diz 13/10/2026 a 12/10/2027) e dizer se a desratização pode entrar e por qual preço. O Owner: Troy aprovou assinar depois disso."
+    },
+    {
+      "en": "Hours, Owner: Troy 16/12: Barcarena closed 24/12 and 31/12, open 25/12 and 01/01 from 18:00 to 23:00 with a smaller crew. Vila closed 24/12 and 31/12, open 25/12 and 01/01 from 18:00 to 22:30, and may close early if slow by 20:00. Please tell the staff and post the hours.",
+      "pt": "Horário, Owner: Troy 16/12: Barcarena fechada em 24/12 e 31/12, aberta em 25/12 e 01/01 das 18h às 23h com equipe menor. Vila fechada em 24/12 e 31/12, aberta em 25/12 e 01/01 das 18h às 22h30, e pode fechar mais cedo se estiver fraca às 20h. Avisar a equipe e publicar o horário."
+    },
+    {
+      "en": "Barcarena kitchen list from Staff: Felipe, 16/12: olives, cream cheese, chocolate, sprinkles (granulado). No prices yet. Which of these are bought where?",
+      "pt": "Lista da cozinha da Barcarena da Equipe: Felipe, 16/12: azeitona, cream cheese, chocolate, granulado. Ainda sem preços. O que se compra em qual lugar?"
+    },
+    {
+      "en": "Manager: Thiago advance R$ 520,00 from Vila, authorized by Owner: Troy on 16/12. You said you would send it. Confirm when it leaves Stone, and that it is deducted from his weekend pay.",
+      "pt": "Adiantamento do Gerente: Thiago R$ 520,00 da Vila, autorizado pelo Owner: Troy em 16/12. Você disse que enviaria. Confirmar quando sair na Stone, e que será descontado do pagamento de fim de semana dele."
     }
   ],
   "openQuestionsOwner": [
@@ -5106,6 +5250,10 @@
     {
       "en": "Wednesday 16/12: Barcarena has room for R$ 3.410,00 on the debt on top of the R$ 2.319,00 restock (Pix R$ 5.729,00), up from R$ 3.280,00 yesterday. Vila has room for R$ 370,00 (Pix R$ 997,00), down from R$ 800,00 now that the energy is paid but Monday was weak. Keep the floors and go with these amounts? They are recomputed Wednesday morning with the real balance.",
       "pt": "Quarta 16/12: a Barcarena tem folga para R$ 3.410,00 da dívida além dos R$ 2.319,00 de reposição (Pix R$ 5.729,00), acima dos R$ 3.280,00 de ontem. A Vila tem folga para R$ 370,00 (Pix R$ 997,00), abaixo dos R$ 800,00 de ontem agora que a energia está paga mas a segunda foi fraca. Manter os pisos e seguir com esses valores? Eles são recalculados na quarta de manhã com o saldo real."
+    },
+    {
+      "en": "Vila cash after the 16/12 payments is estimated around R$ 500,00 before night sales, below the R$ 1.000,00 floor. Accepted for the short term. From 23/12 the floors are R$ 3.500,00 at Barcarena and R$ 1.500,00 at Vila.",
+      "pt": "O caixa da Vila depois dos pagamentos de 16/12 fica estimado em cerca de R$ 500,00 antes das vendas da noite, abaixo do piso de R$ 1.000,00. Aceito no curto prazo. A partir de 23/12 os pisos são R$ 3.500,00 na Barcarena e R$ 1.500,00 na Vila."
     }
   ],
   "boutique": {
@@ -5153,17 +5301,32 @@
             "en": "Stone confirms R$ 2.319,00 to the usual Supplier: Boutique dos Frios on 09/12. Manager: Lucas reported received R$ 1.869,00 (so R$ 450,00 on the old debt) and debt now R$ 19.280,00. Owner: Troy math is R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 lower; pending Manager: Lucas confirmation, so R$ 19.280,00 stays.",
             "pt": "A Stone confirma R$ 2.319,00 para o Fornecedor: Boutique dos Frios habitual em 09/12. O Gerente: Lucas informou recebido R$ 1.869,00 (então R$ 450,00 da dívida antiga) e dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (19.703 - 2.319 + 1.869), R$ 27 a menos; pendente de confirmação do Gerente: Lucas, então fica R$ 19.280,00."
           }
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:29",
+          "amount": 4789.0,
+          "payee": "usual",
+          "stoneVerified": false,
+          "receivedReported": 2134.0,
+          "restockEstimated": 2134.0,
+          "debtPortion": 2655.0,
+          "splitStatus": "receipt-from-lucas",
+          "note": {
+            "en": "Receipt from Manager: Lucas, 16/12 16:29. Pix R$ 4.789,00 = order R$ 2.134,00 (mozzarella 49.7 kg x R$ 36,00 = R$ 1.789,00; presunto 6 kg x R$ 25,00 = R$ 150,00; peru 3 kg x R$ 65,00 = R$ 195,00) + R$ 2.655,00 on the old debt. Owner: Troy had approved the order plus R$ 3.000,00. Manager: Lucas included presunto and peru in the order, so the debt part ended at R$ 2.655,00. Debt now R$ 16.625,00 (Owner: Troy). Manager: Lucas's list says R$ 16.598,00, the same R$ 27 gap, not adopted. Stone extrato check is pending on 17/12.",
+            "pt": "Recibo do Gerente: Lucas, 16/12 16h29. Pix R$ 4.789,00 = pedido R$ 2.134,00 (mussarela 49,7 kg x R$ 36,00 = R$ 1.789,00; presunto 6 kg x R$ 25,00 = R$ 150,00; peru 3 kg x R$ 65,00 = R$ 195,00) + R$ 2.655,00 da dívida antiga. O Owner: Troy tinha aprovado o pedido mais R$ 3.000,00. O Gerente: Lucas incluiu presunto e peru no pedido, então a parte da dívida ficou em R$ 2.655,00. Dívida atual R$ 16.625,00 (Owner: Troy). A lista do Gerente: Lucas diz R$ 16.598,00, a mesma diferença de R$ 27, não adotada. Conferência do extrato da Stone fica para 17/12."
+          }
         }
       ],
       "debtNov19": 21956.0,
       "debtAfterNov25": 20956.0,
       "estimate": {
-        "best": 19280.0,
-        "rangeLow": 19253.0,
-        "rangeHigh": 19280.0,
+        "best": 16625.0,
+        "rangeLow": 16598.0,
+        "rangeHigh": 16625.0,
         "basis": {
-          "en": "Manager: Lucas, 09/12 evening: debt before R$ 19.703,00, received R$ 1.869,00, paid R$ 2.319,00, debt now R$ 19.280,00. Owner: Troy arithmetic gives R$ 19.253,00 (R$ 27 lower); Lucas has not confirmed it, so R$ 19.280,00 is kept and R$ 19.253,00 is the low end. No Boutique payment since 09/12.",
-          "pt": "Gerente: Lucas, noite de 09/12: dívida antes R$ 19.703,00, recebido R$ 1.869,00, pago R$ 2.319,00, dívida atual R$ 19.280,00. A conta do Owner: Troy dá R$ 19.253,00 (R$ 27 a menos); o Lucas não confirmou, então fica R$ 19.280,00 e R$ 19.253,00 é a ponta baixa. Nenhum pagamento à Boutique desde 09/12."
+          "en": "Owner: Troy, afternoon 16/12: debt R$ 16.625,00 after the receipt Pix R$ 4.789,00 (order R$ 2.134,00 + debt R$ 2.655,00). Manager: Lucas's list says R$ 16.598,00, R$ 27 lower, the same gap as before. Not adopted. Stone extrato check pending 17/12.",
+          "pt": "Owner: Troy, tarde de 16/12: dívida R$ 16.625,00 depois do Pix do recibo R$ 4.789,00 (pedido R$ 2.134,00 + dívida R$ 2.655,00). A lista do Gerente: Lucas diz R$ 16.598,00, R$ 27 a menos, a mesma diferença de antes. Não adotada. Conferência do extrato da Stone pendente em 17/12."
         }
       }
     },
@@ -5211,23 +5374,38 @@
             "en": "Stone confirms R$ 3.197,00 to Boutique dos Frios LTDA (second registration) on 09/12. Manager: Lucas reported received R$ 611,00, so R$ 2.586,00 went to the old debt: R$ 6.101,00 to R$ 3.515,00.",
             "pt": "A Stone confirma R$ 3.197,00 para Boutique dos Frios LTDA (segundo cadastro) em 09/12. O Gerente: Lucas informou recebido R$ 611,00, então R$ 2.586,00 abateram a dívida antiga: R$ 6.101,00 para R$ 3.515,00."
           }
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:26",
+          "amount": 1262.0,
+          "payee": "usual",
+          "stoneVerified": false,
+          "receivedReported": 762.0,
+          "restockEstimated": 762.0,
+          "debtPortion": 500.0,
+          "splitStatus": "receipt-from-lucas",
+          "note": {
+            "en": "Receipt from Manager: Lucas, 16/12 16:26. Pix R$ 1.262,00 = order R$ 762,00 (mozzarella 16.6 kg = R$ 597,00; presunto 4 kg = R$ 100,00; peru 1 kg = R$ 65,00) + R$ 500,00 on the old debt. Owner: Troy had approved R$ 1.097,00. Debt now R$ 3.015,00. Stone extrato check is pending on 17/12.",
+            "pt": "Recibo do Gerente: Lucas, 16/12 16h26. Pix R$ 1.262,00 = pedido R$ 762,00 (mussarela 16,6 kg = R$ 597,00; presunto 4 kg = R$ 100,00; peru 1 kg = R$ 65,00) + R$ 500,00 da dívida antiga. O Owner: Troy tinha aprovado R$ 1.097,00. Dívida atual R$ 3.015,00. Conferência do extrato da Stone fica para 17/12."
+          }
         }
       ],
       "debtNov19": 7094.0,
       "debtAfterNov25": 7021.0,
       "estimate": {
-        "best": 3515.0,
-        "rangeLow": 3515.0,
-        "rangeHigh": 3515.0,
+        "best": 3015.0,
+        "rangeLow": 3015.0,
+        "rangeHigh": 3015.0,
         "basis": {
-          "en": "Manager: Lucas, 09/12 evening: debt before R$ 6.101,00, received R$ 611,00, paid R$ 3.197,00, debt now R$ 3.515,00. Owner: Troy math agrees. No Boutique payment since 09/12.",
-          "pt": "Gerente: Lucas, noite de 09/12: dívida antes R$ 6.101,00, recebido R$ 611,00, pago R$ 3.197,00, dívida atual R$ 3.515,00. A conta do Owner: Troy confere. Nenhum pagamento à Boutique desde 09/12."
+          "en": "Receipt from Manager: Lucas, afternoon 16/12: Pix R$ 1.262,00 (order R$ 762,00 + debt R$ 500,00). Debt now R$ 3.015,00. Stone extrato check pending 17/12.",
+          "pt": "Recibo do Gerente: Lucas, tarde de 16/12: Pix R$ 1.262,00 (pedido R$ 762,00 + dívida R$ 500,00). Dívida atual R$ 3.015,00. Conferência do extrato da Stone pendente em 17/12."
         }
       }
     },
     "note": {
-      "en": "Debt now from Manager: Lucas 09/12 evening: Barcarena R$ 19.280,00 (Owner: Troy math R$ 19.253,00, R$ 27 gap pending Manager: Lucas), Vila R$ 3.515,00. No Boutique Pix since 09/12 (Barcarena R$ 2.319,00 and Vila R$ 3.197,00), checked to 16/12 07:56. Next Pix Wednesday 16/12.",
-      "pt": "Dívida atual segundo o Gerente: Lucas na noite de 09/12: Barcarena R$ 19.280,00 (conta do Owner: Troy R$ 19.253,00, diferença de R$ 27 pendente do Gerente: Lucas), Vila R$ 3.515,00. Nenhum Pix à Boutique desde 09/12 (Barcarena R$ 2.319,00 e Vila R$ 3.197,00), conferido até 16/12 07h56. Próximo Pix na quarta 16/12."
+      "en": "Afternoon 16/12, receipts from Manager: Lucas, Stone extrato check pending 17/12. Barcarena Pix R$ 4.789,00 (order R$ 2.134,00 + debt R$ 2.655,00), debt R$ 16.625,00. Vila Pix R$ 1.262,00 (order R$ 762,00 + debt R$ 500,00), debt R$ 3.015,00. Manager: Lucas's Barcarena list R$ 16.598,00 is not adopted.",
+      "pt": "Tarde de 16/12, recibos do Gerente: Lucas, conferência do extrato da Stone pendente em 17/12. Pix da Barcarena R$ 4.789,00 (pedido R$ 2.134,00 + dívida R$ 2.655,00), dívida R$ 16.625,00. Pix da Vila R$ 1.262,00 (pedido R$ 762,00 + dívida R$ 500,00), dívida R$ 3.015,00. A lista da Barcarena do Gerente: Lucas, R$ 16.598,00, não foi adotada."
     },
     "updatedOn": "2026-12-16"
   },
@@ -5806,5 +5984,19 @@
       "net": 1025.35,
       "window": "2026-11-24 to 2026-12-14 (full days through 14/12; 15/12 and 16/12 are on the morning card)"
     }
-  }
+  },
+  "decisions": [
+    {
+      "date": "2026-12-16",
+      "by": "Owner: Troy",
+      "bar": {
+        "en": "Closed 24/12 and 31/12. Open 25/12 and 01/01, 18:00 to 23:00, smaller crew.",
+        "pt": "Fechada em 24/12 e 31/12. Aberta em 25/12 e 01/01, 18h às 23h, equipe menor."
+      },
+      "vila": {
+        "en": "Closed 24/12 and 31/12. Open 25/12 and 01/01, 18:00 to 22:30, smaller crew. May close early if slow by 20:00.",
+        "pt": "Fechada em 24/12 e 31/12. Aberta em 25/12 e 01/01, 18h às 22h30, equipe menor. Pode fechar mais cedo se estiver fraca às 20h."
+      }
+    }
+  ]
 }

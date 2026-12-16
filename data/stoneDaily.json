@@ -76,24 +76,30 @@
         "date": "2026-12-16",
         "projected": false,
         "maxSafeDebtPayment": 2999.44,
-        "recommendedDebtPix": 2990.0,
-        "restockPix": 2319.0,
-        "recommendedTotalPix": 5309.0,
+        "recommendedDebtPix": 2655.0,
+        "restockPix": 2134.0,
+        "recommendedTotalPix": 4789.0,
         "maxTotalPix": 5318.44,
         "restockStatus": {
-          "en": "Estimated until Manager: Lucas sends the Boutique totals",
-          "pt": "Estimativa até o Gerente: Lucas enviar os totais da Boutique"
+          "en": "Paid per receipt from Manager: Lucas. Stone extrato check pending 17/12.",
+          "pt": "Pago segundo recibo do Gerente: Lucas. Conferência do extrato da Stone pendente em 17/12."
         },
         "bindingConstraint": {
           "id": "wednesdayMorningCash",
           "en": "Cash in Stone this morning R$ 7.318,44 less the estimated restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 2.999,44. The Pix leaves this morning before today's sales land, so this is tighter than the week-to-next-Wednesday result (R$ 3.834,22). Every R$ 1 the real Boutique order is above R$ 2.319,00 lowers the debt part by R$ 1.",
           "pt": "Saldo na Stone hoje de manhã R$ 7.318,44 menos a reposição estimada R$ 2.319,00 menos o piso de R$ 2.000,00 = R$ 2.999,44. O Pix sai de manhã, antes das vendas do dia, então isso aperta mais que o resultado da semana até a próxima quarta (R$ 3.834,22). Cada R$ 1 que o pedido real da Boutique passar de R$ 2.319,00 reduz a parte da dívida em R$ 1."
+        },
+        "paidByReceipt": {
+          "totalPix": 4789.0,
+          "restock": 2134.0,
+          "debt": 2655.0,
+          "stoneVerified": false
         }
       },
-      "debtRemaining": 19280.0,
+      "debtRemaining": 16625.0,
       "debtRange": [
-        19253.0,
-        19280.0
+        16598.0,
+        16625.0
       ],
       "nextWednesday": {
         "date": "2026-12-23",
@@ -105,10 +111,10 @@
         }
       },
       "debtPendingConfirmation": {
-        "amount": 19253.0,
+        "amount": 16598.0,
         "note": {
-          "en": "R$ 19.253,00 is Owner: Troy arithmetic (R$ 27 lower). Not confirmed by Manager: Lucas; keep R$ 19.280,00 as the debt.",
-          "pt": "R$ 19.253,00 é a conta do Owner: Troy (R$ 27 a menos). Não confirmado pelo Gerente: Lucas; manter R$ 19.280,00 como a dívida."
+          "en": "R$ 16.598,00 is Manager: Lucas's list (R$ 27 lower). Not adopted. Keep R$ 16.625,00 as the debt.",
+          "pt": "R$ 16.598,00 é a lista do Gerente: Lucas (R$ 27 a menos). Não adotada. Manter R$ 16.625,00 como a dívida."
         }
       },
       "reservaNote": {
@@ -170,24 +176,30 @@
         "date": "2026-12-16",
         "projected": false,
         "maxSafeDebtPayment": 859.12,
-        "recommendedDebtPix": 850.0,
-        "restockPix": 627.0,
-        "recommendedTotalPix": 1477.0,
+        "recommendedDebtPix": 500.0,
+        "restockPix": 762.0,
+        "recommendedTotalPix": 1262.0,
         "maxTotalPix": 1486.12,
         "restockStatus": {
-          "en": "Estimated until Manager: Lucas sends the Boutique totals",
-          "pt": "Estimativa até o Gerente: Lucas enviar os totais da Boutique"
+          "en": "Paid per receipt from Manager: Lucas. Stone extrato check pending 17/12.",
+          "pt": "Pago segundo recibo do Gerente: Lucas. Conferência do extrato da Stone pendente em 17/12."
         },
         "bindingConstraint": {
           "id": "wednesdayMorningCash",
           "en": "Cash in Stone this morning R$ 2.486,12 less the estimated restock R$ 627,00 less the R$ 1.000,00 floor = R$ 859,12. The Pix leaves this morning before today's sales land, so this is tighter than the week-to-next-Wednesday result (R$ 3.491,02). Every R$ 1 the real Boutique order is above R$ 627,00 lowers the debt part by R$ 1.",
           "pt": "Saldo na Stone hoje de manhã R$ 2.486,12 menos a reposição estimada R$ 627,00 menos o piso de R$ 1.000,00 = R$ 859,12. O Pix sai de manhã, antes das vendas do dia, então isso aperta mais que o resultado da semana até a próxima quarta (R$ 3.491,02). Cada R$ 1 que o pedido real da Boutique passar de R$ 627,00 reduz a parte da dívida em R$ 1."
+        },
+        "paidByReceipt": {
+          "totalPix": 1262.0,
+          "restock": 762.0,
+          "debt": 500.0,
+          "stoneVerified": false
         }
       },
-      "debtRemaining": 3515.0,
+      "debtRemaining": 3015.0,
       "debtRange": [
-        3515.0,
-        3515.0
+        3015.0,
+        3015.0
       ],
       "nextWednesday": {
         "date": "2026-12-23",
