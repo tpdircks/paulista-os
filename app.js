@@ -1,4 +1,4 @@
-/* Paulista OS – app logic. Plain JS, no build. */
+/* Paulista OS - app logic. Plain JS, no build. */
 (function () {
   const D = window.PDATA, I = window.I18N;
   const LS = { lang: "pos.lang", view: "pos.view", pays: "pos.payments", ap: "pos.approvals" };
@@ -6,7 +6,7 @@
   const t = (k) => (I[lang] && I[lang][k]) || I.en[k] || k;
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const brl = (n, d = 2) => n == null ? "—" : "R$ " + Number(n).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const brl = (n, d = 2) => n == null ? "n/a" : "R$ " + Number(n).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
   const int = (n) => Number(n).toLocaleString(lang === "pt" ? "pt-BR" : "en-US");
   const parseD = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
   const iso = (dt) => dt.getFullYear() + "-" + String(dt.getMonth() + 1).padStart(2, "0") + "-" + String(dt.getDate()).padStart(2, "0");
@@ -52,11 +52,12 @@
   const remaining = () => Math.max(0, debtStart() - paidTotal());
   function schedule() {
     const rows = []; let bal = debtStart(), w = 0;
-    while (bal > 0.005) { const pay = Math.min(D.debt.weekly, bal); bal = Math.round((bal - pay) * 100) / 100; w++;
+    if (!D.debt.weekly) return rows;
+    while (bal > 0.005 && w < 200) { const pay = Math.min(D.debt.weekly, bal); bal = Math.round((bal - pay) * 100) / 100; w++;
       rows.push({ w, date: addDays(D.debt.start, 7 * (w - 1)), end: addDays(D.debt.start, 7 * (w - 1) + 6), pay, bal }); }
     return rows;
   }
-  const weeksLeft = () => Math.ceil(remaining() / D.debt.weekly);
+  const weeksLeft = () => D.debt.weekly ? Math.ceil(remaining() / D.debt.weekly) : 0;
   const zeroWeek = () => { const n = weeksLeft(); return n ? addDays(nextPayDate(), 7 * (n - 1)) : null; };
   function nextPayDate() { const today = iso(new Date()); const paidN = Math.floor(paidTotal() / D.debt.weekly);
     let d = addDays(D.debt.start, 7 * paidN); while (d < today && d < addDays(D.debt.start, 7 * 40)) d = addDays(d, 7); return d < D.debt.start ? D.debt.start : d; }
@@ -64,10 +65,13 @@
 
   /* ---------- Approvals model ---------- */
   function approvals() { let a = load(LS.ap, null); const mk = (x) => ({ ...x, by: "Lucas", status: "pending", sample: true });
-    if (!a) { a = D.approvalsSeed.map(mk).sort((x, y) => x.date.localeCompare(y.date)); save(LS.ap, a); return a; }
+    if (!a) { a = (D.approvalsSeed || []).filter((x) => x && !x.sample).map(mk).sort((x, y) => x.date.localeCompare(y.date)); save(LS.ap, a); return a.filter((x) => !x.sample); }
     const ret = D.retiredSeeds || [], have = new Set(a.map((x) => x.id)); let ch = false;
-    const b = a.filter((x) => !(x.sample && x.status === "pending" && ret.includes(x.id))); if (b.length !== a.length) ch = true;
-    D.approvalsSeed.forEach((x) => { if (!have.has(x.id)) { b.push(mk(x)); ch = true; } });
+    let b = a.filter((x) => !(x.sample && x.status === "pending" && ret.includes(x.id))); if (b.length !== a.length) ch = true;
+    (D.approvalsSeed || []).forEach((x) => { if (x && !x.sample && !have.has(x.id)) { b.push(mk(x)); ch = true; } });
+    const kept = b.filter((x) => !x.sample);
+    if (kept.length !== b.length) ch = true;
+    b = kept;
     if (ch) { b.sort((x, y) => x.date.localeCompare(y.date)); save(LS.ap, b); } return b; }
 
   /* ---------- Render helpers ---------- */
@@ -83,7 +87,7 @@
   const DAILY_WINDOW = 30;
   let dailyShowAll = false;
   const numOrNull = (v) => { if (v == null || v === "") return null; const n = Number(v); return Number.isFinite(n) ? n : null; };
-  const cellInt = (n) => n == null ? "—" : int(n);
+  const cellInt = (n) => n == null ? "n/a" : int(n);
   function dailyRows() {
     const raw = Array.isArray(D.dailySales) ? D.dailySales : [];
     const byDate = new Map();
@@ -220,7 +224,7 @@
     return list.sort((a, b) => itemMeasure(b) - itemMeasure(a) || a.name.localeCompare(b.name));
   }
   function itemRange(p) {
-    if (p && Array.isArray(p.period) && p.period.length === 2) return `${fmtD(p.period[0])} – ${fmtD(p.period[1])}`;
+    if (p && Array.isArray(p.period) && p.period.length === 2) return `${fmtD(p.period[0])} to ${fmtD(p.period[1])}`;
     return (p && p.periodLabel) || "";
   }
   const itemTr = (r) => {
@@ -296,19 +300,19 @@
       <div class="herotxt"><div class="herotag">${t("brand_tag")}</div><div class="heroline">${t("brand_line")}</div>
       <div class="phones">${D.stores.map((x) => `<a class="phonepill" href="tel:+55${x.phone.replace(/\D/g, "")}"><b>${t(x.id)}</b> ${esc(x.phone)}</a>`).join("")}</div></div>
       <div class="heroimg" aria-hidden="true"></div></section>`;
-    const planNote = fill(t("plan_note"), { bar: brl(D.debt.bar, 0), vila: brl(D.debt.vila, 0), paid: brl(paidTotal(), 0), left: brl(rem, 0) });
-    return morningStrip() + hero + dailyCard + itemDashCard() + card(t("dash_title"), t("dash_hint"),
-      `<div class="kpis">${kpi(t("k_weeks"), weeksLeft(), t("shared_plan"))}
-      ${kpi(t("k_zero"), z ? fmtD(z) : "✓", z ? `${t("wk_of")} ${fmtD(z)} – ${fmtD(addDays(z, 6))}` : t("shared_plan"))}
-      ${kpi(t("k_raise"), esc(fmtStart(raise)), `${raiseSub} · ${t("both_stores")}`, "accent")}
+    const planNote = fill(t("plan_note"), { bar: brl(D.debt.bar, 0), vila: brl(D.debt.vila, 0) });
+    const stamp = readingStamp();
+    return morningStrip() + hero + dailyCard + itemDashCard() + card(t("dash_title"), fill(t("dash_hint"), { stamp: stamp }),
+      `<div class="kpis">${["bar", "vila"].map((id) => kpi(t("k_debt") + " · " + t(id), brl(D.debt[id], 0), "16/12/2026")).join("")}
+      ${kpi(t("k_raise"), esc(fmtStart(raise)), raiseSub, "accent")}
       ${kpi(t("k_pending"), pending(), "", pending() ? "warn" : "")}</div>
       <p class="hint">${esc(raiseNote)}</p>
-      ${bar(paidTotal() / debtStart() * 100)}<p class="hint">${esc(planNote)}</p>` ) +
+      <p class="hint">${esc(planNote)}</p>` ) +
       `<div class="two">${["bar", "vila"].map((id) => card(t(id), "",
         `<div class="kpis sm">${kpi(t("k_octsales"), brl(s[id].revenue), `${int(s[id].orders)} ${t("k_orders")} · ${t("k_ticket")} ${brl(s[id].ticket)}`)}
-        ${kpi(t("k_debt"), brl(D.debt[id], 0), t("source") + ": Lucas 02/11")}
+        ${kpi(t("k_debt"), brl(D.debt[id], 0), "16/12/2026")}
         ${kpi(t("k_cash"), brl(D.cashToday[id]), `${t("c_cover")}: ${(D.cashToday[id] / D.debt[id] * 100).toFixed(1)}% · ${t("c_close")} ${brl(st[id].close)}`)}</div>`)).join("")}</div>` +
-      card(t("notes_title"), "", `<ul class="notes">${D.notes.map((n) => `<li><span class="tag">${sname(n.store)}</span> ${esc(txt(n))}</li>`).join("")}</ul>${src("Lucas 03/11 + Stone Oct", D.asOf)}`) + rulesBox();
+      card(t("notes_title"), "", notesFeed()) + rulesBox();
   };
   V.cash = () => {
     const s = D.stone, p = D.stoneSep;
@@ -420,7 +424,7 @@
       `<p class="flag">${esc(fill(t("menu_launch"), { when, printed }))}</p>` +
       table([t("m_item"), t("m_inc")], m.changes.map((c) => [t("m_" + c.k), `<b>+${brl(c.inc, 0)}</b>`])) ) +
       card(t("m_bands"), "", table([t("m_item"), t("m_before"), fill(t("m_after"), { d }), t("m_inc")],
-        m.bands.map((b) => [t(b.k === "calzone" ? "m_calzone" : "m_" + b.k), `${brl(b.lo)} – ${brl(b.hi)}`, `<b>${brl(b.lo + b.inc)} – ${brl(b.hi + b.inc)}</b>`, "+" + brl(b.inc, 0)]), "num") +
+        m.bands.map((b) => [t(b.k === "calzone" ? "m_calzone" : "m_" + b.k), `${brl(b.lo)} to ${brl(b.hi)}`, `<b>${brl(b.lo + b.inc)} to ${brl(b.hi + b.inc)}</b>`, "+" + brl(b.inc, 0)]), "num") +
         `<p class="hint">${esc(fill(t("m_other"), { when }))}</p>${src("Anota AI cardápio, 2026-10-30", m.effective, fmtStart)}`) +
       card(fill(t("m_sodas"), { d }), "", table([t("m_item"), t("m_before"), fill(t("m_after"), { d })], m.sodas.map((x) => [esc(x.n), brl(x.p), `<b>${brl(x.p + x.inc)}</b>`]), "num") +
         `<p class="flag">${esc(t("m_combo_flag"))}</p>`) +
@@ -436,13 +440,13 @@
   }).join("") +
     card(t("staff_title"), "", table([t("st_name"), t("debt_store"), t("st_pay"), t("st_oct")], D.staff.map((x) => [`<b>${esc(x.name)}</b>`, sname(x.store), esc(x.pay), brl(x.seenOct)]), "") +
       `<p class="flag">${esc(t("staff_flag"))}</p>${src("Lucas 03/11 + Stone Oct")}`) +
-    card(t("login_title"), t("login_hint"), table([t("lg_sys"), t("debt_store"), t("lg_user"), "Email"], D.logins.map((x) => [esc(x.sys), sname(x.store), esc(x.user), x.email ? esc(x.email) : "—"])) + src("Lucas 03/11"));
+    card(t("login_title"), t("login_hint"), table([t("lg_sys"), t("debt_store"), t("lg_user"), "Email"], D.logins.map((x) => [esc(x.sys), sname(x.store), esc(x.user), x.email ? esc(x.email) : "n/a"])) + src("Lucas 03/11"));
   V.suppliers = () => card(t("sup_title"), t("sup_hint"),
     table([t("sup_name"), t("sup_role"), t("sup_sep") + " · " + t("bar"), t("sup_sep") + " · " + t("vila"), t("sup_oct") + " · " + t("bar"), t("sup_oct") + " · " + t("vila")],
       D.suppliers.map((s) => [`<b>${esc(s.name)}</b>`, `<span class="pill ${s.role === "primary" ? "ok" : "plan"}">${t(s.role)}</span>`, brl(s.bar), brl(s.vila), brl(s.barOct), brl(s.vilaOct)]), "num") + src(D.stone.source)) +
     card(t("sup_debt"), "", `<div class="peers">${peerStat("bar", brl(D.debt.bar, 0), t("debt_start"))}${peerStat("vila", brl(D.debt.vila, 0), t("debt_start"))}</div>
       <p class="hint">${esc(t("k_drinks"))}: ${esc(t("bar"))} ${brl(D.debt.drinks.bar, 0)} · ${esc(t("vila"))} ${brl(D.debt.drinks.vila, 0)}. ${esc(t("drinks_sub"))}</p>
-      <p class="hint">${esc(t("shared_plan"))}. ${esc(t("plan_left"))}: ${brl(remaining(), 0)}.</p>
+      <p class="hint">${esc(t("shared_plan"))}</p>
       <p class="flag">${esc(t("sup_gap"))}</p>${src(D.debt.source, D.debt.asOf)}`);
   V.approvals = () => {
     const a = approvals(), types = ["supplier", "rent", "buy", "draw", "other"];
@@ -450,7 +454,8 @@
       <div class="apdesc">${esc(txt(x.desc))}</div><div class="apby">${t("ap_by")} · ${x.amount == null ? t("ap_tbd") : brl(x.amount)}</div></div>
       <div class="apact"><span class="pill ${x.status === "approved" ? "ok" : x.status === "rejected" ? "out" : "low"}">${t("ap_" + x.status)}</span>
       ${x.status === "pending" ? `<button class="ok-btn" data-ap="${i}" data-st="approved">${t("ap_approve")}</button><button class="no-btn" data-ap="${i}" data-st="rejected">${t("ap_reject")}</button>` : `<button class="ghost sm" data-ap="${i}" data-st="pending">${t("ap_undo")}</button>`}</div></div>`;
-    return card(t("ap_title"), t("ap_hint"), `<div class="aplist">${a.map(item).join("")}</div><button class="ghost" id="apreset">${t("ap_reset")}</button>`) +
+    const list = a.length ? `<div class="aplist">${a.map(item).join("")}</div>` : `<p class="hint">${esc(t("ap_empty"))}</p>`;
+    return card(t("ap_title"), t("ap_hint"), `${list}<button class="ghost" id="apreset">${t("ap_reset")}</button>`) +
       card(t("ap_new"), "", `<form id="apf" class="row"><div class="wide"><label>${t("ap_desc")}</label><input name="desc" required></div>
       <div><label>${t("debt_store")}</label><select name="store"><option value="bar">${t("bar")}</option><option value="vila">${t("vila")}</option><option value="both">${t("both")}</option></select></div>
       <div><label>${t("ap_type")}</label><select name="type">${types.map((x) => `<option value="${x}">${t("t_" + x)}</option>`).join("")}</select></div>
@@ -497,6 +502,13 @@
     const dt = dpParse(date);
     if (dt.getDate() <= 10) return dpIso(new Date(dt.getFullYear(), dt.getMonth(), 10));
     return dpIso(new Date(dt.getFullYear(), dt.getMonth() + 1, 10));
+  }
+  function dpClosedDay(date) { return date === "2026-12-24" || date === "2026-12-31"; }
+  function dpEveningDay(date) { return date === "2026-12-25" || date === "2027-01-01"; }
+  function dpShiftClosed(date) {
+    if (date === "2026-12-24") return "2026-12-25";
+    if (date === "2026-12-31") return "2027-01-01";
+    return date;
   }
   function dpFloor(rule, payDate) {
     const base = dpNum(rule && rule.floor), high = dpNum(rule && rule.floorBefore10th);
@@ -652,7 +664,7 @@
       while (day <= through) {
         const fl = dpFloor(rule, day).floor;
         if (floorSeen == null && fl != null) floorSeen = fl;
-        bal += Math.round(med * 100);
+        if (!dpClosedDay(day)) bal += Math.round(med * 100);
         bal -= map[day] || 0;
         if (day === pay) bal -= extra;
         if (fl != null && bal < Math.round(fl * 100)) { ok = false; break; }
@@ -756,9 +768,9 @@
     const yOther = dpNum(row.yesterdayNonSalesIn);
     const since = row.sinceLastPull && typeof row.sinceLastPull === "object" ? row.sinceLastPull : null;
     const wed = row.thisWednesday && typeof row.thisWednesday === "object" ? row.thisWednesday : null;
-    const wedLabel = wed && wed.projected ? t("morning_wed_projected") : t("morning_wed");
-    const wedTotal = wed ? dpNum(wed.recommendedTotalPix) : null;
-    const wedSplit = wed && dpNum(wed.restockPix) != null && dpNum(wed.recommendedDebtPix) != null ? dpMoney(wed.restockPix) + " + " + dpMoney(wed.recommendedDebtPix) : "";
+    const wedLabel = wed && wed.paidByReceipt ? t("dp_last_actual") : (wed && wed.projected ? t("morning_wed_projected") : t("morning_wed"));
+    const wedTotal = wed && wed.paidByReceipt ? dpNum(wed.paidByReceipt.totalPix) : (wed ? dpNum(wed.recommendedTotalPix) : null);
+    const wedSplit = wed && wed.paidByReceipt ? dpMoney(wed.paidByReceipt.restock) + " + " + dpMoney(wed.paidByReceipt.debt) : (wed && dpNum(wed.restockPix) != null && dpNum(wed.recommendedDebtPix) != null ? dpMoney(wed.restockPix) + " + " + dpMoney(wed.recommendedDebtPix) : "");
     const sinceOuts = since ? dpList(since.outflows).map((item) => {
       const label = dpPublic(item && item.label);
       const amt = dpNum(item && item.amount);
@@ -794,6 +806,17 @@
       <h3>${esc(t("morning_alerts"))}</h3>${alertHtml}
     </article>`;
   }
+  function readingStamp() {
+    const row = dayState.data && dpList(dayState.data.stores).find((s) => s && s.asOf);
+    return morningDataStamp(row && row.asOf) || "16/12/2026 07:56 BRT";
+  }
+  function notesFeed() {
+    const current = D.notes.filter((n) => n && !n.archive);
+    const old = D.notes.filter((n) => n && n.archive);
+    const item = (n) => `<li><span class="tag">${sname(n.store)}</span> ${esc(txt(n))}</li>`;
+    const archived = old.length ? `<details><summary>${esc(t("notes_archive"))}</summary><ul class="notes">${old.map(item).join("")}</ul></details>` : "";
+    return `<ul class="notes">${current.map(item).join("")}</ul>${archived}${src("Stone 16/12/2026", D.asOf)}`;
+  }
   function morningStrip() {
     if (dayState.status === "loading" || dpState.status === "loading") {
       return `<section class="morning"><h2>${esc(t("morning_title"))}</h2><p class="hint">${esc(t("morning_loading"))}</p></section>`;
@@ -803,7 +826,7 @@
     }
     const meta = { source: dpState.data.source || "Stone extratos", asOf: dpState.data.asOf || "", gapWarnAbove: dpNum(dpState.data.gapWarnAbove) };
     const cards = ["bar", "vila"].map((id) => morningCard(id, dpList(dayState.data.stores).find((s) => s && s.id === id), dpList(dpState.data.stores).find((s) => s && s.id === id), meta)).join("");
-    return `<section class="morning"><h2>${esc(t("morning_title"))}</h2><p class="hint">${esc(t("morning_night"))}</p><div class="morning-grid">${cards}</div></section>`;
+    return `<section class="morning"><h2>${esc(t("morning_title"))}</h2><p class="hint">${esc(fill(t("morning_night"), { stamp: readingStamp() }))}</p><div class="morning-grid">${cards}</div></section>`;
   }
   const dpCalMonth = { bar: "", vila: "" };
   let dpPop = null;
@@ -977,12 +1000,12 @@
     const bind = dpPublic(w.bindingConstraint);
     const floor = `<p class="hint">${esc(dpFloorBits(store))}</p>`;
     const split = restock != null && debtPix != null ? dpMoney(restock) + " + " + dpMoney(debtPix) : "";
-    const wedLabel = w.paymentDate && String(w.asOf || "").slice(0, 10) && w.paymentDate > String(w.asOf).slice(0, 10) ? t("morning_wed_projected") : t("morning_wed");
+    const wedLabel = t("dp_last_actual");
     const lines = dpLines(w.breakdown);
     const check = dpLines(w.wednesdayMorningCheck && w.wednesdayMorningCheck.lines);
     const checkNote = dpPublic(w.wednesdayMorningCheck && w.wednesdayMorningCheck.note);
     const recNote = dpPublic(w.recommendedNote) || dpPublic(w.restockStatus);
-    return `<h3>${esc(title)}</h3><div class="kpis sm">${kpi(wedLabel, total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_est"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}${recNote ? `<p class="hint">${esc(recNote)}</p>` : ""}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${dpAltLine(w)}${dpChecks(w)}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3>${checkNote ? `<p class="hint">${esc(checkNote)}</p>` : ""}<ul class="mouts">${check}</ul>` : ""}${dpPayoffText(w.payoff)}${dpOwnerBlock(store)}${dpPlan(w.payoff && w.payoff.plan)}`;
+    return `<h3>${esc(title)}</h3><div class="kpis sm">${kpi(wedLabel, total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_max_safe"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}<p class="hint">${esc(fill(t("dp_next_tbd"), { date: "23/12" }))}</p>${recNote ? `<p class="hint">${esc(recNote)}</p>` : ""}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${dpAltLine(w)}${dpChecks(w)}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3>${checkNote ? `<p class="hint">${esc(checkNote)}</p>` : ""}<ul class="mouts">${check}</ul>` : ""}${dpOwnerBlock(store)}`;
   }
   function dpFloorBits(store) {
     const w = store && store.weeklyPaydown;
@@ -1190,6 +1213,7 @@
         add(today, { key: "late:" + id, tone: "red", low: low, exclude: exclude, label: dpShortName(ob), amount: amt, count: 1, cash: each, dates: late.slice(-1), ob: ob, kind: "overdue" });
       }
       upcoming.forEach((d) => {
+        d = dpShiftClosed(d);
         const payHit = ob.category === "debt" ? payments.find((p) => p && p.date === d) : null;
         const paid = !!payHit;
         const show = payHit && dpNum(payHit.amount) != null ? dpNum(payHit.amount) : amt;
@@ -1212,7 +1236,7 @@
       if (dpParse(cursor).getDay() === 3) {
         const record = dpRecordExtra(store, cursor);
         const sug = record != null ? record : m.modelExtra;
-        if (sug != null) add(cursor, { key: "extra:" + cursor, tone: "blue", low: false, exclude: false, label: t("dp_cal_extra"), amount: sug, cash: sug, kind: "extra", approved: record != null, ob: null, date: cursor });
+        if (sug != null && dpNum(rule.weeklyExtraTarget) != null) add(cursor, { key: "extra:" + cursor, tone: "blue", low: false, exclude: false, label: t("dp_cal_extra"), amount: sug, cash: sug, kind: "extra", approved: record != null, ob: null, date: cursor });
       }
       cursor = dpAddDays(cursor, 1);
     }
@@ -1273,7 +1297,9 @@
         if (!date) return `<div class="calday pad"></div>`;
         const chips = byDate[date] || [];
         const cash = dpDayCash(chips);
-        return `<div class="calday${date === today ? " is-today" : ""}"><button type="button" class="calnum" data-store="${id}" data-calday="${date}">${Number(date.slice(8))}${date === today ? " · " + esc(t("dp_cal_today")) : ""}</button>${chips.map((c) => dpChipBtn(id, c)).join("")}${cash > 0 ? `<div class="caldtot">${esc(t("dp_cal_day"))} ${dpMoney(cash)}</div>` : ""}</div>`;
+        const mark = dpClosedDay(date) ? " closed" : (dpEveningDay(date) ? " evening" : "");
+        const tag = dpClosedDay(date) ? " · " + esc(t("cal_closed")) : (dpEveningDay(date) ? " · " + esc(t("cal_evening")) : (date === today ? " · " + esc(t("dp_cal_today")) : ""));
+        return `<div class="calday${date === today ? " is-today" : ""}${mark}"><button type="button" class="calnum" data-store="${id}" data-calday="${date}">${Number(date.slice(8))}${tag}</button>${chips.map((c) => dpChipBtn(id, c)).join("")}${cash > 0 ? `<div class="caldtot">${esc(t("dp_cal_day"))} ${dpMoney(cash)}</div>` : ""}</div>`;
       }).join("");
       const dates = week.filter(Boolean);
       const sum = dates.reduce((a, d) => a + dpDayCash(byDate[d] || []), 0);
@@ -1551,10 +1577,8 @@
     });
     const opts = (arr) => arr.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
     return `<details class="plan legacy"><summary>${esc(t("dp_legacy_title"))}</summary>
-      <p class="hint">${esc(t("dp_legacy_hint"))} ${esc(t("debt_sched_hint"))}</p>
-      <div class="kpis">${kpi(t("k_paid"), brl(paid, 0), t("shared_plan"), "good")}${kpi(t("plan_left"), brl(remaining(), 0), t("shared_plan"))}${kpi(t("k_weeks"), weeksLeft(), t("k_weeks_sub"))}</div>
-      ${bar(debtStart() ? paid / debtStart() * 100 : 0)}
-      <p class="flag">${esc(t("debt_flag"))}</p>
+      <p class="hint">${esc(t("shared_plan"))} ${esc(t("dp_no_active_plan"))}</p>
+      <div class="kpis">${kpi(t("k_debt") + " · " + t("bar"), brl(D.debt.bar, 0), "16/12/2026")}${kpi(t("k_debt") + " · " + t("vila"), brl(D.debt.vila, 0), "16/12/2026")}</div>
       <p class="hint">${esc(t("dp_paid_off"))}</p>
       <h3>${esc(t("debt_log"))}</h3><form id="payf" class="row">
       <div><label>${esc(t("debt_date"))}</label><input type="date" name="date" value="${next}" required></div>
@@ -1563,7 +1587,6 @@
       <div><label>${esc(t("debt_store"))}</label><select name="store"><option value="bar">${esc(t("bar"))}</option><option value="vila">${esc(t("vila"))}</option></select></div>
       <div class="btncell"><button class="primary" type="submit">${esc(t("debt_add"))}</button></div></form>
       ${pays.length ? "" : `<p class="hint">${esc(t("debt_none"))}</p>`}
-      ${table([t("wk"), t("wk_of"), t("pay"), t("bal"), t("status")], sched, "compact")}
       ${src(D.debt.source, D.debt.asOf)}</details>`;
   }
   function dpColumn(store, meta) {
