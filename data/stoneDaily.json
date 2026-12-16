@@ -1,134 +1,68 @@
 {
-  "source": "Stone extrato CSV (Barcarena to 15/12 08:08, Vila to 15/12 00:03) + Stone home reading 15/12 about 11:12",
+  "source": "Stone extrato CSV (Barcarena to 15/12 22:42, Vila to 15/12 21:40) + Stone home reading 16/12 about 07:56",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-15",
-      "asOf": "2026-12-15T11:12:00-03:00",
-      "bankBalance": 7232.51,
+      "date": "2026-12-16",
+      "asOf": "2026-12-16T07:56:00-03:00",
+      "bankBalance": 7318.44,
       "reserva": null,
-      "sales7d": 12850.86,
+      "sales7d": 13426.7,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-14",
-      "yesterdayIn": 1301.77,
+      "yesterdayDate": "2026-12-15",
+      "yesterdayIn": 1235.42,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 1264.0,
-      "yesterdayNet": 37.77,
+      "yesterdayOut": 1016.1,
+      "yesterdayNet": 219.32,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Staff: Vanderson",
-            "pt": "Equipe: Vanderson"
+            "en": "Supplier: Mercurio Alimentos (chicken breast and bacon)",
+            "pt": "Fornecedor: Mercurio Alimentos (peito de frango e bacon)"
           },
-          "amount": 280.0
+          "amount": 788.1
         },
         {
           "label": {
-            "en": "Unmapped payee: Matheus (role unknown)",
-            "pt": "Beneficiário sem mapeamento: Matheus (papel desconhecido)"
+            "en": "Staff: Mayke",
+            "pt": "Equipe: Mayke"
           },
-          "amount": 197.0
-        },
-        {
-          "label": {
-            "en": "Staff: Kleymyson",
-            "pt": "Equipe: Kleymyson"
-          },
-          "amount": 165.0
-        },
-        {
-          "label": {
-            "en": "Staff: Luiz",
-            "pt": "Equipe: Luiz"
-          },
-          "amount": 120.0
-        },
-        {
-          "label": {
-            "en": "Staff: Jadson",
-            "pt": "Equipe: Jadson"
-          },
-          "amount": 120.0
-        },
-        {
-          "label": {
-            "en": "Staff: Yan",
-            "pt": "Equipe: Yan"
-          },
-          "amount": 120.0
-        },
-        {
-          "label": {
-            "en": "Staff: Ketelley",
-            "pt": "Equipe: Ketelley"
-          },
-          "amount": 90.0
-        },
-        {
-          "label": {
-            "en": "Unmapped payee: Emilly (role unknown)",
-            "pt": "Beneficiário sem mapeamento: Emilly (papel desconhecido)"
-          },
-          "amount": 90.0
-        },
-        {
-          "label": {
-            "en": "Staff: Luis",
-            "pt": "Equipe: Luis"
-          },
-          "amount": 82.0
+          "amount": 228.0
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-14T07:17:00-03:00",
-        "until": "2026-12-15T11:12:00-03:00",
-        "cutoffNote": {
-          "en": "After the last row of the 14/12 pull. Times are Belém time as stamped in the Stone CSV.",
-          "pt": "Depois da última linha da coleta de 14/12. Horários em Belém como no CSV da Stone."
-        },
-        "openingBalance": 6459.75,
-        "closingBalance": 7232.51,
-        "moneyIn": 1254.76,
-        "salesIn": 1254.76,
+        "since": "2026-12-15T08:08:00-03:00",
+        "until": "2026-12-16T07:56:00-03:00",
+        "openingBalance": 7232.51,
+        "closingBalance": 7318.44,
+        "moneyIn": 1102.03,
+        "salesIn": 1102.03,
         "nonSalesIn": 0.0,
-        "moneyInCount": 17,
-        "moneyOut": 482.0,
-        "outflowCount": 3,
+        "moneyInCount": 16,
+        "moneyOut": 1016.1,
+        "outflowCount": 2,
         "outflows": [
           {
-            "date": "2026-12-14",
-            "time": "08:37",
+            "date": "2026-12-15",
+            "time": "16:43",
             "label": {
-              "en": "Staff: Vanderson",
-              "pt": "Equipe: Vanderson"
+              "en": "Supplier: Mercurio Alimentos",
+              "pt": "Fornecedor: Mercurio Alimentos"
             },
-            "amount": 280.0
+            "amount": 788.1
           },
           {
-            "date": "2026-12-14",
-            "time": "09:00",
+            "date": "2026-12-15",
+            "time": "17:29",
             "label": {
-              "en": "Staff: Yan",
-              "pt": "Equipe: Yan"
+              "en": "Staff: Mayke",
+              "pt": "Equipe: Mayke"
             },
-            "amount": 120.0
-          },
-          {
-            "date": "2026-12-14",
-            "time": "23:42",
-            "label": {
-              "en": "Staff: Luis",
-              "pt": "Equipe: Luis"
-            },
-            "amount": 82.0
+            "amount": 228.0
           }
         ],
-        "net": 772.76,
-        "note": {
-          "en": "Balance +R$ 772,76 since the 14/12 pull: sales in R$ 1.254,76 (17 receipts), out R$ 482,00 to mapped staff. No Boutique, owner, rent, gas or utility payment.",
-          "pt": "Saldo +R$ 772,76 desde a coleta de 14/12: vendas R$ 1.254,76 (17 recebimentos), saídas R$ 482,00 para equipe mapeada. Nenhum pagamento de Boutique, retirada, aluguel, gás ou contas."
-        }
+        "net": 85.93
       },
       "lastWednesday": {
         "date": "2026-12-09",
@@ -140,15 +74,20 @@
       },
       "thisWednesday": {
         "date": "2026-12-16",
-        "projected": true,
-        "maxSafeDebtPayment": 3418.35,
-        "recommendedDebtPix": 3410.0,
+        "projected": false,
+        "maxSafeDebtPayment": 2999.44,
+        "recommendedDebtPix": 2990.0,
         "restockPix": 2319.0,
-        "recommendedTotalPix": 5729.0,
+        "recommendedTotalPix": 5309.0,
+        "maxTotalPix": 5318.44,
+        "restockStatus": {
+          "en": "Estimated until Manager: Lucas sends the Boutique totals",
+          "pt": "Estimativa até o Gerente: Lucas enviar os totais da Boutique"
+        },
         "bindingConstraint": {
-          "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 7.737,35 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 3.418,35. Up from R$ 3.289,49 yesterday: Monday closed R$ 117,27 above projection because the assumed gas (R$ 216,00, still in the forecast) was not paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 7.737,35 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 3.418,35. Acima dos R$ 3.289,49 de ontem: a segunda fechou R$ 117,27 acima da projeção porque o gás assumido (R$ 216,00, ainda na previsão) não foi pago."
+          "id": "wednesdayMorningCash",
+          "en": "Cash in Stone this morning R$ 7.318,44 less the estimated restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 2.999,44. The Pix leaves this morning before today's sales land, so this is tighter than the week-to-next-Wednesday result (R$ 3.834,22). Every R$ 1 the real Boutique order is above R$ 2.319,00 lowers the debt part by R$ 1.",
+          "pt": "Saldo na Stone hoje de manhã R$ 7.318,44 menos a reposição estimada R$ 2.319,00 menos o piso de R$ 2.000,00 = R$ 2.999,44. O Pix sai de manhã, antes das vendas do dia, então isso aperta mais que o resultado da semana até a próxima quarta (R$ 3.834,22). Cada R$ 1 que o pedido real da Boutique passar de R$ 2.319,00 reduz a parte da dívida em R$ 1."
         }
       },
       "debtRemaining": 19280.0,
@@ -157,16 +96,12 @@
         19280.0
       ],
       "nextWednesday": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "projected": true,
-        "maxSafeDebtPayment": 3418.35,
-        "recommendedDebtPix": 3410.0,
-        "restockPix": 2319.0,
-        "recommendedTotalPix": 5729.0,
-        "bindingConstraint": {
-          "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 7.737,35 less restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 3.418,35. Up from R$ 3.289,49 yesterday: Monday closed R$ 117,27 above projection because the assumed gas (R$ 216,00, still in the forecast) was not paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 7.737,35 menos reposição R$ 2.319,00 menos piso R$ 2.000,00 = R$ 3.418,35. Acima dos R$ 3.289,49 de ontem: a segunda fechou R$ 117,27 acima da projeção porque o gás assumido (R$ 216,00, ainda na previsão) não foi pago."
+        "weeklyCapacity4WeekAverage": 399.6,
+        "note": {
+          "en": "Projected from the 4-week average capacity R$ 399,60; recomputed next Wednesday morning from the real balance.",
+          "pt": "Projeção pela capacidade média de 4 semanas R$ 399,60; recalculado na próxima quarta de manhã com o saldo real."
         }
       },
       "debtPendingConfirmation": {
@@ -180,142 +115,48 @@
         "en": "Reserva not activated / not shown for this account.",
         "pt": "Reserva não ativada / não aparece nesta conta."
       },
-      "earlyPayout": "off (no anticipation active)"
+      "earlyPayout": "off (no anticipation active)",
+      "sales7dPrevPull": 12850.86,
+      "moneyIn7d": 13646.06,
+      "moneyInPrior7d": 13185.76,
+      "moneyIn7dChange": 0.0349
     },
     {
       "id": "vila",
-      "date": "2026-12-15",
-      "asOf": "2026-12-15T11:12:00-03:00",
-      "bankBalance": 1636.03,
+      "date": "2026-12-16",
+      "asOf": "2026-12-16T07:56:00-03:00",
+      "bankBalance": 2486.12,
       "reserva": null,
-      "sales7d": 5917.59,
+      "sales7d": 5564.65,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-14",
-      "yesterdayIn": 742.13,
+      "yesterdayDate": "2026-12-15",
+      "yesterdayIn": 850.09,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 1710.0,
-      "yesterdayNet": -967.87,
+      "yesterdayOut": 669.32,
+      "yesterdayNet": 180.77,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Manager: Thiago",
-            "pt": "Gerente: Thiago"
+            "en": "Energy: Equatorial (two R$ 527,26 attempts came back, net 0)",
+            "pt": "Energia: Equatorial (duas tentativas de R$ 527,26 voltaram, líquido 0)"
           },
-          "amount": 975.0
-        },
-        {
-          "label": {
-            "en": "Supplies buyer: Adan (supplier)",
-            "pt": "Comprador de insumos: Adan (fornecedor)"
-          },
-          "amount": 349.0
-        },
-        {
-          "label": {
-            "en": "Staff: Artur",
-            "pt": "Equipe: Artur"
-          },
-          "amount": 160.0
-        },
-        {
-          "label": {
-            "en": "Staff: Gustavo",
-            "pt": "Equipe: Gustavo"
-          },
-          "amount": 126.0
-        },
-        {
-          "label": {
-            "en": "Unmapped payee: Jailton (role unknown)",
-            "pt": "Beneficiário sem mapeamento: Jailton (papel desconhecido)"
-          },
-          "amount": 71.99
-        },
-        {
-          "label": {
-            "en": "Staff: Adiel",
-            "pt": "Equipe: Adiel"
-          },
-          "amount": 28.01
+          "amount": 669.32
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-14T07:17:00-03:00",
-        "until": "2026-12-15T11:12:00-03:00",
-        "cutoffNote": {
-          "en": "After the last row of the 14/12 pull. Times are Belém time as stamped in the Stone CSV.",
-          "pt": "Depois da última linha da coleta de 14/12. Horários em Belém como no CSV da Stone."
-        },
-        "openingBalance": 2298.22,
-        "closingBalance": 1636.03,
-        "moneyIn": 742.13,
-        "salesIn": 742.13,
+        "since": "2026-12-15T00:03:00-03:00",
+        "until": "2026-12-16T07:56:00-03:00",
+        "openingBalance": 1636.03,
+        "closingBalance": 2486.12,
+        "moneyIn": 850.09,
+        "salesIn": 850.09,
         "nonSalesIn": 0.0,
-        "moneyInCount": 8,
-        "moneyOut": 1404.32,
-        "outflowCount": 6,
-        "outflows": [
-          {
-            "date": "2026-12-14",
-            "time": "08:41",
-            "label": {
-              "en": "Staff: Gustavo",
-              "pt": "Equipe: Gustavo"
-            },
-            "amount": 126.0
-          },
-          {
-            "date": "2026-12-14",
-            "time": "18:27",
-            "label": {
-              "en": "Staff: Artur",
-              "pt": "Equipe: Artur"
-            },
-            "amount": 160.0
-          },
-          {
-            "date": "2026-12-14",
-            "time": "21:02",
-            "label": {
-              "en": "Staff: Adiel",
-              "pt": "Equipe: Adiel"
-            },
-            "amount": 28.01
-          },
-          {
-            "date": "2026-12-14",
-            "time": "21:47",
-            "label": {
-              "en": "Unmapped payee: Jailton (role unknown)",
-              "pt": "Beneficiário sem mapeamento: Jailton (papel desconhecido)"
-            },
-            "amount": 71.99
-          },
-          {
-            "date": "2026-12-14",
-            "time": "22:43",
-            "label": {
-              "en": "Supplies buyer: Adan (supplier)",
-              "pt": "Comprador de insumos: Adan (fornecedor)"
-            },
-            "amount": 349.0
-          },
-          {
-            "date": "2026-12-15",
-            "time": "00:03",
-            "label": {
-              "en": "Energy: Equatorial",
-              "pt": "Energia: Equatorial"
-            },
-            "amount": 669.32
-          }
-        ],
-        "net": -662.19,
-        "note": {
-          "en": "Balance -R$ 662,19 since the 14/12 pull: sales in R$ 742,13 (8 receipts), out R$ 1.404,32. Energy paid R$ 669,32 at 15/12 00:03; two R$ 527,26 attempts were returned (net R$ 0,00, excluded).",
-          "pt": "Saldo -R$ 662,19 desde a coleta de 14/12: vendas R$ 742,13 (8 recebimentos), saídas R$ 1.404,32. Energia paga R$ 669,32 em 15/12 00h03; duas tentativas de R$ 527,26 voltaram (líquido R$ 0,00, excluídas)."
-        }
+        "moneyInCount": 13,
+        "moneyOut": 0.0,
+        "outflowCount": 0,
+        "outflows": [],
+        "net": 850.09
       },
       "lastWednesday": {
         "date": "2026-12-09",
@@ -327,15 +168,20 @@
       },
       "thisWednesday": {
         "date": "2026-12-16",
-        "projected": true,
-        "maxSafeDebtPayment": 375.99,
-        "recommendedDebtPix": 370.0,
+        "projected": false,
+        "maxSafeDebtPayment": 859.12,
+        "recommendedDebtPix": 850.0,
         "restockPix": 627.0,
-        "recommendedTotalPix": 997.0,
+        "recommendedTotalPix": 1477.0,
+        "maxTotalPix": 1486.12,
+        "restockStatus": {
+          "en": "Estimated until Manager: Lucas sends the Boutique totals",
+          "pt": "Estimativa até o Gerente: Lucas enviar os totais da Boutique"
+        },
         "bindingConstraint": {
-          "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 2.002,99 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 375,99. Down from R$ 800,25 yesterday: Monday money in R$ 742,13 (R$ 920,25 a day assumed) and R$ 735,00 of Monday payments; energy is paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.002,99 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 375,99. Abaixo dos R$ 800,25 de ontem: entradas de segunda R$ 742,13 (R$ 920,25 por dia assumidos) e R$ 735,00 de pagamentos na segunda; a energia está paga."
+          "id": "wednesdayMorningCash",
+          "en": "Cash in Stone this morning R$ 2.486,12 less the estimated restock R$ 627,00 less the R$ 1.000,00 floor = R$ 859,12. The Pix leaves this morning before today's sales land, so this is tighter than the week-to-next-Wednesday result (R$ 3.491,02). Every R$ 1 the real Boutique order is above R$ 627,00 lowers the debt part by R$ 1.",
+          "pt": "Saldo na Stone hoje de manhã R$ 2.486,12 menos a reposição estimada R$ 627,00 menos o piso de R$ 1.000,00 = R$ 859,12. O Pix sai de manhã, antes das vendas do dia, então isso aperta mais que o resultado da semana até a próxima quarta (R$ 3.491,02). Cada R$ 1 que o pedido real da Boutique passar de R$ 627,00 reduz a parte da dívida em R$ 1."
         }
       },
       "debtRemaining": 3515.0,
@@ -344,16 +190,12 @@
         3515.0
       ],
       "nextWednesday": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "projected": true,
-        "maxSafeDebtPayment": 375.99,
-        "recommendedDebtPix": 370.0,
-        "restockPix": 627.0,
-        "recommendedTotalPix": 997.0,
-        "bindingConstraint": {
-          "id": "wednesdayMorningProjected",
-          "en": "Projected cash Wednesday 16/12 morning R$ 2.002,99 less restock R$ 627,00 less the R$ 1.000,00 floor = R$ 375,99. Down from R$ 800,25 yesterday: Monday money in R$ 742,13 (R$ 920,25 a day assumed) and R$ 735,00 of Monday payments; energy is paid.",
-          "pt": "Caixa projetado na manhã de quarta 16/12 R$ 2.002,99 menos reposição R$ 627,00 menos piso R$ 1.000,00 = R$ 375,99. Abaixo dos R$ 800,25 de ontem: entradas de segunda R$ 742,13 (R$ 920,25 por dia assumidos) e R$ 735,00 de pagamentos na segunda; a energia está paga."
+        "weeklyCapacity4WeekAverage": 1428.55,
+        "note": {
+          "en": "Projected from the 4-week average capacity R$ 1.428,55; recomputed next Wednesday morning from the real balance.",
+          "pt": "Projeção pela capacidade média de 4 semanas R$ 1.428,55; recalculado na próxima quarta de manhã com o saldo real."
         }
       },
       "reservaLastKnown": 2043.97,
@@ -369,7 +211,11 @@
       "sales7dNote": {
         "en": "Antecipação ativa: card sales land daily.",
         "pt": "Antecipação ativa: vendas no cartão caem diariamente."
-      }
+      },
+      "sales7dPrevPull": 5917.59,
+      "moneyIn7d": 6728.33,
+      "moneyInPrior7d": 8554.5,
+      "moneyIn7dChange": -0.2135
     }
   ]
 }
