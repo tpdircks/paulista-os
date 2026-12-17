@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-16",
+  asOf: "2026-12-17",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,28 +9740,64 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-  "date": "2026-12-16",
-  "source": "Stone reading 16/12/2026, 07:56 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
-  "bar": 7318.44,
-  "vila": 2486.12,
+  "date": "2026-12-17",
+  "source": "Stone reading 17/12/2026, 06:55 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
+  "bar": 3404.0,
+  "vila": 1686.2,
   "moves": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "store": "bar",
       "type": "out",
       "category": "suppliers",
-      "label": "Fornecedor: Mercurio Alimentos / Supplier: Mercurio Alimentos (16:43)",
-      "amount": 788.1,
-      "source": "Stone extrato 16/12/2026"
+      "label": "Fornecedor: Boutique dos Frios / Supplier: Boutique dos Frios (16:29)",
+      "amount": 4789.0,
+      "source": "Stone extrato 17/12/2026"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "store": "bar",
       "type": "out",
-      "category": "people",
-      "label": "Equipe: Mayke / Staff: Mayke (17:29)",
-      "amount": 228.0,
-      "source": "Stone extrato 16/12/2026"
+      "category": "other",
+      "label": "Troco/devolução a cliente: Vanessa (pequeno) / Customer change/refund: Vanessa (small) (23:21)",
+      "amount": 5.01,
+      "source": "Stone extrato 17/12/2026"
+    },
+    {
+      "date": "2026-12-16",
+      "store": "vila",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor: Boutique dos Frios / Supplier: Boutique dos Frios (16:26)",
+      "amount": 1262.0,
+      "source": "Stone extrato 17/12/2026"
+    },
+    {
+      "date": "2026-12-16",
+      "store": "vila",
+      "type": "out",
+      "category": "other",
+      "label": "Comprador de insumos: Adan / Supplies buyer: Adan (16:53)",
+      "amount": 520.0,
+      "source": "Stone extrato 17/12/2026"
+    },
+    {
+      "date": "2026-12-16",
+      "store": "vila",
+      "type": "out",
+      "category": "utilities",
+      "label": "Gás: Vitinho Gás / Gas: Vitinho Gás (18:11)",
+      "amount": 216.0,
+      "source": "Stone extrato 17/12/2026"
+    },
+    {
+      "date": "2026-12-16",
+      "store": "vila",
+      "type": "out",
+      "category": "other",
+      "label": "Pix pequeno: Douglas (troco/devolução) / Small Pix: Douglas (change/refund) (18:27)",
+      "amount": 27.0,
+      "source": "Stone extrato 17/12/2026"
     }
   ]
 },
@@ -10174,7 +10210,7 @@ window.PDATA = {
     ]
   }
 },
-  debt: { asOf: "2026-12-16", source: "Receipts from Manager: Lucas, afternoon 16/12. Stone extrato check pending 17/12.", bar: 16625, vila: 3015, loans: 0,
+  debt: { asOf: "2026-12-16", source: "Receipts from Manager: Lucas, afternoon 16/12. Stone extrato confirms the Pix (checked 17/12).", bar: 16625, vila: 3015, loans: 0,
     weekly: 0, start: "2026-12-23",
     drinks: { name: "Beverage supplier: Jonas", amount: null, store: "separate", vila: null, bar: null, range: "Unverified 03/11 figure. Not part of the current Boutique debt.", terms: "Do not use the old R$ 1.752 balance." },
     onlyTheseTwo: false, paidOff: ["Mateus Supermercados", "Atacadão"], paidOffNote: "The 03/11 note is stale. Current Boutique debt is per store: Barcarena R$ 16.625,00 and Vila R$ 3.015,00." },
@@ -10218,7 +10254,7 @@ window.PDATA = {
     { k: "rates", store: "bar", en: "Day rates, Manager: Lucas 15/12. Barcarena counter R$ 60 weekday / R$ 70 weekend. Barcarena kitchen: Kitchen: Thiago R$ 125, Kitchen: Felipe R$ 110, Kitchen: Jadson R$ 100, Kitchen: Yan R$ 100, Kitchen: Artur R$ 80 to R$ 90. Two counter attendants asked to leave this week.", pt: "Diárias, Gerente: Lucas 15/12. Balcão da Barcarena R$ 60 dia de semana / R$ 70 fim de semana. Cozinha da Barcarena: Cozinha: Thiago R$ 125, Cozinha: Felipe R$ 110, Cozinha: Jadson R$ 100, Cozinha: Yan R$ 100, Cozinha: Artur R$ 80 a R$ 90. Dois atendentes de balcão pediram para sair esta semana." },
     { k: "ratesvila", store: "vila", en: "Day rates, Manager: Lucas 15/12. Vila kitchen: Kitchen: Thiago R$ 125, Kitchen: Arthur R$ 90. Counter: Ruan R$ 70 (R$ 60 plus R$ 10 transport). Motoboy Vila R$ 15 to R$ 20 plus delivery fees. Barcarena motoboy R$ 30 to R$ 35 plus delivery fees.", pt: "Diárias, Gerente: Lucas 15/12. Cozinha da Vila: Cozinha: Thiago R$ 125, Cozinha: Arthur R$ 90. Balcão: Ruan R$ 70 (R$ 60 mais R$ 10 de transporte). Motoboy da Vila R$ 15 a R$ 20 mais taxa de entrega. Motoboy da Barcarena R$ 30 a R$ 35 mais taxa de entrega." },
     { k: "marketing", store: "bar", en: "Print: one-sided 10x15 insert per store and a 5x4 cm magnet per store. Rejected: business magnet, 9x5, two-sided insert, lunch offer. Google reviews: no incentives, and never ask only for 5 stars. The R$ 10 reward is only for joining the WhatsApp list or following on Instagram.", pt: "Impressão: encarte 10x15 de um lado por loja e um ímã 5x4 cm por loja. Recusado: ímã comercial, 9x5, encarte frente e verso, oferta de almoço. Avaliações no Google: sem incentivo, e nunca pedir só 5 estrelas. A recompensa de R$ 10 é só para entrar na lista de WhatsApp ou seguir no Instagram." },
-    { k: "draw14", store: "bar", en: "Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. Monday 14/12 was R$ 0,00. Planned Monday 21/12 is R$ 1.500,00, under the R$ 1.800/week cap. Wednesday 16/12 Pix went out per receipt at 16:29: R$ 4.789,00 = order R$ 2.134,00 plus debt R$ 2.655,00. Stone extrato check is pending 17/12.", pt: "Owner: Troy e Owner: Paula não fizeram retirada para acelerar a dívida. Segunda 14/12 foi R$ 0,00. A segunda 21/12 está planejada em R$ 1.500,00, abaixo do limite de R$ 1.800/semana. O Pix de quarta 16/12 saiu segundo o recibo às 16h29: R$ 4.789,00 = pedido R$ 2.134,00 mais dívida R$ 2.655,00. A conferência do extrato da Stone fica para 17/12." },
+    { k: "draw14", store: "bar", en: "Owner: Troy and Owner: Paula are taking no draw this week to speed up the debt. Monday 14/12 was R$ 0,00. Planned Monday 21/12 is R$ 1.500,00, under the R$ 1.800/week cap. Wednesday 16/12 Pix went out per receipt at 16:29: R$ 4.789,00 = order R$ 2.134,00 plus debt R$ 2.655,00. Stone extrato confirms the Pix (checked 17/12).", pt: "Owner: Troy e Owner: Paula não fizeram retirada para acelerar a dívida. Segunda 14/12 foi R$ 0,00. A segunda 21/12 está planejada em R$ 1.500,00, abaixo do limite de R$ 1.800/semana. O Pix de quarta 16/12 saiu segundo o recibo às 16h29: R$ 4.789,00 = pedido R$ 2.134,00 mais dívida R$ 2.655,00. O extrato da Stone confirma o Pix (conferido em 17/12)." },
     { k: "vilaenergy", archive: true, store: "vila", en: "Energy: Equatorial at Vila is R$ 669,00, about 10 days overdue. The utility usually tolerates 20 to 30 days before cutting. Plan: pay after weekend sales, Sunday 13/12 or Monday 14/12. Manager: Lucas, Lideres, 09/12.", pt: "Energia: Equatorial na Vila é R$ 669,00, cerca de 10 dias em atraso. A concessionária costuma tolerar 20 a 30 dias antes de cortar. Plano: pagar depois das vendas do fim de semana, domingo 13/12 ou segunda 14/12. Gerente: Lucas, Lideres, 09/12." },
     { k: "sales08", archive: true, store: "bar", en: "Tuesday 08/12 was about 18 orders. Manager: Lucas is checking. Manager: Lucas, 09/12.", pt: "Terça 08/12 teve cerca de 18 pedidos. O Gerente: Lucas está conferindo. Gerente: Lucas, 09/12." },
     { k: "boutique", archive: true, store: "both", en: "Boutique got R$ 19.550 in Oct (Bar 13.900 + Vila 5.650) and the debt is still R$ 32.724. The R$ 1.000/week must be on top of weekly purchases.", pt: "A Boutique recebeu R$ 19.550 em outubro (Bar 13.900 + Vila 5.650) e a dívida segue R$ 32.724. Os R$ 1.000/semana têm que ser além das compras da semana." },

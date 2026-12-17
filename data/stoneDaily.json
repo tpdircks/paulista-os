@@ -1,76 +1,77 @@
 {
-  "source": "Stone extrato CSV (Barcarena to 15/12 22:42, Vila to 15/12 21:40) + Stone home reading 16/12 about 07:56",
+  "source": "Stone extrato CSV (Barcarena to 17/12 03:12, Vila to 16/12 22:31) + Stone home reading 17/12 about 06:55",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-16",
-      "asOf": "2026-12-16T07:56:00-03:00",
-      "bankBalance": 7318.44,
+      "date": "2026-12-17",
+      "asOf": "2026-12-17T06:55:00-03:00",
+      "bankBalance": 3404.0,
       "reserva": null,
-      "sales7d": 13426.7,
+      "sales7d": 13190.75,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-15",
-      "yesterdayIn": 1235.42,
-      "yesterdayInSales": true,
-      "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 1016.1,
-      "yesterdayNet": 219.32,
+      "yesterdayDate": "2026-12-16",
+      "yesterdayIn": 800.35,
+      "yesterdayInSales": false,
+      "yesterdayNonSalesIn": 55.6,
+      "yesterdayOut": 4794.01,
+      "yesterdayNet": -3993.66,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Supplier: Mercurio Alimentos (chicken breast and bacon)",
-            "pt": "Fornecedor: Mercurio Alimentos (peito de frango e bacon)"
+            "en": "Supplier: Boutique dos Frios (planned Wednesday Pix: order R$ 2.134,00 + debt R$ 2.655,00 per receipt)",
+            "pt": "Fornecedor: Boutique dos Frios (Pix de quarta planejado: pedido R$ 2.134,00 + dívida R$ 2.655,00 segundo recibo)"
           },
-          "amount": 788.1
+          "amount": 4789.0
         },
         {
           "label": {
-            "en": "Staff: Mayke",
-            "pt": "Equipe: Mayke"
+            "en": "Customer change/refund: Vanessa (small)",
+            "pt": "Troco/devolução a cliente: Vanessa (pequeno)"
           },
-          "amount": 228.0
+          "amount": 5.01
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-15T08:08:00-03:00",
-        "until": "2026-12-16T07:56:00-03:00",
-        "openingBalance": 7232.51,
-        "closingBalance": 7318.44,
-        "moneyIn": 1102.03,
-        "salesIn": 1102.03,
-        "nonSalesIn": 0.0,
-        "moneyInCount": 16,
-        "moneyOut": 1016.1,
+        "since": "2026-12-16T07:56:00-03:00",
+        "until": "2026-12-17T06:55:00-03:00",
+        "openingBalance": 7318.44,
+        "closingBalance": 3404.0,
+        "moneyIn": 879.57,
+        "salesIn": 823.97,
+        "nonSalesIn": 55.6,
+        "moneyInCount": 12,
+        "moneyOut": 4794.01,
         "outflowCount": 2,
         "outflows": [
           {
-            "date": "2026-12-15",
-            "time": "16:43",
+            "date": "2026-12-16",
+            "time": "16:29",
             "label": {
-              "en": "Supplier: Mercurio Alimentos",
-              "pt": "Fornecedor: Mercurio Alimentos"
+              "en": "Supplier: Boutique dos Frios (planned Wednesday Pix: order R$ 2.134,00 + debt R$ 2.655,00 per receipt)",
+              "pt": "Fornecedor: Boutique dos Frios (Pix de quarta planejado: pedido R$ 2.134,00 + dívida R$ 2.655,00 segundo recibo)"
             },
-            "amount": 788.1
+            "amount": 4789.0
           },
           {
-            "date": "2026-12-15",
-            "time": "17:29",
+            "date": "2026-12-16",
+            "time": "23:21",
             "label": {
-              "en": "Staff: Mayke",
-              "pt": "Equipe: Mayke"
+              "en": "Customer change/refund: Vanessa (small)",
+              "pt": "Troco/devolução a cliente: Vanessa (pequeno)"
             },
-            "amount": 228.0
+            "amount": 5.01
           }
         ],
-        "net": 85.93
+        "net": -3914.44
       },
       "lastWednesday": {
-        "date": "2026-12-09",
-        "boutiquePix": 2319.0,
-        "restockEstimated": 1869.0,
-        "debtPortionEstimated": 450.0,
-        "receivedReportedByLucas": 1869.0,
-        "splitStatus": "reported-by-lucas"
+        "date": "2026-12-16",
+        "boutiquePix": 4789.0,
+        "restockEstimated": 2134.0,
+        "debtPortionEstimated": 2655.0,
+        "receivedReportedByLucas": 2134.0,
+        "splitStatus": "receipt-from-lucas",
+        "stoneVerified": true
       },
       "thisWednesday": {
         "date": "2026-12-16",
@@ -81,8 +82,8 @@
         "recommendedTotalPix": 4789.0,
         "maxTotalPix": 5318.44,
         "restockStatus": {
-          "en": "Paid per receipt from Manager: Lucas. Stone extrato check pending 17/12.",
-          "pt": "Pago segundo recibo do Gerente: Lucas. Conferência do extrato da Stone pendente em 17/12."
+          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12).",
+          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12)."
         },
         "bindingConstraint": {
           "id": "wednesdayMorningCash",
@@ -93,7 +94,8 @@
           "totalPix": 4789.0,
           "restock": 2134.0,
           "debt": 2655.0,
-          "stoneVerified": false
+          "stoneVerified": true,
+          "stoneTime": "16:29"
         }
       },
       "debtRemaining": 16625.0,
@@ -104,10 +106,22 @@
       "nextWednesday": {
         "date": "2026-12-23",
         "projected": true,
-        "weeklyCapacity4WeekAverage": 399.6,
-        "note": {
-          "en": "Projected from the 4-week average capacity R$ 399,60; recomputed next Wednesday morning from the real balance.",
-          "pt": "Projeção pela capacidade média de 4 semanas R$ 399,60; recalculado na próxima quarta de manhã com o saldo real."
+        "decision": "Owner: Troy decides on the morning of 23/12",
+        "maxSafeDebtPayment": 0.0,
+        "recommendedDebtPix": 0.0,
+        "restockPix": 2134.0,
+        "recommendedTotalPix": 2134.0,
+        "floor": 3500.0,
+        "projectedMorningCash": 3925.61,
+        "weeklyCapacity4WeekAverage": 959.89,
+        "bindingConstraint": {
+          "id": "januaryFloor",
+          "en": "January floor. Projected cash on Wednesday 23/12 morning R$ 3.925,61 (balance R$ 3.404,00 plus 6 days of expected sales, less bills, weekly variable spend and the R$ 1.500,00 owner draw on 21/12). Less the estimated restock R$ 2.134,00 that leaves R$ 1.791,61, which is R$ 1.708,39 under the R$ 3.500,00 January floor. So no debt payment fits on 23/12, and even the restock alone dips under the floor. Skipping the 21/12 owner draw would still leave it R$ 208,39 under the floor.",
+          "pt": "Piso de janeiro. Caixa projetado na manhã de quarta 23/12 R$ 3.925,61 (saldo R$ 3.404,00 mais 6 dias de vendas esperadas, menos contas, gastos variáveis da semana e a retirada de R$ 1.500,00 em 21/12). Menos a reposição estimada R$ 2.134,00 sobram R$ 1.791,61, R$ 1.708,39 abaixo do piso de janeiro de R$ 3.500,00. Então nenhum pagamento da dívida cabe em 23/12, e até a reposição sozinha fica abaixo do piso. Sem a retirada de 21/12 ainda ficaria R$ 208,39 abaixo do piso."
+        },
+        "restockStatus": {
+          "en": "Estimated from the 16/12 receipt order; real total from Manager: Lucas before the Pix",
+          "pt": "Estimado pelo pedido do recibo de 16/12; total real do Gerente: Lucas antes do Pix"
         }
       },
       "debtPendingConfirmation": {
@@ -122,55 +136,115 @@
         "pt": "Reserva não ativada / não aparece nesta conta."
       },
       "earlyPayout": "off (no anticipation active)",
-      "sales7dPrevPull": 12850.86,
-      "moneyIn7d": 13646.06,
-      "moneyInPrior7d": 13185.76,
-      "moneyIn7dChange": 0.0349
+      "sales7dPrevPull": 13426.7,
+      "moneyIn7d": 13890.14,
+      "moneyInPrior7d": 12712.1,
+      "moneyIn7dChange": 0.0927,
+      "yesterdaySalesIn": 744.75
     },
     {
       "id": "vila",
-      "date": "2026-12-16",
-      "asOf": "2026-12-16T07:56:00-03:00",
-      "bankBalance": 2486.12,
+      "date": "2026-12-17",
+      "asOf": "2026-12-17T06:55:00-03:00",
+      "bankBalance": 1686.2,
       "reserva": null,
-      "sales7d": 5564.65,
+      "sales7d": 5847.57,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-15",
-      "yesterdayIn": 850.09,
+      "yesterdayDate": "2026-12-16",
+      "yesterdayIn": 1225.08,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 669.32,
-      "yesterdayNet": 180.77,
+      "yesterdayOut": 2025.0,
+      "yesterdayNet": -799.92,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Energy: Equatorial (two R$ 527,26 attempts came back, net 0)",
-            "pt": "Energia: Equatorial (duas tentativas de R$ 527,26 voltaram, líquido 0)"
+            "en": "Supplier: Boutique dos Frios (planned Wednesday Pix: order R$ 762,00 + debt R$ 500,00 per receipt)",
+            "pt": "Fornecedor: Boutique dos Frios (Pix de quarta planejado: pedido R$ 762,00 + dívida R$ 500,00 segundo recibo)"
           },
-          "amount": 669.32
+          "amount": 1262.0
+        },
+        {
+          "label": {
+            "en": "Supplies buyer: Adan (R$ 520,00; likely the Kitchen: Thiago advance authorized 16/12, sent to this Pix; to confirm)",
+            "pt": "Comprador de insumos: Adan (R$ 520,00; provavelmente o adiantamento da Cozinha: Thiago autorizado em 16/12, enviado para este Pix; a confirmar)"
+          },
+          "amount": 520.0
+        },
+        {
+          "label": {
+            "en": "Gas: Vitinho Gás (expected weekly gas)",
+            "pt": "Gás: Vitinho Gás (gás semanal esperado)"
+          },
+          "amount": 216.0
+        },
+        {
+          "label": {
+            "en": "Small Pix: Douglas (change/refund)",
+            "pt": "Pix pequeno: Douglas (troco/devolução)"
+          },
+          "amount": 27.0
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-15T00:03:00-03:00",
-        "until": "2026-12-16T07:56:00-03:00",
-        "openingBalance": 1636.03,
-        "closingBalance": 2486.12,
-        "moneyIn": 850.09,
-        "salesIn": 850.09,
+        "since": "2026-12-16T07:56:00-03:00",
+        "until": "2026-12-17T06:55:00-03:00",
+        "openingBalance": 2486.12,
+        "closingBalance": 1686.2,
+        "moneyIn": 1225.08,
+        "salesIn": 1225.08,
         "nonSalesIn": 0.0,
-        "moneyInCount": 13,
-        "moneyOut": 0.0,
-        "outflowCount": 0,
-        "outflows": [],
-        "net": 850.09
+        "moneyInCount": 11,
+        "moneyOut": 2025.0,
+        "outflowCount": 4,
+        "outflows": [
+          {
+            "date": "2026-12-16",
+            "time": "16:26",
+            "label": {
+              "en": "Supplier: Boutique dos Frios (planned Wednesday Pix: order R$ 762,00 + debt R$ 500,00 per receipt)",
+              "pt": "Fornecedor: Boutique dos Frios (Pix de quarta planejado: pedido R$ 762,00 + dívida R$ 500,00 segundo recibo)"
+            },
+            "amount": 1262.0
+          },
+          {
+            "date": "2026-12-16",
+            "time": "16:53",
+            "label": {
+              "en": "Supplies buyer: Adan (R$ 520,00; likely the Kitchen: Thiago advance authorized 16/12, sent to this Pix; to confirm)",
+              "pt": "Comprador de insumos: Adan (R$ 520,00; provavelmente o adiantamento da Cozinha: Thiago autorizado em 16/12, enviado para este Pix; a confirmar)"
+            },
+            "amount": 520.0
+          },
+          {
+            "date": "2026-12-16",
+            "time": "18:11",
+            "label": {
+              "en": "Gas: Vitinho Gás (expected weekly gas)",
+              "pt": "Gás: Vitinho Gás (gás semanal esperado)"
+            },
+            "amount": 216.0
+          },
+          {
+            "date": "2026-12-16",
+            "time": "18:27",
+            "label": {
+              "en": "Small Pix: Douglas (change/refund)",
+              "pt": "Pix pequeno: Douglas (troco/devolução)"
+            },
+            "amount": 27.0
+          }
+        ],
+        "net": -799.92
       },
       "lastWednesday": {
-        "date": "2026-12-09",
-        "boutiquePix": 3197.0,
-        "restockEstimated": 611.0,
-        "debtPortionEstimated": 2586.0,
-        "receivedReportedByLucas": 611.0,
-        "splitStatus": "reported-by-lucas"
+        "date": "2026-12-16",
+        "boutiquePix": 1262.0,
+        "restockEstimated": 762.0,
+        "debtPortionEstimated": 500.0,
+        "receivedReportedByLucas": 762.0,
+        "splitStatus": "receipt-from-lucas",
+        "stoneVerified": true
       },
       "thisWednesday": {
         "date": "2026-12-16",
@@ -181,8 +255,8 @@
         "recommendedTotalPix": 1262.0,
         "maxTotalPix": 1486.12,
         "restockStatus": {
-          "en": "Paid per receipt from Manager: Lucas. Stone extrato check pending 17/12.",
-          "pt": "Pago segundo recibo do Gerente: Lucas. Conferência do extrato da Stone pendente em 17/12."
+          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12).",
+          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12)."
         },
         "bindingConstraint": {
           "id": "wednesdayMorningCash",
@@ -193,7 +267,8 @@
           "totalPix": 1262.0,
           "restock": 762.0,
           "debt": 500.0,
-          "stoneVerified": false
+          "stoneVerified": true,
+          "stoneTime": "16:26"
         }
       },
       "debtRemaining": 3015.0,
@@ -204,10 +279,22 @@
       "nextWednesday": {
         "date": "2026-12-23",
         "projected": true,
-        "weeklyCapacity4WeekAverage": 1428.55,
-        "note": {
-          "en": "Projected from the 4-week average capacity R$ 1.428,55; recomputed next Wednesday morning from the real balance.",
-          "pt": "Projeção pela capacidade média de 4 semanas R$ 1.428,55; recalculado na próxima quarta de manhã com o saldo real."
+        "decision": "Owner: Troy decides on the morning of 23/12",
+        "maxSafeDebtPayment": 1800.11,
+        "recommendedDebtPix": 1800.0,
+        "restockPix": 762.0,
+        "recommendedTotalPix": 2562.0,
+        "floor": 1500.0,
+        "projectedMorningCash": 4062.11,
+        "weeklyCapacity4WeekAverage": 1190.97,
+        "bindingConstraint": {
+          "id": "weekResult",
+          "en": "Week result. Projected cash on Wednesday 23/12 morning R$ 4.062,11 less the estimated restock R$ 762,00 less the R$ 1.500,00 January floor = R$ 1.800,11. Rent part 2 (R$ 750,00, around 24/12, a closed day) and gas (about R$ 216,00) fall right after the Pix; keeping them on top of the floor would cut the debt part to about R$ 830,00.",
+          "pt": "Resultado da semana. Caixa projetado na manhã de quarta 23/12 R$ 4.062,11 menos a reposição estimada R$ 762,00 menos o piso de janeiro de R$ 1.500,00 = R$ 1.800,11. O aluguel parte 2 (R$ 750,00, por volta de 24/12, dia fechado) e o gás (cerca de R$ 216,00) caem logo depois do Pix; mantê-los acima do piso reduziria a parte da dívida para cerca de R$ 830,00."
+        },
+        "restockStatus": {
+          "en": "Estimated from the 16/12 receipt order; real total from Manager: Lucas before the Pix",
+          "pt": "Estimado pelo pedido do recibo de 16/12; total real do Gerente: Lucas antes do Pix"
         }
       },
       "reservaLastKnown": 2043.97,
@@ -224,10 +311,11 @@
         "en": "Antecipação ativa: card sales land daily.",
         "pt": "Antecipação ativa: vendas no cartão caem diariamente."
       },
-      "sales7dPrevPull": 5917.59,
-      "moneyIn7d": 6728.33,
-      "moneyInPrior7d": 8554.5,
-      "moneyIn7dChange": -0.2135
+      "sales7dPrevPull": 5564.65,
+      "moneyIn7d": 7130.29,
+      "moneyInPrior7d": 8657.6,
+      "moneyIn7dChange": -0.1764,
+      "yesterdaySalesIn": 1225.08
     }
   ]
 }

@@ -781,6 +781,8 @@
     const sinceLine = since ? `<p class="hint">${esc(t("morning_since"))}: ${esc(dpMoney(since.moneyIn))} in, ${esc(dpMoney(since.moneyOut))} out</p>${since.note ? `<p class="hint">${esc(dpPublic(since.note))}</p>` : ""}${sinceOuts ? `<ul class="mouts">${sinceOuts}</ul>` : ""}` : "";
     const pending = dpPublic(row.debtPendingConfirmation && row.debtPendingConfirmation.note);
     const floorLine = store && wed ? `<p class="hint">${esc(dpFloorBits(store))}</p>` : "";
+    const nxt = row.nextWednesday && typeof row.nextWednesday === "object" ? row.nextWednesday : null;
+    const nxtLine = nxt && dpNum(nxt.recommendedTotalPix) != null ? `<p class="hint"><b>${esc(fill(t("dp_troy_decides"), { date: "23/12" }))}</b> ${dpMoney(nxt.recommendedTotalPix)} (${dpMoney(nxt.restockPix)} + ${dpMoney(nxt.recommendedDebtPix)}). ${esc(fill(t("dp_proj_morning"), { date: "23/12" }))} ${dpMoney(nxt.projectedMorningCash)}.</p>` : "";
     const stalePill = stale ? ` <span class="pill low">${esc(t("morning_stale"))}</span>` : "";
     return `<article class="card morning-card${stale ? " stale" : ""}" data-store="${esc(id)}" data-asof="${esc(asOf)}" data-stale="${stale ? "1" : "0"}" data-bank="${esc(dpAttr(bank))}" data-sales7="${esc(dpAttr(sales))}" data-in="${esc(dpAttr(yIn))}" data-out="${esc(dpAttr(yOut))}" data-due7="${esc(dpAttr(due7))}" data-extra="${esc(dpAttr(suggested))}" data-debt="${esc(dpAttr(debtLeft))}" data-reserva="${esc(reserva == null ? "" : dpAttr(reserva))}">
       <h2>${esc(t(id))}${stalePill}</h2>
@@ -799,7 +801,7 @@
         ${wedTotal != null ? kpi(wedLabel, dpMoney(wedTotal), esc(wedSplit)) : kpi(record != null ? t("dp_approved") : t("morning_extra"), suggested == null ? esc(t("dp_na")) : dpMoney(suggested), esc(record != null ? fill(t(store && store.restockBasis === "cap" ? "dp_approved_cap" : "dp_approved_restock"), { date: projected.payDate ? fmtStartLong(projected.payDate) : "", restock: dpMoney(dpRestockAmt(store)) }) : (projected.payDate ? fmtStartLong(projected.payDate) : "")))}
       </div>
       <p class="hint">${esc(t("morning_room"))}</p>
-      ${pending ? `<p class="hint">${esc(pending)}</p>` : ""}${floorLine}${wed && dpPublic(wed.restockStatus) ? `<p class="hint">${esc(dpPublic(wed.restockStatus))}</p>` : ""}${wed && dpPublic(wed.bindingConstraint) ? `<p class="hint">${esc(dpPublic(wed.bindingConstraint))}</p>` : ""}${sinceLine}
+      ${pending ? `<p class="hint">${esc(pending)}</p>` : ""}${floorLine}${wed && dpPublic(wed.restockStatus) ? `<p class="hint">${esc(dpPublic(wed.restockStatus))}</p>` : ""}${nxtLine}${sinceLine}
       ${wedTotal != null ? "" : (record != null && modelExtra != null && Math.abs(record - modelExtra) > 0.009 ? `<p class="hint">${esc(fill(t("dp_model_note"), { extra: dpMoney(modelExtra) }))}</p>` : "")}
       ${wedTotal != null || !dpWhyText(projected) ? "" : `<p class="hint">${esc(dpWhyText(projected))}</p>`}
       ${outs ? `<h3>${esc(t("morning_outflows"))}</h3><ul class="mouts">${outs}</ul>` : ""}
@@ -1000,12 +1002,15 @@
     const bind = dpPublic(w.bindingConstraint);
     const floor = `<p class="hint">${esc(dpFloorBits(store))}</p>`;
     const split = restock != null && debtPix != null ? dpMoney(restock) + " + " + dpMoney(debtPix) : "";
-    const wedLabel = t("dp_last_actual");
+    const future = w.paymentDate && String(w.asOf || "").slice(0, 10) && w.paymentDate > String(w.asOf).slice(0, 10);
+    const wedLabel = future ? fill(t("dp_troy_decides"), { date: "23/12" }) : t("dp_last_actual");
+    const morningCash = dpNum(w.projectedMorningCash23);
     const lines = dpLines(w.breakdown);
     const check = dpLines(w.wednesdayMorningCheck && w.wednesdayMorningCheck.lines);
     const checkNote = dpPublic(w.wednesdayMorningCheck && w.wednesdayMorningCheck.note);
     const recNote = dpPublic(w.recommendedNote) || dpPublic(w.restockStatus);
-    return `<h3>${esc(title)}</h3><div class="kpis sm">${kpi(wedLabel, total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_max_safe"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}<p class="hint">${esc(fill(t("dp_next_tbd"), { date: "23/12" }))}</p>${recNote ? `<p class="hint">${esc(recNote)}</p>` : ""}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${dpAltLine(w)}${dpChecks(w)}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3>${checkNote ? `<p class="hint">${esc(checkNote)}</p>` : ""}<ul class="mouts">${check}</ul>` : ""}${dpOwnerBlock(store)}`;
+    const cashKpi = morningCash == null ? "" : kpi(fill(t("dp_proj_morning"), { date: "23/12" }), dpMoney(morningCash));
+    return `<h3>${esc(title)}</h3><div class="kpis sm">${cashKpi}${kpi(wedLabel, total == null ? esc(t("dp_na")) : dpMoney(total), esc(split))}${kpi(t("dp_max_safe"), maxSafe == null ? esc(t("dp_na")) : dpMoney(maxSafe))}</div>${floor}${recNote ? `<p class="hint">${esc(recNote)}</p>` : ""}${bind ? `<p class="hint"><b>${esc(t("dp_binding"))}</b> ${esc(bind)}</p>` : ""}${dpAltLine(w)}${lines ? `<h3>${esc(t("dp_breakdown"))}</h3><ul class="mouts">${lines}</ul>` : ""}${check ? `<h3>${esc(t("dp_wed_check"))}</h3>${checkNote ? `<p class="hint">${esc(checkNote)}</p>` : ""}<ul class="mouts">${check}</ul>` : ""}${dpPayoffText(w.payoff)}${dpOwnerBlock(store)}${dpPlan(w.payoff && w.payoff.plan)}`;
   }
   function dpFloorBits(store) {
     const w = store && store.weeklyPaydown;
