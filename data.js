@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-17",
+  asOf: "2026-12-18",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,64 +9740,55 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-  "date": "2026-12-17",
-  "source": "Stone reading 17/12/2026, 06:55 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
-  "bar": 3404.0,
-  "vila": 1686.2,
+  "date": "2026-12-18",
+  "source": "Stone reading 18/12/2026, 09:07 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
+  "bar": 4544.14,
+  "vila": 1837.3,
   "moves": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "store": "bar",
       "type": "out",
-      "category": "suppliers",
-      "label": "Fornecedor: Boutique dos Frios / Supplier: Boutique dos Frios (16:29)",
-      "amount": 4789.0,
-      "source": "Stone extrato 17/12/2026"
+      "category": "utilities",
+      "label": "Internet: RA Telecom / Internet: RA Telecom (17:42, receipt posted by Manager: Lucas as I B L Banda Larga)",
+      "amount": 105.86,
+      "source": "Stone reading 18/12/2026"
     },
     {
-      "date": "2026-12-16",
-      "store": "bar",
-      "type": "out",
-      "category": "other",
-      "label": "Troco/devolução a cliente: Vanessa (pequeno) / Customer change/refund: Vanessa (small) (23:21)",
-      "amount": 5.01,
-      "source": "Stone extrato 17/12/2026"
-    },
-    {
-      "date": "2026-12-16",
-      "store": "vila",
-      "type": "out",
-      "category": "suppliers",
-      "label": "Fornecedor: Boutique dos Frios / Supplier: Boutique dos Frios (16:26)",
-      "amount": 1262.0,
-      "source": "Stone extrato 17/12/2026"
-    },
-    {
-      "date": "2026-12-16",
-      "store": "vila",
-      "type": "out",
-      "category": "other",
-      "label": "Comprador de insumos: Adan / Supplies buyer: Adan (16:53)",
-      "amount": 520.0,
-      "source": "Stone extrato 17/12/2026"
-    },
-    {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "store": "vila",
       "type": "out",
       "category": "utilities",
-      "label": "Gás: Vitinho Gás / Gas: Vitinho Gás (18:11)",
-      "amount": 216.0,
-      "source": "Stone extrato 17/12/2026"
+      "label": "Internet: RA Telecom / Internet: RA Telecom (17:47, receipt posted by Manager: Lucas as I B L Banda Larga)",
+      "amount": 104.21,
+      "source": "Stone reading 18/12/2026"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "store": "vila",
       "type": "out",
       "category": "other",
-      "label": "Pix pequeno: Douglas (troco/devolução) / Small Pix: Douglas (change/refund) (18:27)",
-      "amount": 27.0,
-      "source": "Stone extrato 17/12/2026"
+      "label": "Entrega: Albert (motoboy) / Delivery: Albert (motoboy) (19:16)",
+      "amount": 10.0,
+      "source": "Stone reading 18/12/2026"
+    },
+    {
+      "date": "2026-12-17",
+      "store": "vila",
+      "type": "out",
+      "category": "other",
+      "label": "Troco a cliente: Gabrielle / Customer change: Gabrielle (23:44)",
+      "amount": 46.02,
+      "source": "Stone reading 18/12/2026"
+    },
+    {
+      "date": "2026-12-17",
+      "store": "vila",
+      "type": "out",
+      "category": "people",
+      "label": "Equipe: Ruan (4 dias) / Staff: Ruan (4 days) (23:48, wrong store, reimbursement not in Stone yet)",
+      "amount": 280.0,
+      "source": "Stone reading 18/12/2026"
     }
   ]
 },
@@ -10210,7 +10201,7 @@ window.PDATA = {
     ]
   }
 },
-  debt: { asOf: "2026-12-16", source: "Receipts from Manager: Lucas, afternoon 16/12. Stone extrato confirms the Pix (checked 17/12).", bar: 16625, vila: 3015, loans: 0,
+  debt: { asOf: "2026-12-18", source: "Stone home reading 18/12 about 09:07. No new Boutique Pix. Debts stay Barcarena R$ 16.625,00 and Vila R$ 3.015,00.", bar: 16625, vila: 3015, loans: 0,
     weekly: 0, start: "2026-12-23",
     drinks: { name: "Beverage supplier: Jonas", amount: null, store: "separate", vila: null, bar: null, range: "Unverified 03/11 figure. Not part of the current Boutique debt.", terms: "Do not use the old R$ 1.752 balance." },
     onlyTheseTwo: false, paidOff: ["Mateus Supermercados", "Atacadão"], paidOffNote: "The 03/11 note is stale. Current Boutique debt is per store: Barcarena R$ 16.625,00 and Vila R$ 3.015,00." },
