@@ -1,68 +1,52 @@
 {
-  "source": "Stone extrato CSV (Barcarena to 17/12 03:12, Vila to 16/12 22:31) + Stone home reading 17/12 about 06:55",
+  "source": "Stone home reading 18/12 about 09:07",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-17",
-      "asOf": "2026-12-17T06:55:00-03:00",
-      "bankBalance": 3404.0,
+      "date": "2026-12-18",
+      "asOf": "2026-12-18T09:07:00-03:00",
+      "bankBalance": 4544.14,
       "reserva": null,
-      "sales7d": 13190.75,
+      "sales7d": 12618.9,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-16",
-      "yesterdayIn": 800.35,
-      "yesterdayInSales": false,
-      "yesterdayNonSalesIn": 55.6,
-      "yesterdayOut": 4794.01,
-      "yesterdayNet": -3993.66,
+      "yesterdayDate": "2026-12-17",
+      "yesterdayIn": 1325.22,
+      "yesterdayInSales": true,
+      "yesterdayNonSalesIn": 0.0,
+      "yesterdayOut": 105.86,
+      "yesterdayNet": 1219.36,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Supplier: Boutique dos Frios (planned Wednesday Pix: order R$ 2.134,00 + debt R$ 2.655,00 per receipt)",
-            "pt": "Fornecedor: Boutique dos Frios (Pix de quarta planejado: pedido R$ 2.134,00 + dívida R$ 2.655,00 segundo recibo)"
+            "en": "Internet: RA Telecom (receipt posted by Manager: Lucas as I B L Banda Larga, R$ 105,86)",
+            "pt": "Internet: RA Telecom (comprovante postado pelo Gerente: Lucas como I B L Banda Larga, R$ 105,86)"
           },
-          "amount": 4789.0
-        },
-        {
-          "label": {
-            "en": "Customer change/refund: Vanessa (small)",
-            "pt": "Troco/devolução a cliente: Vanessa (pequeno)"
-          },
-          "amount": 5.01
+          "amount": 105.86
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-16T07:56:00-03:00",
-        "until": "2026-12-17T06:55:00-03:00",
-        "openingBalance": 7318.44,
-        "closingBalance": 3404.0,
-        "moneyIn": 879.57,
-        "salesIn": 823.97,
-        "nonSalesIn": 55.6,
-        "moneyInCount": 12,
-        "moneyOut": 4794.01,
-        "outflowCount": 2,
+        "since": "2026-12-17T06:55:00-03:00",
+        "until": "2026-12-18T09:07:00-03:00",
+        "openingBalance": 3404.0,
+        "closingBalance": 4544.14,
+        "moneyIn": 1246.0,
+        "salesIn": 1246.0,
+        "nonSalesIn": 0.0,
+        "moneyInCount": 18,
+        "moneyOut": 105.86,
+        "outflowCount": 1,
         "outflows": [
           {
-            "date": "2026-12-16",
-            "time": "16:29",
+            "date": "2026-12-17",
+            "time": "17:42",
             "label": {
-              "en": "Supplier: Boutique dos Frios (planned Wednesday Pix: order R$ 2.134,00 + debt R$ 2.655,00 per receipt)",
-              "pt": "Fornecedor: Boutique dos Frios (Pix de quarta planejado: pedido R$ 2.134,00 + dívida R$ 2.655,00 segundo recibo)"
+              "en": "Internet: RA Telecom (receipt posted by Manager: Lucas as I B L Banda Larga, R$ 105,86)",
+              "pt": "Internet: RA Telecom (comprovante postado pelo Gerente: Lucas como I B L Banda Larga, R$ 105,86)"
             },
-            "amount": 4789.0
-          },
-          {
-            "date": "2026-12-16",
-            "time": "23:21",
-            "label": {
-              "en": "Customer change/refund: Vanessa (small)",
-              "pt": "Troco/devolução a cliente: Vanessa (pequeno)"
-            },
-            "amount": 5.01
+            "amount": 105.86
           }
         ],
-        "net": -3914.44
+        "net": 1140.14
       },
       "lastWednesday": {
         "date": "2026-12-16",
@@ -75,27 +59,16 @@
       },
       "thisWednesday": {
         "date": "2026-12-16",
-        "projected": false,
-        "maxSafeDebtPayment": 2999.44,
-        "recommendedDebtPix": 2655.0,
-        "restockPix": 2134.0,
-        "recommendedTotalPix": 4789.0,
-        "maxTotalPix": 5318.44,
-        "restockStatus": {
-          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12).",
-          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12)."
-        },
-        "bindingConstraint": {
-          "id": "wednesdayMorningCash",
-          "en": "Cash in Stone this morning R$ 7.318,44 less the estimated restock R$ 2.319,00 less the R$ 2.000,00 floor = R$ 2.999,44. The Pix leaves this morning before today's sales land, so this is tighter than the week-to-next-Wednesday result (R$ 3.834,22). Every R$ 1 the real Boutique order is above R$ 2.319,00 lowers the debt part by R$ 1.",
-          "pt": "Saldo na Stone hoje de manhã R$ 7.318,44 menos a reposição estimada R$ 2.319,00 menos o piso de R$ 2.000,00 = R$ 2.999,44. O Pix sai de manhã, antes das vendas do dia, então isso aperta mais que o resultado da semana até a próxima quarta (R$ 3.834,22). Cada R$ 1 que o pedido real da Boutique passar de R$ 2.319,00 reduz a parte da dívida em R$ 1."
-        },
         "paidByReceipt": {
           "totalPix": 4789.0,
           "restock": 2134.0,
           "debt": 2655.0,
           "stoneVerified": true,
           "stoneTime": "16:29"
+        },
+        "restockStatus": {
+          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12).",
+          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12)."
         }
       },
       "debtRemaining": 16625.0,
@@ -112,12 +85,12 @@
         "restockPix": 2134.0,
         "recommendedTotalPix": 2134.0,
         "floor": 3500.0,
-        "projectedMorningCash": 3925.61,
+        "projectedMorningCash": 4485.47,
         "weeklyCapacity4WeekAverage": 959.89,
         "bindingConstraint": {
           "id": "januaryFloor",
-          "en": "January floor. Projected cash on Wednesday 23/12 morning R$ 3.925,61 (balance R$ 3.404,00 plus 6 days of expected sales, less bills, weekly variable spend and the R$ 1.500,00 owner draw on 21/12). Less the estimated restock R$ 2.134,00 that leaves R$ 1.791,61, which is R$ 1.708,39 under the R$ 3.500,00 January floor. So no debt payment fits on 23/12, and even the restock alone dips under the floor. Skipping the 21/12 owner draw would still leave it R$ 208,39 under the floor.",
-          "pt": "Piso de janeiro. Caixa projetado na manhã de quarta 23/12 R$ 3.925,61 (saldo R$ 3.404,00 mais 6 dias de vendas esperadas, menos contas, gastos variáveis da semana e a retirada de R$ 1.500,00 em 21/12). Menos a reposição estimada R$ 2.134,00 sobram R$ 1.791,61, R$ 1.708,39 abaixo do piso de janeiro de R$ 3.500,00. Então nenhum pagamento da dívida cabe em 23/12, e até a reposição sozinha fica abaixo do piso. Sem a retirada de 21/12 ainda ficaria R$ 208,39 abaixo do piso."
+          "en": "January floor. Projected cash on Wednesday 23/12 morning R$ 4.485,47 (balance R$ 4.544,14 plus 5 days of expected sales, less bills, weekly variable spend and the R$ 1.500,00 owner draw planned for 21/12, which Owner: Troy decides on Monday 21/12). Less the estimated restock R$ 2.134,00 that leaves R$ 2.351,47, which is R$ 1.148,53 under the R$ 3.500,00 January floor. So no debt payment fits on 23/12, and even the restock alone dips under the floor. Without the 21/12 owner draw the result would be R$ 351,47 above the floor, so up to R$ 350,00 of debt could be paid.",
+          "pt": "Piso de janeiro. Caixa projetado na manhã de quarta 23/12 R$ 4.485,47 (saldo R$ 4.544,14 mais 5 dias de vendas esperadas, menos contas, gastos variáveis da semana e a retirada de R$ 1.500,00 planejada para 21/12, que o Owner: Troy decide na segunda 21/12). Menos a reposição estimada R$ 2.134,00 sobram R$ 2.351,47, R$ 1.148,53 abaixo do piso de janeiro de R$ 3.500,00. Então nenhum pagamento da dívida cabe em 23/12, e até a reposição sozinha fica abaixo do piso. Sem a retirada de 21/12 o resultado ficaria R$ 351,47 acima do piso, então até R$ 350,00 da dívida poderiam ser pagos."
         },
         "restockStatus": {
           "en": "Estimated from the 16/12 receipt order; real total from Manager: Lucas before the Pix",
@@ -136,106 +109,106 @@
         "pt": "Reserva não ativada / não aparece nesta conta."
       },
       "earlyPayout": "off (no anticipation active)",
-      "sales7dPrevPull": 13426.7,
-      "moneyIn7d": 13890.14,
-      "moneyInPrior7d": 12712.1,
-      "moneyIn7dChange": 0.0927,
-      "yesterdaySalesIn": 744.75
+      "sales7dPrevPull": 13190.75,
+      "moneyIn7d": 13433.98,
+      "moneyInPrior7d": 13136.25,
+      "moneyIn7dChange": 0.0227,
+      "yesterdaySalesIn": 1325.22
     },
     {
       "id": "vila",
-      "date": "2026-12-17",
-      "asOf": "2026-12-17T06:55:00-03:00",
-      "bankBalance": 1686.2,
+      "date": "2026-12-18",
+      "asOf": "2026-12-18T09:07:00-03:00",
+      "bankBalance": 1837.3,
       "reserva": null,
-      "sales7d": 5847.57,
+      "sales7d": 5851.56,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-16",
-      "yesterdayIn": 1225.08,
+      "yesterdayDate": "2026-12-17",
+      "yesterdayIn": 591.33,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 2025.0,
-      "yesterdayNet": -799.92,
+      "yesterdayOut": 440.23,
+      "yesterdayNet": 151.1,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Supplier: Boutique dos Frios (planned Wednesday Pix: order R$ 762,00 + debt R$ 500,00 per receipt)",
-            "pt": "Fornecedor: Boutique dos Frios (Pix de quarta planejado: pedido R$ 762,00 + dívida R$ 500,00 segundo recibo)"
+            "en": "Internet: RA Telecom (receipt posted by Manager: Lucas as I B L Banda Larga, R$ 104,21)",
+            "pt": "Internet: RA Telecom (comprovante postado pelo Gerente: Lucas como I B L Banda Larga, R$ 104,21)"
           },
-          "amount": 1262.0
+          "amount": 104.21
         },
         {
           "label": {
-            "en": "Supplies buyer: Adan (R$ 520,00; likely the Kitchen: Thiago advance authorized 16/12, sent to this Pix; to confirm)",
-            "pt": "Comprador de insumos: Adan (R$ 520,00; provavelmente o adiantamento da Cozinha: Thiago autorizado em 16/12, enviado para este Pix; a confirmar)"
+            "en": "Delivery: Albert (motoboy, small Pix)",
+            "pt": "Entrega: Albert (motoboy, Pix pequeno)"
           },
-          "amount": 520.0
+          "amount": 10.0
         },
         {
           "label": {
-            "en": "Gas: Vitinho Gás (expected weekly gas)",
-            "pt": "Gás: Vitinho Gás (gás semanal esperado)"
+            "en": "Customer change: Gabrielle (posted by Manager: Lucas as \"Troco\")",
+            "pt": "Troco a cliente: Gabrielle (postado pelo Gerente: Lucas como \"Troco\")"
           },
-          "amount": 216.0
+          "amount": 46.02
         },
         {
           "label": {
-            "en": "Small Pix: Douglas (change/refund)",
-            "pt": "Pix pequeno: Douglas (troco/devolução)"
+            "en": "Staff: Ruan (4 days at R$ 70,00; paid from Vila, Manager: Lucas said it was the wrong store and he would put the R$ 280,00 back into Vila; no reimbursement seen in Stone yet)",
+            "pt": "Equipe: Ruan (4 dias a R$ 70,00; pago pela Vila, o Gerente: Lucas disse que foi a pizzaria errada e que ia repor os R$ 280,00 na Vila; nenhuma reposição vista na Stone ainda)"
           },
-          "amount": 27.0
+          "amount": 280.0
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-16T07:56:00-03:00",
-        "until": "2026-12-17T06:55:00-03:00",
-        "openingBalance": 2486.12,
-        "closingBalance": 1686.2,
-        "moneyIn": 1225.08,
-        "salesIn": 1225.08,
+        "since": "2026-12-17T06:55:00-03:00",
+        "until": "2026-12-18T09:07:00-03:00",
+        "openingBalance": 1686.2,
+        "closingBalance": 1837.3,
+        "moneyIn": 591.33,
+        "salesIn": 591.33,
         "nonSalesIn": 0.0,
-        "moneyInCount": 11,
-        "moneyOut": 2025.0,
+        "moneyInCount": 9,
+        "moneyOut": 440.23,
         "outflowCount": 4,
         "outflows": [
           {
-            "date": "2026-12-16",
-            "time": "16:26",
+            "date": "2026-12-17",
+            "time": "17:47",
             "label": {
-              "en": "Supplier: Boutique dos Frios (planned Wednesday Pix: order R$ 762,00 + debt R$ 500,00 per receipt)",
-              "pt": "Fornecedor: Boutique dos Frios (Pix de quarta planejado: pedido R$ 762,00 + dívida R$ 500,00 segundo recibo)"
+              "en": "Internet: RA Telecom (receipt posted by Manager: Lucas as I B L Banda Larga, R$ 104,21)",
+              "pt": "Internet: RA Telecom (comprovante postado pelo Gerente: Lucas como I B L Banda Larga, R$ 104,21)"
             },
-            "amount": 1262.0
+            "amount": 104.21
           },
           {
-            "date": "2026-12-16",
-            "time": "16:53",
+            "date": "2026-12-17",
+            "time": "19:16",
             "label": {
-              "en": "Supplies buyer: Adan (R$ 520,00; likely the Kitchen: Thiago advance authorized 16/12, sent to this Pix; to confirm)",
-              "pt": "Comprador de insumos: Adan (R$ 520,00; provavelmente o adiantamento da Cozinha: Thiago autorizado em 16/12, enviado para este Pix; a confirmar)"
+              "en": "Delivery: Albert (motoboy, small Pix)",
+              "pt": "Entrega: Albert (motoboy, Pix pequeno)"
             },
-            "amount": 520.0
+            "amount": 10.0
           },
           {
-            "date": "2026-12-16",
-            "time": "18:11",
+            "date": "2026-12-17",
+            "time": "23:44",
             "label": {
-              "en": "Gas: Vitinho Gás (expected weekly gas)",
-              "pt": "Gás: Vitinho Gás (gás semanal esperado)"
+              "en": "Customer change: Gabrielle (posted by Manager: Lucas as \"Troco\")",
+              "pt": "Troco a cliente: Gabrielle (postado pelo Gerente: Lucas como \"Troco\")"
             },
-            "amount": 216.0
+            "amount": 46.02
           },
           {
-            "date": "2026-12-16",
-            "time": "18:27",
+            "date": "2026-12-17",
+            "time": "23:48",
             "label": {
-              "en": "Small Pix: Douglas (change/refund)",
-              "pt": "Pix pequeno: Douglas (troco/devolução)"
+              "en": "Staff: Ruan (4 days at R$ 70,00; paid from Vila, Manager: Lucas said it was the wrong store and he would put the R$ 280,00 back into Vila; no reimbursement seen in Stone yet)",
+              "pt": "Equipe: Ruan (4 dias a R$ 70,00; pago pela Vila, o Gerente: Lucas disse que foi a pizzaria errada e que ia repor os R$ 280,00 na Vila; nenhuma reposição vista na Stone ainda)"
             },
-            "amount": 27.0
+            "amount": 280.0
           }
         ],
-        "net": -799.92
+        "net": 151.1
       },
       "lastWednesday": {
         "date": "2026-12-16",
@@ -248,27 +221,16 @@
       },
       "thisWednesday": {
         "date": "2026-12-16",
-        "projected": false,
-        "maxSafeDebtPayment": 859.12,
-        "recommendedDebtPix": 500.0,
-        "restockPix": 762.0,
-        "recommendedTotalPix": 1262.0,
-        "maxTotalPix": 1486.12,
-        "restockStatus": {
-          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12).",
-          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12)."
-        },
-        "bindingConstraint": {
-          "id": "wednesdayMorningCash",
-          "en": "Cash in Stone this morning R$ 2.486,12 less the estimated restock R$ 627,00 less the R$ 1.000,00 floor = R$ 859,12. The Pix leaves this morning before today's sales land, so this is tighter than the week-to-next-Wednesday result (R$ 3.491,02). Every R$ 1 the real Boutique order is above R$ 627,00 lowers the debt part by R$ 1.",
-          "pt": "Saldo na Stone hoje de manhã R$ 2.486,12 menos a reposição estimada R$ 627,00 menos o piso de R$ 1.000,00 = R$ 859,12. O Pix sai de manhã, antes das vendas do dia, então isso aperta mais que o resultado da semana até a próxima quarta (R$ 3.491,02). Cada R$ 1 que o pedido real da Boutique passar de R$ 627,00 reduz a parte da dívida em R$ 1."
-        },
         "paidByReceipt": {
           "totalPix": 1262.0,
           "restock": 762.0,
           "debt": 500.0,
           "stoneVerified": true,
           "stoneTime": "16:26"
+        },
+        "restockStatus": {
+          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12).",
+          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12)."
         }
       },
       "debtRemaining": 3015.0,
@@ -280,17 +242,17 @@
         "date": "2026-12-23",
         "projected": true,
         "decision": "Owner: Troy decides on the morning of 23/12",
-        "maxSafeDebtPayment": 1800.11,
-        "recommendedDebtPix": 1800.0,
+        "maxSafeDebtPayment": 1327.92,
+        "recommendedDebtPix": 1320.0,
         "restockPix": 762.0,
-        "recommendedTotalPix": 2562.0,
+        "recommendedTotalPix": 2082.0,
         "floor": 1500.0,
-        "projectedMorningCash": 4062.11,
+        "projectedMorningCash": 3665.4,
         "weeklyCapacity4WeekAverage": 1190.97,
         "bindingConstraint": {
           "id": "weekResult",
-          "en": "Week result. Projected cash on Wednesday 23/12 morning R$ 4.062,11 less the estimated restock R$ 762,00 less the R$ 1.500,00 January floor = R$ 1.800,11. Rent part 2 (R$ 750,00, around 24/12, a closed day) and gas (about R$ 216,00) fall right after the Pix; keeping them on top of the floor would cut the debt part to about R$ 830,00.",
-          "pt": "Resultado da semana. Caixa projetado na manhã de quarta 23/12 R$ 4.062,11 menos a reposição estimada R$ 762,00 menos o piso de janeiro de R$ 1.500,00 = R$ 1.800,11. O aluguel parte 2 (R$ 750,00, por volta de 24/12, dia fechado) e o gás (cerca de R$ 216,00) caem logo depois do Pix; mantê-los acima do piso reduziria a parte da dívida para cerca de R$ 830,00."
+          "en": "Week result. Projected cash on Wednesday 23/12 morning R$ 3.665,40 less the estimated restock R$ 762,00 less the R$ 1.500,00 January floor = R$ 1.403,40; the week result is R$ 1.327,92, so it binds. Rent part 2 (R$ 750,00, around 24/12, a closed day) and gas (about R$ 216,00) fall right after the Pix; keeping them on top of the floor would cut the debt part to about R$ 360,00. The R$ 280,00 Ruan payment left Vila on 17/12 and the reimbursement Manager: Lucas promised is not in Stone yet.",
+          "pt": "Resultado da semana. Caixa projetado na manhã de quarta 23/12 R$ 3.665,40 menos a reposição estimada R$ 762,00 menos o piso de janeiro de R$ 1.500,00 = R$ 1.403,40; o resultado da semana é R$ 1.327,92, então ele limita. O aluguel parte 2 (R$ 750,00, por volta de 24/12, dia fechado) e o gás (cerca de R$ 216,00) caem logo depois do Pix; mantê-los acima do piso reduziria a parte da dívida para cerca de R$ 360,00. O pagamento de R$ 280,00 do Ruan saiu da Vila em 17/12 e a reposição prometida pelo Gerente: Lucas ainda não aparece na Stone."
         },
         "restockStatus": {
           "en": "Estimated from the 16/12 receipt order; real total from Manager: Lucas before the Pix",
@@ -311,11 +273,11 @@
         "en": "Antecipação ativa: card sales land daily.",
         "pt": "Antecipação ativa: vendas no cartão caem diariamente."
       },
-      "sales7dPrevPull": 5564.65,
-      "moneyIn7d": 7130.29,
-      "moneyInPrior7d": 8657.6,
-      "moneyIn7dChange": -0.1764,
-      "yesterdaySalesIn": 1225.08
+      "sales7dPrevPull": 5847.57,
+      "moneyIn7d": 6911.52,
+      "moneyInPrior7d": 8511.79,
+      "moneyIn7dChange": -0.188,
+      "yesterdaySalesIn": 591.33
     }
   ]
 }
