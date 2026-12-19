@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-18",
+  asOf: "2026-12-19",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,55 +9740,82 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-  "date": "2026-12-18",
-  "source": "Stone reading 18/12/2026, 09:07 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
-  "bar": 4544.14,
-  "vila": 1837.3,
+  "date": "2026-12-19",
+  "source": "Stone reading 19/12/2026, 07:55 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
+  "bar": 3648.34,
+  "vila": 1844.63,
   "moves": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "store": "bar",
       "type": "out",
-      "category": "utilities",
-      "label": "Internet: RA Telecom / Internet: RA Telecom (17:42, receipt posted by Manager: Lucas as I B L Banda Larga)",
-      "amount": 105.86,
-      "source": "Stone reading 18/12/2026"
+      "category": "suppliers",
+      "label": "Fornecedor: Mateus Supermercados (comprovante e nota do Gerente: Lucas, postado como 'Compras mateus vila'; em 18/12 ele confirmou que a compra foi quase toda para a Barcarena, a Vila levou só 3 molhos de tomate) / Supplier: Mateus Supermercados (receipt and note from Manager: Lucas, posted as 'Compras mateus vila'; on 18/12 he confirmed the purchase was almost all for Barcarena, Vila took only 3 tomato sauces) (11:55)",
+      "amount": 1004.63,
+      "source": "Stone reading 19/12/2026"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "store": "bar",
+      "type": "out",
+      "category": "people",
+      "label": "Equipe: Rayane (comprovante postado pelo Gerente: Lucas junto com o pedido da Mercurio de requeijão, R$ 582,20 = 10 x R$ 58,22; finalidade a confirmar) / Staff: Rayane (receipt posted by Manager: Lucas together with the Mercurio order for requeijão, R$ 582,20 = 10 x R$ 58,22; purpose to confirm) (14:27)",
+      "amount": 582.2,
+      "source": "Stone reading 19/12/2026"
+    },
+    {
+      "date": "2026-12-18",
+      "store": "bar",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor de bebidas: MJ Distribuidora (Marcia), parte da Barcarena no pedido de refrigerante (total do pedido R$ 1.717,00 = R$ 1.267,00 Barcarena + R$ 450,00 Vila); beneficiário novo na Stone / Beverage supplier: MJ Distribuidora (Marcia), Barcarena share of the soft drink order (order total R$ 1.717,00 = R$ 1.267,00 Barcarena + R$ 450,00 Vila); new payee in Stone (15:08)",
+      "amount": 1267.0,
+      "source": "Stone reading 19/12/2026"
+    },
+    {
+      "date": "2026-12-18",
+      "store": "bar",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor (papel não confirmado): M. R. (comprovante postado pelo Gerente: Lucas como 'Pedido lameira': caixas de pizza 35 cm e 30 cm, ketchup, maionese, sacolas) / Supplier (role not confirmed): M. R. (receipt posted by Manager: Lucas as 'Pedido lameira': pizza boxes 35 cm and 30 cm, ketchup, mayonnaise, bags) (15:56)",
+      "amount": 885.2,
+      "source": "Stone reading 19/12/2026"
+    },
+    {
+      "date": "2026-12-18",
+      "store": "bar",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor: Mercurio Alimentos (calabresa 36 kg x R$ 19,90, postado pelo Gerente: Lucas como 'Calabresa') / Supplier: Mercurio Alimentos (calabresa 36 kg x R$ 19,90, posted by Manager: Lucas as 'Calabresa') (16:09)",
+      "amount": 716.4,
+      "source": "Stone reading 19/12/2026"
+    },
+    {
+      "date": "2026-12-18",
       "store": "vila",
       "type": "out",
-      "category": "utilities",
-      "label": "Internet: RA Telecom / Internet: RA Telecom (17:47, receipt posted by Manager: Lucas as I B L Banda Larga)",
-      "amount": 104.21,
-      "source": "Stone reading 18/12/2026"
+      "category": "suppliers",
+      "label": "Fornecedor de bebidas: MJ Distribuidora (Marcia), parte da Vila no pedido de refrigerante (total do pedido R$ 1.717,00); beneficiário novo na Stone / Beverage supplier: MJ Distribuidora (Marcia), Vila share of the soft drink order (order total R$ 1.717,00); new payee in Stone (15:06)",
+      "amount": 450.0,
+      "source": "Stone reading 19/12/2026"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "store": "vila",
       "type": "out",
       "category": "other",
-      "label": "Entrega: Albert (motoboy) / Delivery: Albert (motoboy) (19:16)",
-      "amount": 10.0,
-      "source": "Stone reading 18/12/2026"
+      "label": "Transferência para a Barcarena: devolução da Vila para a Barcarena (postada pelo Gerente: Lucas como 'Devolução de vila pra barcarena'): mercadorias que a Vila levou, calabresa R$ 90,00, fubá R$ 12,00, ketchup R$ 30,00, maionese R$ 30,00, caixas de pizza R$ 231,60, molho de tomate R$ 36,00 / Transfer to Barcarena: reimbursement from Vila to Barcarena (posted by Manager: Lucas as 'Devolução de vila pra barcarena'): goods Vila took, calabresa R$ 90,00, corn flour R$ 12,00, ketchup R$ 30,00, mayonnaise R$ 30,00, pizza boxes R$ 231,60, tomato sauce R$ 36,00 (16:49)",
+      "amount": 429.6,
+      "source": "Stone reading 19/12/2026"
     },
     {
-      "date": "2026-12-17",
-      "store": "vila",
-      "type": "out",
-      "category": "other",
-      "label": "Troco a cliente: Gabrielle / Customer change: Gabrielle (23:44)",
-      "amount": 46.02,
-      "source": "Stone reading 18/12/2026"
-    },
-    {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "store": "vila",
       "type": "out",
       "category": "people",
-      "label": "Equipe: Ruan (4 dias) / Staff: Ruan (4 days) (23:48, wrong store, reimbursement not in Stone yet)",
-      "amount": 280.0,
-      "source": "Stone reading 18/12/2026"
+      "label": "Equipe: Artur (Pix de equipe) / Staff: Artur (staff Pix) (23:44)",
+      "amount": 110.0,
+      "source": "Stone reading 19/12/2026"
     }
   ]
 },
@@ -10201,7 +10228,7 @@ window.PDATA = {
     ]
   }
 },
-  debt: { asOf: "2026-12-18", source: "Stone home reading 18/12 about 09:07. No new Boutique Pix. Debts stay Barcarena R$ 16.625,00 and Vila R$ 3.015,00.", bar: 16625, vila: 3015, loans: 0,
+  debt: { asOf: "2026-12-19", source: "Stone home reading 19/12 about 07:55. No new Boutique Pix. Debts stay Barcarena R$ 16.625,00 and Vila R$ 3.015,00.", bar: 16625, vila: 3015, loans: 0,
     weekly: 0, start: "2026-12-23",
     drinks: { name: "Beverage supplier: Jonas", amount: null, store: "separate", vila: null, bar: null, range: "Unverified 03/11 figure. Not part of the current Boutique debt.", terms: "Do not use the old R$ 1.752 balance." },
     onlyTheseTwo: false, paidOff: ["Mateus Supermercados", "Atacadão"], paidOffNote: "The 03/11 note is stale. Current Boutique debt is per store: Barcarena R$ 16.625,00 and Vila R$ 3.015,00." },
