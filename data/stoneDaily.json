@@ -1,52 +1,116 @@
 {
-  "source": "Stone home reading 18/12 about 09:07",
+  "source": "Stone home reading 19/12 about 07:55",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-18",
-      "asOf": "2026-12-18T09:07:00-03:00",
-      "bankBalance": 4544.14,
+      "date": "2026-12-19",
+      "asOf": "2026-12-19T07:55:00-03:00",
+      "bankBalance": 3648.34,
       "reserva": null,
-      "sales7d": 12618.9,
+      "sales7d": 13163.92,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-17",
-      "yesterdayIn": 1325.22,
-      "yesterdayInSales": true,
-      "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 105.86,
-      "yesterdayNet": 1219.36,
+      "yesterdayDate": "2026-12-18",
+      "yesterdayIn": 3425.22,
+      "yesterdayInSales": false,
+      "yesterdayNonSalesIn": 429.6,
+      "yesterdayOut": 4455.43,
+      "yesterdayNet": -1030.21,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Internet: RA Telecom (receipt posted by Manager: Lucas as I B L Banda Larga, R$ 105,86)",
-            "pt": "Internet: RA Telecom (comprovante postado pelo Gerente: Lucas como I B L Banda Larga, R$ 105,86)"
+            "en": "Supplier: Mateus Supermercados (receipt and note from Manager: Lucas, posted as \"Compras mateus vila\"; on 18/12 he confirmed the purchase was almost all for Barcarena, Vila took only 3 tomato sauces)",
+            "pt": "Fornecedor: Mateus Supermercados (comprovante e nota do Gerente: Lucas, postado como \"Compras mateus vila\"; em 18/12 ele confirmou que a compra foi quase toda para a Barcarena, a Vila levou só 3 molhos de tomate)"
           },
-          "amount": 105.86
+          "amount": 1004.63
+        },
+        {
+          "label": {
+            "en": "Staff: Rayane (receipt posted by Manager: Lucas together with the Mercurio order for requeijão, R$ 582,20 = 10 x R$ 58,22; purpose to confirm)",
+            "pt": "Equipe: Rayane (comprovante postado pelo Gerente: Lucas junto com o pedido da Mercurio de requeijão, R$ 582,20 = 10 x R$ 58,22; finalidade a confirmar)"
+          },
+          "amount": 582.2
+        },
+        {
+          "label": {
+            "en": "Beverage supplier: MJ Distribuidora (Marcia), Barcarena share of the soft drink order (order total R$ 1.717,00 = R$ 1.267,00 Barcarena + R$ 450,00 Vila); new payee in Stone",
+            "pt": "Fornecedor de bebidas: MJ Distribuidora (Marcia), parte da Barcarena no pedido de refrigerante (total do pedido R$ 1.717,00 = R$ 1.267,00 Barcarena + R$ 450,00 Vila); beneficiário novo na Stone"
+          },
+          "amount": 1267.0
+        },
+        {
+          "label": {
+            "en": "Supplier (role not confirmed): M. R. (receipt posted by Manager: Lucas as \"Pedido lameira\": pizza boxes 35 cm and 30 cm, ketchup, mayonnaise, bags)",
+            "pt": "Fornecedor (papel não confirmado): M. R. (comprovante postado pelo Gerente: Lucas como \"Pedido lameira\": caixas de pizza 35 cm e 30 cm, ketchup, maionese, sacolas)"
+          },
+          "amount": 885.2
+        },
+        {
+          "label": {
+            "en": "Supplier: Mercurio Alimentos (calabresa 36 kg x R$ 19,90, posted by Manager: Lucas as \"Calabresa\")",
+            "pt": "Fornecedor: Mercurio Alimentos (calabresa 36 kg x R$ 19,90, postado pelo Gerente: Lucas como \"Calabresa\")"
+          },
+          "amount": 716.4
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-17T06:55:00-03:00",
-        "until": "2026-12-18T09:07:00-03:00",
-        "openingBalance": 3404.0,
-        "closingBalance": 4544.14,
-        "moneyIn": 1246.0,
-        "salesIn": 1246.0,
-        "nonSalesIn": 0.0,
-        "moneyInCount": 18,
-        "moneyOut": 105.86,
-        "outflowCount": 1,
+        "since": "2026-12-18T09:07:00-03:00",
+        "until": "2026-12-19T07:55:00-03:00",
+        "openingBalance": 4544.14,
+        "closingBalance": 3648.34,
+        "moneyIn": 3559.63,
+        "salesIn": 3130.03,
+        "nonSalesIn": 429.6,
+        "moneyInCount": 41,
+        "moneyOut": 4455.43,
+        "outflowCount": 5,
         "outflows": [
           {
-            "date": "2026-12-17",
-            "time": "17:42",
+            "date": "2026-12-18",
+            "time": "11:55",
             "label": {
-              "en": "Internet: RA Telecom (receipt posted by Manager: Lucas as I B L Banda Larga, R$ 105,86)",
-              "pt": "Internet: RA Telecom (comprovante postado pelo Gerente: Lucas como I B L Banda Larga, R$ 105,86)"
+              "en": "Supplier: Mateus Supermercados (receipt and note from Manager: Lucas, posted as \"Compras mateus vila\"; on 18/12 he confirmed the purchase was almost all for Barcarena, Vila took only 3 tomato sauces)",
+              "pt": "Fornecedor: Mateus Supermercados (comprovante e nota do Gerente: Lucas, postado como \"Compras mateus vila\"; em 18/12 ele confirmou que a compra foi quase toda para a Barcarena, a Vila levou só 3 molhos de tomate)"
             },
-            "amount": 105.86
+            "amount": 1004.63
+          },
+          {
+            "date": "2026-12-18",
+            "time": "14:27",
+            "label": {
+              "en": "Staff: Rayane (receipt posted by Manager: Lucas together with the Mercurio order for requeijão, R$ 582,20 = 10 x R$ 58,22; purpose to confirm)",
+              "pt": "Equipe: Rayane (comprovante postado pelo Gerente: Lucas junto com o pedido da Mercurio de requeijão, R$ 582,20 = 10 x R$ 58,22; finalidade a confirmar)"
+            },
+            "amount": 582.2
+          },
+          {
+            "date": "2026-12-18",
+            "time": "15:08",
+            "label": {
+              "en": "Beverage supplier: MJ Distribuidora (Marcia), Barcarena share of the soft drink order (order total R$ 1.717,00 = R$ 1.267,00 Barcarena + R$ 450,00 Vila); new payee in Stone",
+              "pt": "Fornecedor de bebidas: MJ Distribuidora (Marcia), parte da Barcarena no pedido de refrigerante (total do pedido R$ 1.717,00 = R$ 1.267,00 Barcarena + R$ 450,00 Vila); beneficiário novo na Stone"
+            },
+            "amount": 1267.0
+          },
+          {
+            "date": "2026-12-18",
+            "time": "15:56",
+            "label": {
+              "en": "Supplier (role not confirmed): M. R. (receipt posted by Manager: Lucas as \"Pedido lameira\": pizza boxes 35 cm and 30 cm, ketchup, mayonnaise, bags)",
+              "pt": "Fornecedor (papel não confirmado): M. R. (comprovante postado pelo Gerente: Lucas como \"Pedido lameira\": caixas de pizza 35 cm e 30 cm, ketchup, maionese, sacolas)"
+            },
+            "amount": 885.2
+          },
+          {
+            "date": "2026-12-18",
+            "time": "16:09",
+            "label": {
+              "en": "Supplier: Mercurio Alimentos (calabresa 36 kg x R$ 19,90, posted by Manager: Lucas as \"Calabresa\")",
+              "pt": "Fornecedor: Mercurio Alimentos (calabresa 36 kg x R$ 19,90, postado pelo Gerente: Lucas como \"Calabresa\")"
+            },
+            "amount": 716.4
           }
         ],
-        "net": 1140.14
+        "net": -895.8
       },
       "lastWednesday": {
         "date": "2026-12-16",
@@ -67,8 +131,8 @@
           "stoneTime": "16:29"
         },
         "restockStatus": {
-          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12).",
-          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12)."
+          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12). No Boutique Pix since 16/12.",
+          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12). Nenhum Pix da Boutique desde 16/12."
         }
       },
       "debtRemaining": 16625.0,
@@ -85,12 +149,12 @@
         "restockPix": 2134.0,
         "recommendedTotalPix": 2134.0,
         "floor": 3500.0,
-        "projectedMorningCash": 4485.47,
-        "weeklyCapacity4WeekAverage": 959.89,
+        "projectedMorningCash": 2788.59,
+        "weeklyCapacity4WeekAverage": 224.06,
         "bindingConstraint": {
           "id": "januaryFloor",
-          "en": "January floor. Projected cash on Wednesday 23/12 morning R$ 4.485,47 (balance R$ 4.544,14 plus 5 days of expected sales, less bills, weekly variable spend and the R$ 1.500,00 owner draw planned for 21/12, which Owner: Troy decides on Monday 21/12). Less the estimated restock R$ 2.134,00 that leaves R$ 2.351,47, which is R$ 1.148,53 under the R$ 3.500,00 January floor. So no debt payment fits on 23/12, and even the restock alone dips under the floor. Without the 21/12 owner draw the result would be R$ 351,47 above the floor, so up to R$ 350,00 of debt could be paid.",
-          "pt": "Piso de janeiro. Caixa projetado na manhã de quarta 23/12 R$ 4.485,47 (saldo R$ 4.544,14 mais 5 dias de vendas esperadas, menos contas, gastos variáveis da semana e a retirada de R$ 1.500,00 planejada para 21/12, que o Owner: Troy decide na segunda 21/12). Menos a reposição estimada R$ 2.134,00 sobram R$ 2.351,47, R$ 1.148,53 abaixo do piso de janeiro de R$ 3.500,00. Então nenhum pagamento da dívida cabe em 23/12, e até a reposição sozinha fica abaixo do piso. Sem a retirada de 21/12 o resultado ficaria R$ 351,47 acima do piso, então até R$ 350,00 da dívida poderiam ser pagos."
+          "en": "January floor. Projected cash on Wednesday 23/12 morning R$ 2.788,59 (balance R$ 3.648,34 plus 4 days of expected sales, less bills, weekly variable spend and the R$ 1.500,00 owner draw planned for 21/12, which Owner: Troy decides on Monday 21/12). Less the estimated restock R$ 2.134,00 that leaves R$ 654,59, which is R$ 2.845,41 under the R$ 3.500,00 January floor. So no debt payment fits on 23/12, and even the restock alone dips under the floor. Friday 18/12 supplier and beverage payments (R$ 4.455,43) plus the low balance drove this. Without the 21/12 owner draw the result would be -R$ 1.561,41, still under the floor.",
+          "pt": "Piso de janeiro. Caixa projetado na manhã de quarta 23/12 R$ 2.788,59 (saldo R$ 3.648,34 mais 4 dias de vendas esperadas, menos contas, gastos variáveis da semana e a retirada de R$ 1.500,00 planejada para 21/12, que o Owner: Troy decide na segunda 21/12). Menos a reposição estimada R$ 2.134,00 sobram R$ 654,59, R$ 2.845,41 abaixo do piso de janeiro de R$ 3.500,00. Então nenhum pagamento da dívida cabe em 23/12, e até a reposição sozinha fica abaixo do piso. Os pagamentos de fornecedores e bebidas de sexta 18/12 (R$ 4.455,43) junto com o saldo baixo levaram a isso. Sem a retirada de 21/12 o resultado seria -R$ 1.561,41, ainda abaixo do piso."
         },
         "restockStatus": {
           "en": "Estimated from the 16/12 receipt order; real total from Manager: Lucas before the Pix",
@@ -109,106 +173,107 @@
         "pt": "Reserva não ativada / não aparece nesta conta."
       },
       "earlyPayout": "off (no anticipation active)",
-      "sales7dPrevPull": 13190.75,
-      "moneyIn7d": 13433.98,
-      "moneyInPrior7d": 13136.25,
-      "moneyIn7dChange": 0.0227,
-      "yesterdaySalesIn": 1325.22
+      "sales7dPrevPull": 12618.9,
+      "moneyIn7d": 14260.48,
+      "moneyInPrior7d": 13036.7,
+      "moneyIn7dChange": 0.0939,
+      "yesterdaySalesIn": 2995.62,
+      "yesterdayNonSalesInflows": [
+        {
+          "label": {
+            "en": "Transfer from Vila: reimbursement from Vila to Barcarena, R$ 429,60 (not sales)",
+            "pt": "Transferência da Vila: devolução da Vila para a Barcarena, R$ 429,60 (não é venda)"
+          },
+          "amount": 429.6
+        }
+      ],
+      "lowestBalanceSinceLastPull": {
+        "balance": 88.71,
+        "at": "2026-12-18T16:09:00-03:00",
+        "note": {
+          "en": "Under R$ 500,00 from 16:09 to 16:49 on 18/12, before the R$ 429,60 reimbursement from Vila and night sales.",
+          "pt": "Abaixo de R$ 500,00 das 16h09 às 16h49 de 18/12, antes da devolução de R$ 429,60 da Vila e das vendas da noite."
+        }
+      }
     },
     {
       "id": "vila",
-      "date": "2026-12-18",
-      "asOf": "2026-12-18T09:07:00-03:00",
-      "bankBalance": 1837.3,
+      "date": "2026-12-19",
+      "asOf": "2026-12-19T07:55:00-03:00",
+      "bankBalance": 1844.63,
       "reserva": null,
-      "sales7d": 5851.56,
+      "sales7d": 6002.5,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-17",
-      "yesterdayIn": 591.33,
+      "yesterdayDate": "2026-12-18",
+      "yesterdayIn": 934.88,
       "yesterdayInSales": true,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 440.23,
-      "yesterdayNet": 151.1,
+      "yesterdayOut": 989.6,
+      "yesterdayNet": -54.72,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Internet: RA Telecom (receipt posted by Manager: Lucas as I B L Banda Larga, R$ 104,21)",
-            "pt": "Internet: RA Telecom (comprovante postado pelo Gerente: Lucas como I B L Banda Larga, R$ 104,21)"
+            "en": "Beverage supplier: MJ Distribuidora (Marcia), Vila share of the soft drink order (order total R$ 1.717,00); new payee in Stone",
+            "pt": "Fornecedor de bebidas: MJ Distribuidora (Marcia), parte da Vila no pedido de refrigerante (total do pedido R$ 1.717,00); beneficiário novo na Stone"
           },
-          "amount": 104.21
+          "amount": 450.0
         },
         {
           "label": {
-            "en": "Delivery: Albert (motoboy, small Pix)",
-            "pt": "Entrega: Albert (motoboy, Pix pequeno)"
+            "en": "Transfer to Barcarena: reimbursement from Vila to Barcarena (posted by Manager: Lucas as \"Devolução de vila pra barcarena\"): goods Vila took, calabresa R$ 90,00, corn flour R$ 12,00, ketchup R$ 30,00, mayonnaise R$ 30,00, pizza boxes R$ 231,60, tomato sauce R$ 36,00",
+            "pt": "Transferência para a Barcarena: devolução da Vila para a Barcarena (postada pelo Gerente: Lucas como \"Devolução de vila pra barcarena\"): mercadorias que a Vila levou, calabresa R$ 90,00, fubá R$ 12,00, ketchup R$ 30,00, maionese R$ 30,00, caixas de pizza R$ 231,60, molho de tomate R$ 36,00"
           },
-          "amount": 10.0
+          "amount": 429.6
         },
         {
           "label": {
-            "en": "Customer change: Gabrielle (posted by Manager: Lucas as \"Troco\")",
-            "pt": "Troco a cliente: Gabrielle (postado pelo Gerente: Lucas como \"Troco\")"
+            "en": "Staff: Artur (staff Pix)",
+            "pt": "Equipe: Artur (Pix de equipe)"
           },
-          "amount": 46.02
-        },
-        {
-          "label": {
-            "en": "Staff: Ruan (4 days at R$ 70,00; paid from Vila, Manager: Lucas said it was the wrong store and he would put the R$ 280,00 back into Vila; no reimbursement seen in Stone yet)",
-            "pt": "Equipe: Ruan (4 dias a R$ 70,00; pago pela Vila, o Gerente: Lucas disse que foi a pizzaria errada e que ia repor os R$ 280,00 na Vila; nenhuma reposição vista na Stone ainda)"
-          },
-          "amount": 280.0
+          "amount": 110.0
         }
       ],
       "sinceLastPull": {
-        "since": "2026-12-17T06:55:00-03:00",
-        "until": "2026-12-18T09:07:00-03:00",
-        "openingBalance": 1686.2,
-        "closingBalance": 1837.3,
-        "moneyIn": 591.33,
-        "salesIn": 591.33,
+        "since": "2026-12-18T09:07:00-03:00",
+        "until": "2026-12-19T07:55:00-03:00",
+        "openingBalance": 1837.3,
+        "closingBalance": 1844.63,
+        "moneyIn": 996.93,
+        "salesIn": 996.93,
         "nonSalesIn": 0.0,
-        "moneyInCount": 9,
-        "moneyOut": 440.23,
-        "outflowCount": 4,
+        "moneyInCount": 14,
+        "moneyOut": 989.6,
+        "outflowCount": 3,
         "outflows": [
           {
-            "date": "2026-12-17",
-            "time": "17:47",
+            "date": "2026-12-18",
+            "time": "15:06",
             "label": {
-              "en": "Internet: RA Telecom (receipt posted by Manager: Lucas as I B L Banda Larga, R$ 104,21)",
-              "pt": "Internet: RA Telecom (comprovante postado pelo Gerente: Lucas como I B L Banda Larga, R$ 104,21)"
+              "en": "Beverage supplier: MJ Distribuidora (Marcia), Vila share of the soft drink order (order total R$ 1.717,00); new payee in Stone",
+              "pt": "Fornecedor de bebidas: MJ Distribuidora (Marcia), parte da Vila no pedido de refrigerante (total do pedido R$ 1.717,00); beneficiário novo na Stone"
             },
-            "amount": 104.21
+            "amount": 450.0
           },
           {
-            "date": "2026-12-17",
-            "time": "19:16",
+            "date": "2026-12-18",
+            "time": "16:49",
             "label": {
-              "en": "Delivery: Albert (motoboy, small Pix)",
-              "pt": "Entrega: Albert (motoboy, Pix pequeno)"
+              "en": "Transfer to Barcarena: reimbursement from Vila to Barcarena (posted by Manager: Lucas as \"Devolução de vila pra barcarena\"): goods Vila took, calabresa R$ 90,00, corn flour R$ 12,00, ketchup R$ 30,00, mayonnaise R$ 30,00, pizza boxes R$ 231,60, tomato sauce R$ 36,00",
+              "pt": "Transferência para a Barcarena: devolução da Vila para a Barcarena (postada pelo Gerente: Lucas como \"Devolução de vila pra barcarena\"): mercadorias que a Vila levou, calabresa R$ 90,00, fubá R$ 12,00, ketchup R$ 30,00, maionese R$ 30,00, caixas de pizza R$ 231,60, molho de tomate R$ 36,00"
             },
-            "amount": 10.0
+            "amount": 429.6
           },
           {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "time": "23:44",
             "label": {
-              "en": "Customer change: Gabrielle (posted by Manager: Lucas as \"Troco\")",
-              "pt": "Troco a cliente: Gabrielle (postado pelo Gerente: Lucas como \"Troco\")"
+              "en": "Staff: Artur (staff Pix)",
+              "pt": "Equipe: Artur (Pix de equipe)"
             },
-            "amount": 46.02
-          },
-          {
-            "date": "2026-12-17",
-            "time": "23:48",
-            "label": {
-              "en": "Staff: Ruan (4 days at R$ 70,00; paid from Vila, Manager: Lucas said it was the wrong store and he would put the R$ 280,00 back into Vila; no reimbursement seen in Stone yet)",
-              "pt": "Equipe: Ruan (4 dias a R$ 70,00; pago pela Vila, o Gerente: Lucas disse que foi a pizzaria errada e que ia repor os R$ 280,00 na Vila; nenhuma reposição vista na Stone ainda)"
-            },
-            "amount": 280.0
+            "amount": 110.0
           }
         ],
-        "net": 151.1
+        "net": 7.33
       },
       "lastWednesday": {
         "date": "2026-12-16",
@@ -229,8 +294,8 @@
           "stoneTime": "16:26"
         },
         "restockStatus": {
-          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12).",
-          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12)."
+          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix (17/12). No Boutique Pix since 16/12.",
+          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix (17/12). Nenhum Pix da Boutique desde 16/12."
         }
       },
       "debtRemaining": 3015.0,
@@ -242,17 +307,17 @@
         "date": "2026-12-23",
         "projected": true,
         "decision": "Owner: Troy decides on the morning of 23/12",
-        "maxSafeDebtPayment": 1327.92,
-        "recommendedDebtPix": 1320.0,
+        "maxSafeDebtPayment": 686.06,
+        "recommendedDebtPix": 680.0,
         "restockPix": 762.0,
-        "recommendedTotalPix": 2082.0,
+        "recommendedTotalPix": 1442.0,
         "floor": 1500.0,
-        "projectedMorningCash": 3665.4,
-        "weeklyCapacity4WeekAverage": 1190.97,
+        "projectedMorningCash": 3023.54,
+        "weeklyCapacity4WeekAverage": 892.34,
         "bindingConstraint": {
           "id": "weekResult",
-          "en": "Week result. Projected cash on Wednesday 23/12 morning R$ 3.665,40 less the estimated restock R$ 762,00 less the R$ 1.500,00 January floor = R$ 1.403,40; the week result is R$ 1.327,92, so it binds. Rent part 2 (R$ 750,00, around 24/12, a closed day) and gas (about R$ 216,00) fall right after the Pix; keeping them on top of the floor would cut the debt part to about R$ 360,00. The R$ 280,00 Ruan payment left Vila on 17/12 and the reimbursement Manager: Lucas promised is not in Stone yet.",
-          "pt": "Resultado da semana. Caixa projetado na manhã de quarta 23/12 R$ 3.665,40 menos a reposição estimada R$ 762,00 menos o piso de janeiro de R$ 1.500,00 = R$ 1.403,40; o resultado da semana é R$ 1.327,92, então ele limita. O aluguel parte 2 (R$ 750,00, por volta de 24/12, dia fechado) e o gás (cerca de R$ 216,00) caem logo depois do Pix; mantê-los acima do piso reduziria a parte da dívida para cerca de R$ 360,00. O pagamento de R$ 280,00 do Ruan saiu da Vila em 17/12 e a reposição prometida pelo Gerente: Lucas ainda não aparece na Stone."
+          "en": "Week result. Projected cash on Wednesday 23/12 morning R$ 3.023,54 less the estimated restock R$ 762,00 less the R$ 1.500,00 January floor = R$ 761,54; the week result is R$ 686,06, so it binds. Rent part 2 (R$ 750,00, around 24/12, a closed day) and gas (about R$ 216,00, next about 23/12) fall on or right after the Pix; keeping them on top of the floor would cut the debt part to about R$ 0,00. The R$ 429,60 reimbursement to Barcarena on 18/12 and weaker 7-day money in (-23,9%) lowered the result versus 18/12.",
+          "pt": "Resultado da semana. Caixa projetado na manhã de quarta 23/12 R$ 3.023,54 menos a reposição estimada R$ 762,00 menos o piso de janeiro de R$ 1.500,00 = R$ 761,54; o resultado da semana é R$ 686,06, então ele limita. O aluguel parte 2 (R$ 750,00, por volta de 24/12, dia fechado) e o gás (cerca de R$ 216,00, próximo por volta de 23/12) caem no dia do Pix ou logo depois; mantê-los acima do piso reduziria a parte da dívida para cerca de R$ 0,00. A devolução de R$ 429,60 para a Barcarena em 18/12 e as entradas mais fracas em 7 dias (-23,9%) reduziram o resultado em relação a 18/12."
         },
         "restockStatus": {
           "en": "Estimated from the 16/12 receipt order; real total from Manager: Lucas before the Pix",
@@ -273,11 +338,16 @@
         "en": "Antecipação ativa: card sales land daily.",
         "pt": "Antecipação ativa: vendas no cartão caem diariamente."
       },
-      "sales7dPrevPull": 5847.57,
-      "moneyIn7d": 6911.52,
-      "moneyInPrior7d": 8511.79,
-      "moneyIn7dChange": -0.188,
-      "yesterdaySalesIn": 591.33
+      "sales7dPrevPull": 5851.56,
+      "moneyIn7d": 6713.81,
+      "moneyInPrior7d": 8827.15,
+      "moneyIn7dChange": -0.2394,
+      "yesterdaySalesIn": 934.88,
+      "yesterdayNonSalesInflows": [],
+      "ruanReimbursement": {
+        "en": "Open item closed by Manager: Lucas on 18/12 16:50: \"O pagamento do ruan foi feito pela conta certa\". No R$ 280,00 transfer back to Vila is expected; none arrived.",
+        "pt": "Item aberto encerrado pelo Gerente: Lucas em 18/12 16h50: \"O pagamento do ruan foi feito pela conta certa\". Não se espera devolução de R$ 280,00 para a Vila; nenhuma chegou."
+      }
     }
   ]
 }
