@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-21",
+  asOf: "2026-12-22",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,110 +9740,56 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-    "date": "2026-12-21",
-    "source": "Stone reading 21/12/2026, Barcarena 08:16 BRT, Vila 08:47 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
-    "bar": 6827.31,
-    "vila": 6192.06,
+    "date": "2026-12-22",
+    "source": "Stone reading 22/12/2026, Barcarena 07:50 BRT, Vila 07:52 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
+    "bar": 5876.4,
+    "vila": 4940.57,
     "moves": [
-      {
-        "date": "2026-12-20",
-        "store": "bar",
-        "type": "out",
-        "category": "suppliers",
-        "label": "Fornecedor: Pedro (costela; postado pelo Gerente: Lucas como \"Mandei 200,00 pro vô pra ele fazer a costela da pizzaria\") / Supplier: Pedro (costela; posted by Manager: Lucas as \"Mandei 200,00 pro vô pra ele fazer a costela da pizzaria\") (08:45)",
-        "amount": 200.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "bar",
-        "type": "out",
-        "category": "people",
-        "label": "Motoboy: Luis (Barcarena 19/12) / Motoboy: Luis (Barcarena 19/12) (09:17)",
-        "amount": 138.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "bar",
-        "type": "out",
-        "category": "people",
-        "label": "Pagamento do gerente: Lucas (pagamento semanal, pago no domingo) / Manager pay: Lucas (weekly pay, paid Sunday) (10:17)",
-        "amount": 1080.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "bar",
-        "type": "out",
-        "category": "people",
-        "label": "Motoboy: Kleymyson (Ks), Barcarena / Motoboy: Kleymyson (Ks), Barcarena (15:59)",
-        "amount": 121.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "bar",
-        "type": "out",
-        "category": "other",
-        "label": "Pix pequeno: Antonio (sem legenda postada; finalidade desconhecida) / Small Pix: Antonio (no caption posted; purpose unknown) (20:52)",
-        "amount": 12.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "vila",
-        "type": "out",
-        "category": "people",
-        "label": "Equipe: Ruan, dois dias de trabalho (Vila) / Staff: Ruan, two days of work (Vila) (07:25)",
-        "amount": 140.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "vila",
-        "type": "out",
-        "category": "people",
-        "label": "Motoboy: Andrey, Vila 18/12 / Motoboy: Andrey, Vila 18/12 (08:49)",
-        "amount": 8.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "vila",
-        "type": "out",
-        "category": "people",
-        "label": "Motoboy: Claudio, Vila 18/12 / Motoboy: Claudio, Vila 18/12 (08:50)",
-        "amount": 40.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "vila",
-        "type": "out",
-        "category": "people",
-        "label": "Motoboy: Luis Felipe, Vila 18/12 / Motoboy: Luis Felipe, Vila 18/12 (08:57)",
-        "amount": 30.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "vila",
-        "type": "out",
-        "category": "people",
-        "label": "Motoboy: Gustavo, Vila 19/12 / Motoboy: Gustavo, Vila 19/12 (09:02)",
-        "amount": 90.0,
-        "source": "Stone reading 21/12/2026"
-      },
-      {
-        "date": "2026-12-20",
-        "store": "vila",
-        "type": "out",
-        "category": "people",
-        "label": "Equipe: Yan, Vila, inclui R$ 25,00 de Uber / Staff: Yan, Vila, includes R$ 25,00 of Uber (16:04)",
-        "amount": 125.0,
-        "source": "Stone reading 21/12/2026"
-      }
+    {
+      "date": "2026-12-21",
+      "store": "bar",
+      "type": "out",
+      "category": "people",
+      "label": "Retirada: Paula (única de R$ 2.000,00 aprovada pelo Owner: Troy para segunda 21/12; limite semanal padrão R$ 1.800,00) / Owner draw: Paula (one-time R$ 2.000,00 approved by Owner: Troy for Monday 21/12; standing weekly cap R$ 1.800,00) (09:08)",
+      "amount": 2000.0,
+      "source": "Stone reading 22/12/2026"
+    },
+    {
+      "date": "2026-12-21",
+      "store": "bar",
+      "type": "out",
+      "category": "people",
+      "label": "Equipe: Luiz Felipe (Fellps), compra de fermento; o Gerente: Lucas postou 'Acabou fermento' com o comprovante / Staff: Luiz Felipe (Fellps), yeast purchase; Manager: Lucas posted 'Acabou fermento' with the receipt (17:29)",
+      "amount": 30.0,
+      "source": "Stone reading 22/12/2026"
+    },
+    {
+      "date": "2026-12-21",
+      "store": "vila",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor: Mercúrio Alimentos (calabresa 54 kg e bacon 10 kg; comprovante postado pelo Gerente: Lucas, compra antecipada de fim de ano) / Supplier: Mercúrio Alimentos (calabresa 54 kg and bacon 10 kg; receipt posted by Manager: Lucas, early holiday purchase) (14:44)",
+      "amount": 1379.1,
+      "source": "Stone reading 22/12/2026"
+    },
+    {
+      "date": "2026-12-21",
+      "store": "vila",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor: Logui Distribuição (cream cheese e recheio de chocolate; comprovante postado pelo Gerente: Lucas) / Supplier: Logui Distribuição (cream cheese and chocolate filling; receipt posted by Manager: Lucas) (14:48)",
+      "amount": 368.3,
+      "source": "Stone reading 22/12/2026"
+    },
+    {
+      "date": "2026-12-21",
+      "store": "vila",
+      "type": "out",
+      "category": "people",
+      "label": "Equipe: Artur (sem legenda postada; finalidade desconhecida) / Staff: Artur (no caption posted; purpose unknown) (23:41)",
+      "amount": 107.0,
+      "source": "Stone reading 22/12/2026"
+    }
     ]
   },
   cashSeries: {
@@ -10255,7 +10201,7 @@ window.PDATA = {
     ]
   }
 },
-  debt: { asOf: "2026-12-21", source: "Stone extrato 21/12 Barcarena 08:16, Vila 08:47. No new Boutique Pix. Debts stay Barcarena R$ 16.625,00 and Vila R$ 3.015,00.", bar: 16625, vila: 3015, loans: 0,
+  debt: { asOf: "2026-12-22", source: "Stone home reading 22/12, Barcarena about 07:50, Vila about 07:52. No new Boutique Pix. Debts stay Barcarena R$ 16.625,00 and Vila R$ 3.015,00.", bar: 16625, vila: 3015, loans: 0,
     weekly: 0, start: "2026-12-23",
     drinks: { name: "Beverage supplier: Jonas", amount: null, store: "separate", vila: null, bar: null, range: "Unverified 03/11 figure. Not part of the current Boutique debt.", terms: "Do not use the old R$ 1.752 balance." },
     onlyTheseTwo: false, paidOff: ["Mateus Supermercados", "Atacadão"], paidOffNote: "The 03/11 note is stale. Current Boutique debt is per store: Barcarena R$ 16.625,00 and Vila R$ 3.015,00." },
