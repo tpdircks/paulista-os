@@ -1,173 +1,105 @@
 {
-  "source": "Stone home reading 22/12, Barcarena about 07:50, Vila about 07:52",
+  "source": "Stone reading 23/12/2026, about 09:30 BRT",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-22",
-      "asOf": "2026-12-22T07:50:00-03:00",
-      "bankBalance": 5876.4,
+      "date": "2026-12-23",
+      "asOf": "2026-12-23T09:30:00-03:00",
+      "bankBalance": 7917.8,
       "reserva": null,
-      "sales7d": 13690.7,
-      "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-21",
-      "yesterdayIn": 1168.35,
-      "yesterdayInSales": 1168.35,
-      "yesterdaySalesIn": 1168.35,
+      "sales7d": null,
+      "receivables18m": null,
+      "yesterdayDate": "2026-12-22",
+      "yesterdayIn": 1828.41,
+      "yesterdayInSales": 1828.41,
+      "yesterdaySalesIn": 1828.41,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 3489.0,
-      "yesterdayNet": -2320.65,
-      "yesterdayOutflows": [
-        {
-          "label": {
-            "en": "Staff: Luiz Felipe (Fellps), weekend pay",
-            "pt": "Equipe: Luiz Felipe (Fellps), pagamento do fim de semana"
-          },
-          "amount": 330.0
-        },
-        {
-          "label": {
-            "en": "Staff: Jadson, weekend pay",
-            "pt": "Equipe: Jadson, pagamento do fim de semana"
-          },
-          "amount": 200.0
-        },
-        {
-          "label": {
-            "en": "Staff: Samira (includes Staff: Ângelo paid to Samira)",
-            "pt": "Equipe: Samira (inclui Equipe: Ângelo pago à Samira)"
-          },
-          "amount": 190.0
-        },
-        {
-          "label": {
-            "en": "Staff: Yan",
-            "pt": "Equipe: Yan"
-          },
-          "amount": 100.0
-        },
-        {
-          "label": {
-            "en": "Staff: Livia",
-            "pt": "Equipe: Livia"
-          },
-          "amount": 70.0
-        },
-        {
-          "label": {
-            "en": "Motoboy: Kleymyson (Ks)",
-            "pt": "Motoboy: Kleymyson (Ks)"
-          },
-          "amount": 144.0
-        },
-        {
-          "label": {
-            "en": "Staff: Matheus",
-            "pt": "Equipe: Matheus"
-          },
-          "amount": 145.0
-        },
-        {
-          "label": {
-            "en": "Staff: Vanderson",
-            "pt": "Equipe: Vanderson"
-          },
-          "amount": 280.0
-        },
-        {
-          "label": {
-            "en": "Owner draw: Paula (one-time R$ 2.000,00 approved by Owner: Troy)",
-            "pt": "Retirada: Paula (única de R$ 2.000,00 aprovada pelo Owner: Troy)"
-          },
-          "amount": 2000.0
-        },
-        {
-          "label": {
-            "en": "Staff: Luiz Felipe (Fellps), yeast purchase",
-            "pt": "Equipe: Luiz Felipe (Fellps), compra de fermento"
-          },
-          "amount": 30.0
-        }
-      ],
+      "yesterdayOut": 0.0,
+      "yesterdayNet": 1828.41,
+      "yesterdayOutflows": [],
       "yesterdayNonSalesInflows": [],
       "sinceLastPull": {
-        "since": "2026-12-21T08:16:00-03:00",
-        "until": "2026-12-22T07:50:00-03:00",
-        "openingBalance": 6827.31,
-        "closingBalance": 5876.4,
-        "moneyIn": 1079.09,
-        "salesIn": 1079.09,
+        "since": "2026-12-22T07:50:00-03:00",
+        "until": "2026-12-23T09:30:00-03:00",
+        "openingBalance": 5876.4,
+        "closingBalance": 7917.8,
+        "moneyIn": 2041.4,
+        "salesIn": 2041.4,
         "nonSalesIn": 0.0,
-        "moneyInCount": 16,
-        "moneyOut": 2030.0,
-        "outflowCount": 2,
-        "outflows": [
-          {
-            "date": "2026-12-21",
-            "time": "09:08",
-            "label": {
-              "en": "Owner draw: Paula (one-time R$ 2.000,00 approved by Owner: Troy for Monday 21/12; standing weekly cap R$ 1.800,00)",
-              "pt": "Retirada: Paula (única de R$ 2.000,00 aprovada pelo Owner: Troy para segunda 21/12; limite semanal padrão R$ 1.800,00)"
-            },
-            "amount": 2000.0
-          },
-          {
-            "date": "2026-12-21",
-            "time": "17:29",
-            "label": {
-              "en": "Staff: Luiz Felipe (Fellps), yeast purchase; Manager: Lucas posted \"Acabou fermento\" with the receipt",
-              "pt": "Equipe: Luiz Felipe (Fellps), compra de fermento; o Gerente: Lucas postou \"Acabou fermento\" com o comprovante"
-            },
-            "amount": 30.0
-          }
-        ]
+        "moneyInCount": 27,
+        "moneyOut": 0.0,
+        "outflowCount": 0,
+        "outflows": []
       },
       "thisWednesday": {
-        "date": "2026-12-16",
-        "paidByReceipt": {
-          "totalPix": 4789.0,
-          "restock": 2134.0,
-          "debt": 2655.0,
-          "stoneVerified": true,
-          "stoneTime": "16:29"
-        },
+        "date": "2026-12-23",
+        "paidByReceipt": null,
         "restockStatus": {
-          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix. No Boutique Pix since 16/12.",
-          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix. Nenhum Pix da Boutique desde 16/12."
+          "en": "No Boutique Pix on 22/12 or 23/12 so far (Stone extrato). Owner: Troy decides today.",
+          "pt": "Nenhum Pix da Boutique em 22/12 ou 23/12 até agora (extrato Stone). O Owner: Troy decide hoje."
         }
       },
       "nextWednesday": {
         "date": "2026-12-23",
-        "projected": true,
-        "decision": "Owner: Troy decides on the morning of 23/12",
-        "maxSafeDebtPayment": 685.22,
-        "recommendedDebtPix": 680.0,
+        "projected": false,
+        "decision": "Owner: Troy decides today 23/12",
+        "maxSafeDebtPayment": 820.0,
+        "recommendedDebtPix": 820.0,
         "restockPix": 2134.0,
-        "recommendedTotalPix": 2814.0,
+        "recommendedTotalPix": 2954.0,
         "floor": 3500.0,
-        "projectedMorningCash": 6535.22,
+        "projectedMorningCash": 7917.8,
         "weeklyCapacity4WeekAverage": 224.06,
         "bindingConstraint": {
-          "id": "weekResult",
-          "en": "Week result. Projected cash on Wednesday 23/12 morning R$ 6.535,22 (balance R$ 5.876,40 plus Tuesday expected sales R$ 1.808,57, less gas R$ 216,00 and one day of weekly variable spend). The Monday 21/12 owner draw of R$ 2.000,00 is already paid, so it is not subtracted again. Less the estimated restock R$ 2.134,00 and the R$ 3.500,00 January floor leaves R$ 685,22, so max safe debt payment R$ 685,22. Not included: the extra shopping Manager: Lucas announced for Tuesday 22/12 at Mateus (amount not given), which would lower this.",
-          "pt": "Resultado da semana. Caixa projetado na manhã de quarta 23/12 R$ 6.535,22 (saldo R$ 5.876,40 mais vendas esperadas de terça R$ 1.808,57, menos gás R$ 216,00 e um dia de gastos variáveis semanais). A retirada de segunda 21/12 de R$ 2.000,00 já foi paga, então não é subtraída de novo. Menos a reposição estimada de R$ 2.134,00 e o piso de janeiro de R$ 3.500,00 sobram R$ 685,22, então pagamento máximo seguro da dívida R$ 685,22. Não incluído: as compras extras que o Gerente: Lucas anunciou para terça 22/12 no Mateus (valor não informado), que reduziriam esse valor."
+          "id": "weekLowPoint",
+          "en": "Lowest projected balance before the next Wednesday, Thursday 24/12 (closed day), is R$ 7.456,20 with no reimbursement to Vila, or R$ 6.459,96 after the known minimum reimbursement of R$ 996,24. Less the R$ 3.500,00 holiday floor leaves R$ 3.956,20 or R$ 2.959,96 for the whole Boutique Pix. Less the estimated restock R$ 2.134,00, the debt part is R$ 1.820,00 or R$ 820,00 (rounded down to R$ 10).",
+          "pt": "O menor saldo projetado antes da próxima quarta, quinta 24/12 (dia fechado), é R$ 7.456,20 sem devolução à Vila, ou R$ 6.459,96 após a devolução mínima conhecida de R$ 996,24. Menos o piso de fim de ano de R$ 3.500,00 sobram R$ 3.956,20 ou R$ 2.959,96 para o Pix total da Boutique. Menos a reposição estimada de R$ 2.134,00, a parte da dívida fica em R$ 1.820,00 ou R$ 820,00 (arredondado para baixo até R$ 10)."
         },
+        "scenarios": {
+          "noReimbursement": {
+            "reimbursement": 0.0,
+            "lowestBeforePix": 7456.2,
+            "lowestDay": "2026-12-24",
+            "maxSafeTotalPix": 3956.2,
+            "rawMaxSafeTotalPix": 3956.2,
+            "restockEstimate": 2134.0,
+            "debtPart": 1820.0,
+            "recommendedTotalPix": 3954.0,
+            "debtAfter": 14805.0,
+            "lowAfterRecommendedPix": 3502.2
+          },
+          "withKnownMinReimbursement": {
+            "reimbursement": 996.24,
+            "lowestBeforePix": 6459.96,
+            "lowestDay": "2026-12-24",
+            "maxSafeTotalPix": 2959.96,
+            "rawMaxSafeTotalPix": 2959.96,
+            "restockEstimate": 2134.0,
+            "debtPart": 820.0,
+            "recommendedTotalPix": 2954.0,
+            "debtAfter": 15805.0,
+            "lowAfterRecommendedPix": 3505.96
+          }
+        },
+        "headlineBasis": "withKnownMinReimbursement (R$ 996,24), pending the Barcarena/Vila split from Manager: Lucas",
         "restockStatus": {
           "en": "Estimated from the 16/12 receipt order; real total from Manager: Lucas before the Pix",
           "pt": "Estimado pelo pedido do recibo de 16/12; total real do Gerente: Lucas antes do Pix"
-        }
+        },
+        "projectedPayoffDate": "2028-05-03"
       },
       "debtRemaining": 16625.0,
-      "sales7dPrevPull": 14984.75,
-      "moneyIn7d": 14851.33,
-      "moneyInPrior7d": 13281.97,
-      "moneyIn7dChange": 0.1182,
+      "sales7dPrevPull": null,
+      "moneyIn7d": 15444.32,
+      "moneyInPrior7d": 13646.06,
+      "moneyIn7dChange": 0.1318,
       "sales7dNote": {
-        "en": "Stone home screen, Tuesday 22/12: sales last 7 days R$ 13.690,70. Extrato sales money in for 15/12 to 21/12 is R$ 14.851,33 (the home-screen window and the extrato window differ).",
-        "pt": "Tela inicial da Stone, terça 22/12: vendas dos últimos 7 dias R$ 13.690,70. Entradas de vendas do extrato de 15/12 a 21/12: R$ 14.851,33 (a janela da tela inicial e a do extrato diferem)."
+        "en": "Home screen 7-day sales was not captured in this pull. Extrato sales money in 16/12 to 22/12: R$ 15.444,32 vs 09/12 to 15/12 R$ 13.646,06.",
+        "pt": "As vendas de 7 dias da tela inicial não foram capturadas nesta coleta. Entradas de vendas do extrato de 16/12 a 22/12: R$ 15.444,32 vs 09/12 a 15/12 R$ 13.646,06."
       },
       "receivablesNote": {
-        "en": "Home screen 22/12: receivables over the next 18 months R$ 0,00.",
-        "pt": "Tela inicial 22/12: recebíveis nos próximos 18 meses R$ 0,00."
+        "en": "Receivables on the home screen were not captured in this pull.",
+        "pt": "Os recebíveis da tela inicial não foram capturados nesta coleta."
       },
       "reservaNote": {
         "en": "Reserva not activated / not shown for this account.",
@@ -175,11 +107,11 @@
       },
       "earlyPayout": "off (no anticipation active)",
       "lowestBalanceSinceLastPull": {
-        "balance": 4797.31,
-        "at": "2026-12-21T17:29:00-03:00",
+        "balance": 5876.4,
+        "at": "2026-12-22T07:50:00-03:00",
         "note": {
-          "en": "Lowest balance since the 21/12 pull.",
-          "pt": "Menor saldo desde a coleta de 21/12."
+          "en": "Lowest balance since the 22/12 pull.",
+          "pt": "Menor saldo desde a coleta de 22/12."
         }
       },
       "ownerDrawPlanned": {
@@ -188,8 +120,8 @@
         "seenInStone": true,
         "paidAt": "2026-12-21T09:08:00-03:00",
         "note": {
-          "en": "One-time R$ 2.000,00 owner draw from Barcarena, approved by Owner: Troy, paid 21/12 09:08 to Owner: Paula. R$ 200,00 above the standing weekly cap of R$ 1.800,00, as approved. No owner draw from Vila.",
-          "pt": "Retirada única de R$ 2.000,00 da Barcarena, aprovada pelo Owner: Troy, paga 21/12 09h08 à Owner: Paula. R$ 200,00 acima do limite semanal padrão de R$ 1.800,00, como aprovado. Nenhuma retirada da Vila."
+          "en": "One-time R$ 2.000,00 owner draw from Barcarena, approved by Owner: Troy, paid 21/12 09:08 to Owner: Paula. No other owner draw on 22/12 or 23/12. Next weekly draw (standing cap R$ 1.800,00) expected around 28/12; it falls after the weekend sales, so it does not change today's safe Pix.",
+          "pt": "Retirada única de R$ 2.000,00 da Barcarena, aprovada pelo Owner: Troy, paga 21/12 09h08 à Owner: Paula. Nenhuma outra retirada em 22/12 ou 23/12. Próxima retirada semanal (limite padrão R$ 1.800,00) esperada por volta de 28/12; cai depois das vendas do fim de semana, então não muda o Pix seguro de hoje."
         }
       },
       "lastWednesday": {
@@ -215,159 +147,233 @@
     },
     {
       "id": "vila",
-      "date": "2026-12-22",
-      "asOf": "2026-12-22T07:52:00-03:00",
-      "bankBalance": 4940.57,
+      "date": "2026-12-23",
+      "asOf": "2026-12-23T09:30:00-03:00",
+      "bankBalance": 1797.66,
       "reserva": null,
-      "sales7d": 8616.01,
-      "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-21",
-      "yesterdayIn": 858.96,
-      "yesterdayInSales": 858.96,
-      "yesterdaySalesIn": 858.96,
+      "sales7d": null,
+      "receivables18m": null,
+      "yesterdayDate": "2026-12-22",
+      "yesterdayIn": 482.57,
+      "yesterdayInSales": 482.57,
+      "yesterdaySalesIn": 482.57,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 2285.4,
-      "yesterdayNet": -1426.44,
+      "yesterdayOut": 3625.48,
+      "yesterdayNet": -3142.91,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Staff: Gustavo",
-            "pt": "Equipe: Gustavo"
+            "en": "Maintenance: Jhony, mixer maintenance for Barcarena (Barcarena expense paid by Vila)",
+            "pt": "Manutenção: Jhony, manutenção da masseira da Barcarena (despesa da Barcarena paga pela Vila)"
           },
-          "amount": 86.0
+          "amount": 70.0
         },
         {
           "label": {
-            "en": "Kitchen pay: Thiago (final pay for the week)",
-            "pt": "Pagamento da cozinha: Thiago (pagamento final da semana)"
+            "en": "Supplier: Mercúrio Alimentos, order 264100, requeijão and olives, Barcarena delivery address (Barcarena expense paid by Vila)",
+            "pt": "Fornecedor: Mercúrio Alimentos, pedido 264100, requeijão e azeitonas, entrega em Barcarena (despesa da Barcarena paga pela Vila)"
           },
-          "amount": 205.0
+          "amount": 926.24
         },
         {
           "label": {
-            "en": "Staff: Artur",
-            "pt": "Equipe: Artur"
+            "en": "Supplier: Mateus Supermercados (store split not sent yet)",
+            "pt": "Fornecedor: Mateus Supermercados (divisão por loja ainda não enviada)"
           },
-          "amount": 80.0
+          "amount": 1005.41
         },
         {
           "label": {
-            "en": "Staff: Julio",
-            "pt": "Equipe: Julio"
+            "en": "Supplier: Mateus Supermercados (store split not sent yet)",
+            "pt": "Fornecedor: Mateus Supermercados (divisão por loja ainda não enviada)"
+          },
+          "amount": 139.93
+        },
+        {
+          "label": {
+            "en": "Freight: Jaime (store split not sent yet)",
+            "pt": "Frete: Jaime (divisão por loja ainda não enviada)"
           },
           "amount": 60.0
         },
         {
           "label": {
-            "en": "Supplier: Mercúrio Alimentos (calabresa and bacon)",
-            "pt": "Fornecedor: Mercúrio Alimentos (calabresa e bacon)"
+            "en": "Supplier: Mercúrio Alimentos, chicken 20 kg (store split not sent yet)",
+            "pt": "Fornecedor: Mercúrio Alimentos, frango 20 kg (divisão por loja ainda não enviada)"
           },
-          "amount": 1379.1
+          "amount": 357.0
         },
         {
           "label": {
-            "en": "Supplier: Logui Distribuição (cream cheese and chocolate filling)",
-            "pt": "Fornecedor: Logui Distribuição (cream cheese e recheio de chocolate)"
+            "en": "Supplier: Mercúrio Alimentos, tomato sauce (store split not sent yet)",
+            "pt": "Fornecedor: Mercúrio Alimentos, molho de tomate (divisão por loja ainda não enviada)"
           },
-          "amount": 368.3
+          "amount": 127.3
         },
         {
           "label": {
-            "en": "Staff: Artur (no caption posted; purpose unknown)",
-            "pt": "Equipe: Artur (sem legenda postada; finalidade desconhecida)"
+            "en": "Supplier: Lameira Varejo e Atacado (store split not sent yet)",
+            "pt": "Fornecedor: Lameira Varejo e Atacado (divisão por loja ainda não enviada)"
           },
-          "amount": 107.0
+          "amount": 939.6
         }
       ],
       "yesterdayNonSalesInflows": [],
       "sinceLastPull": {
-        "since": "2026-12-21T08:47:00-03:00",
-        "until": "2026-12-22T07:52:00-03:00",
-        "openingBalance": 6192.06,
-        "closingBalance": 4940.57,
-        "moneyIn": 602.91,
-        "salesIn": 602.91,
+        "since": "2026-12-22T07:52:00-03:00",
+        "until": "2026-12-23T09:30:00-03:00",
+        "openingBalance": 4940.57,
+        "closingBalance": 1797.66,
+        "moneyIn": 482.57,
+        "salesIn": 482.57,
         "nonSalesIn": 0.0,
-        "moneyInCount": 9,
-        "moneyOut": 1854.4,
-        "outflowCount": 3,
+        "moneyInCount": 7,
+        "moneyOut": 3625.48,
+        "outflowCount": 8,
         "outflows": [
           {
-            "date": "2026-12-21",
-            "time": "14:44",
+            "date": "2026-12-22",
+            "time": "09:17",
             "label": {
-              "en": "Supplier: Mercúrio Alimentos (calabresa 54 kg and bacon 10 kg; receipt posted by Manager: Lucas, early holiday purchase)",
-              "pt": "Fornecedor: Mercúrio Alimentos (calabresa 54 kg e bacon 10 kg; comprovante postado pelo Gerente: Lucas, compra antecipada de fim de ano)"
+              "en": "Maintenance: Jhony, mixer maintenance for Barcarena (Barcarena expense paid by Vila)",
+              "pt": "Manutenção: Jhony, manutenção da masseira da Barcarena (despesa da Barcarena paga pela Vila)"
             },
-            "amount": 1379.1
+            "amount": 70.0
           },
           {
-            "date": "2026-12-21",
-            "time": "14:48",
+            "date": "2026-12-22",
+            "time": "09:27",
             "label": {
-              "en": "Supplier: Logui Distribuição (cream cheese and chocolate filling; receipt posted by Manager: Lucas)",
-              "pt": "Fornecedor: Logui Distribuição (cream cheese e recheio de chocolate; comprovante postado pelo Gerente: Lucas)"
+              "en": "Supplier: Mercúrio Alimentos, order 264100 (requeijão and olives, Barcarena delivery address; Barcarena expense paid by Vila)",
+              "pt": "Fornecedor: Mercúrio Alimentos, pedido 264100 (requeijão e azeitonas, entrega em Barcarena; despesa da Barcarena paga pela Vila)"
             },
-            "amount": 368.3
+            "amount": 926.24
           },
           {
-            "date": "2026-12-21",
-            "time": "23:41",
+            "date": "2026-12-22",
+            "time": "10:58",
             "label": {
-              "en": "Staff: Artur (no caption posted; purpose unknown)",
-              "pt": "Equipe: Artur (sem legenda postada; finalidade desconhecida)"
+              "en": "Supplier: Mateus Supermercados (store split not sent yet)",
+              "pt": "Fornecedor: Mateus Supermercados (divisão por loja ainda não enviada)"
             },
-            "amount": 107.0
+            "amount": 1005.41
+          },
+          {
+            "date": "2026-12-22",
+            "time": "10:58",
+            "label": {
+              "en": "Supplier: Mateus Supermercados (store split not sent yet)",
+              "pt": "Fornecedor: Mateus Supermercados (divisão por loja ainda não enviada)"
+            },
+            "amount": 139.93
+          },
+          {
+            "date": "2026-12-22",
+            "time": "11:34",
+            "label": {
+              "en": "Freight: Jaime (store split not sent yet)",
+              "pt": "Frete: Jaime (divisão por loja ainda não enviada)"
+            },
+            "amount": 60.0
+          },
+          {
+            "date": "2026-12-22",
+            "time": "12:02",
+            "label": {
+              "en": "Supplier: Mercúrio Alimentos, chicken 20 kg (store split not sent yet)",
+              "pt": "Fornecedor: Mercúrio Alimentos, frango 20 kg (divisão por loja ainda não enviada)"
+            },
+            "amount": 357.0
+          },
+          {
+            "date": "2026-12-22",
+            "time": "13:21",
+            "label": {
+              "en": "Supplier: Mercúrio Alimentos, tomato sauce (store split not sent yet)",
+              "pt": "Fornecedor: Mercúrio Alimentos, molho de tomate (divisão por loja ainda não enviada)"
+            },
+            "amount": 127.3
+          },
+          {
+            "date": "2026-12-22",
+            "time": "18:51",
+            "label": {
+              "en": "Supplier: Lameira Varejo e Atacado (store split not sent yet)",
+              "pt": "Fornecedor: Lameira Varejo e Atacado (divisão por loja ainda não enviada)"
+            },
+            "amount": 939.6
           }
         ]
       },
       "thisWednesday": {
-        "date": "2026-12-16",
-        "paidByReceipt": {
-          "totalPix": 1262.0,
-          "restock": 762.0,
-          "debt": 500.0,
-          "stoneVerified": true,
-          "stoneTime": "16:26"
-        },
+        "date": "2026-12-23",
+        "paidByReceipt": null,
         "restockStatus": {
-          "en": "Paid per receipt from Manager: Lucas; Stone extrato confirms the Pix. No Boutique Pix since 16/12.",
-          "pt": "Pago segundo recibo do Gerente: Lucas; o extrato da Stone confirma o Pix. Nenhum Pix da Boutique desde 16/12."
+          "en": "No Boutique Pix on 22/12 or 23/12 so far (Stone extrato). Owner: Troy decides today.",
+          "pt": "Nenhum Pix da Boutique em 22/12 ou 23/12 até agora (extrato Stone). O Owner: Troy decide hoje."
         }
       },
       "nextWednesday": {
         "date": "2026-12-23",
-        "projected": true,
-        "decision": "Owner: Troy decides on the morning of 23/12",
-        "maxSafeDebtPayment": 3154.29,
-        "recommendedDebtPix": 3015.0,
-        "restockPix": 762.0,
-        "recommendedTotalPix": 3777.0,
+        "projected": false,
+        "decision": "Owner: Troy decides today 23/12",
+        "maxSafeDebtPayment": 0.0,
+        "recommendedDebtPix": 0.0,
+        "restockPix": 260.0,
+        "recommendedTotalPix": 260.0,
         "floor": 1500.0,
-        "projectedMorningCash": 5491.77,
+        "projectedMorningCash": 1797.66,
         "weeklyCapacity4WeekAverage": 892.34,
         "bindingConstraint": {
-          "id": "debtSize",
-          "en": "Debt size. Week result R$ 3.154,29 is above the remaining debt R$ 3.015,00, so the rule allows paying the full debt. After restock R$ 762,00 and the full debt, projected cash is R$ 1.714,77, only R$ 214,77 above the R$ 1.500,00 January floor. Vila rent part 2 (R$ 750,00, 24/12) and gas (about R$ 216,00, around 23/12) come right after, and Manager: Lucas said on 22/12 07:47 he will buy more products at Mateus today (amount not given; Monday's Mercúrio R$ 1.379,10 and Logui R$ 368,30 were already paid from Vila). If rent part 2 and gas are kept above the floor, the debt part falls to about R$ 2.188,29.",
-          "pt": "Tamanho da dívida. O resultado da semana R$ 3.154,29 está acima da dívida restante de R$ 3.015,00, então a regra permite pagar a dívida inteira. Após a reposição de R$ 762,00 e a dívida inteira, o caixa projetado é R$ 1.714,77, só R$ 214,77 acima do piso de janeiro de R$ 1.500,00. A parte 2 do aluguel da Vila (R$ 750,00, 24/12) e o gás (cerca de R$ 216,00, por volta de 23/12) vêm logo depois, e o Gerente: Lucas disse em 22/12 07h47 que vai comprar mais produtos no Mateus hoje (valor não informado; Mercúrio R$ 1.379,10 e Logui R$ 368,30 de segunda já foram pagos pela Vila). Se a parte 2 do aluguel e o gás forem mantidos acima do piso, a parte da dívida cai para cerca de R$ 2.188,29."
+          "id": "weekLowPoint",
+          "en": "Lowest projected balance before the next Wednesday, Thursday 24/12 after rent part 2, is R$ 765,09 with no reimbursement from Barcarena, already R$ 734,91 under the R$ 1.500,00 holiday floor, so safe Boutique Pix R$ 0,00. With the known minimum reimbursement of R$ 996,24 the low is R$ 1.761,33, so safe total Pix R$ 260,00, not enough for the estimated restock R$ 762,00, debt part R$ 0,00.",
+          "pt": "O menor saldo projetado antes da próxima quarta, quinta 24/12 após a parte 2 do aluguel, é R$ 765,09 sem devolução da Barcarena, já R$ 734,91 abaixo do piso de fim de ano de R$ 1.500,00, então Pix seguro da Boutique R$ 0,00. Com a devolução mínima conhecida de R$ 996,24 o menor saldo é R$ 1.761,33, então Pix total seguro R$ 260,00, insuficiente para a reposição estimada de R$ 762,00, parte da dívida R$ 0,00."
         },
+        "scenarios": {
+          "noReimbursement": {
+            "reimbursement": 0.0,
+            "lowestBeforePix": 765.09,
+            "lowestDay": "2026-12-24",
+            "maxSafeTotalPix": 0.0,
+            "rawMaxSafeTotalPix": -734.91,
+            "restockEstimate": 762.0,
+            "debtPart": 0.0,
+            "recommendedTotalPix": 0.0,
+            "debtAfter": 3015.0,
+            "lowAfterRecommendedPix": 765.09
+          },
+          "withKnownMinReimbursement": {
+            "reimbursement": 996.24,
+            "lowestBeforePix": 1761.33,
+            "lowestDay": "2026-12-24",
+            "maxSafeTotalPix": 261.33,
+            "rawMaxSafeTotalPix": 261.33,
+            "restockEstimate": 762.0,
+            "debtPart": 0.0,
+            "recommendedTotalPix": 260.0,
+            "debtAfter": 3015.0,
+            "lowAfterRecommendedPix": 1501.33
+          }
+        },
+        "headlineBasis": "withKnownMinReimbursement (R$ 996,24), pending the Barcarena/Vila split from Manager: Lucas",
         "restockStatus": {
           "en": "Estimated from the 16/12 receipt order; real total from Manager: Lucas before the Pix",
           "pt": "Estimado pelo pedido do recibo de 16/12; total real do Gerente: Lucas antes do Pix"
-        }
+        },
+        "projectedPayoffDate": "2027-01-20"
       },
       "debtRemaining": 3015.0,
-      "sales7dPrevPull": 9360.94,
-      "moneyIn7d": 9477.77,
-      "moneyInPrior7d": 6616.21,
-      "moneyIn7dChange": 0.4325,
+      "sales7dPrevPull": null,
+      "moneyIn7d": 9110.25,
+      "moneyInPrior7d": 6728.33,
+      "moneyIn7dChange": 0.354,
       "sales7dNote": {
-        "en": "Stone home screen, Tuesday 22/12: sales last 7 days R$ 8.616,01. Extrato sales money in for 15/12 to 21/12 is R$ 9.477,77 (the home-screen window and the extrato window differ).",
-        "pt": "Tela inicial da Stone, terça 22/12: vendas dos últimos 7 dias R$ 8.616,01. Entradas de vendas do extrato de 15/12 a 21/12: R$ 9.477,77 (a janela da tela inicial e a do extrato diferem)."
+        "en": "Home screen 7-day sales was not captured in this pull. Extrato sales money in 16/12 to 22/12: R$ 9.110,25 vs 09/12 to 15/12 R$ 6.728,33.",
+        "pt": "As vendas de 7 dias da tela inicial não foram capturadas nesta coleta. Entradas de vendas do extrato de 16/12 a 22/12: R$ 9.110,25 vs 09/12 a 15/12 R$ 6.728,33."
       },
       "receivablesNote": {
-        "en": "Home screen 22/12: receivables over the next 18 months R$ 0,00.",
-        "pt": "Tela inicial 22/12: recebíveis nos próximos 18 meses R$ 0,00."
+        "en": "Receivables on the home screen were not captured in this pull.",
+        "pt": "Os recebíveis da tela inicial não foram capturados nesta coleta."
       },
       "ruanReimbursement": {
         "en": "Open item closed by Manager: Lucas on 18/12 16:50: \"O pagamento do ruan foi feito pela conta certa\". No R$ 280,00 transfer back to Vila is expected; none arrived.",
@@ -380,11 +386,11 @@
       },
       "earlyPayout": "on (auto daily payout)",
       "lowestBalanceSinceLastPull": {
-        "balance": 4444.66,
-        "at": "2026-12-21T14:48:00-03:00",
+        "balance": 1315.09,
+        "at": "2026-12-22T18:51:00-03:00",
         "note": {
-          "en": "Lowest balance since the 21/12 pull.",
-          "pt": "Menor saldo desde a coleta de 21/12."
+          "en": "Lowest balance since the 22/12 pull.",
+          "pt": "Menor saldo desde a coleta de 22/12."
         }
       },
       "lastWednesday": {
