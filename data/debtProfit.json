@@ -3696,8 +3696,8 @@
           "status": "due-soon",
           "confidence": "low",
           "note": {
-            "en": "Last Stone Pix 18/12 15:06, R$ 450,00. Approved 23/12 to pay MJ soda Pedido 1287 (18/12/26, R$ 404,00) in physical cash, leaving Stone untouched. Cash payment confirmation still pending from Manager: Lucas. Physical cash reported: R$ 460,00 caption (zoomed photo shows 7 x R$ 50 + 2 x R$ 20 = R$ 390,00 visible; asked Manager: Lucas to verify R$ 70,00 behind; opening register R$ 108,00 noted separately). Approved to pay MJ soda Pedido 1287 (18/12/26, R$ 404,00) in cash, leaving R$ 56,00 cash (if R$ 460,00 confirmed) and leaving Stone untouched (projected Thu 24/12 low R$ 2.203,54, safely above the R$ 1.500,00 holiday floor).",
-            "pt": "Último Pix Stone 18/12 15h06, R$ 450,00. Aprovado em 23/12 pagar em dinheiro vivo o refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00), sem mexer na Stone. A confirmação do pagamento em dinheiro ainda está pendente do Gerente: Lucas. Dinheiro vivo informado: legenda R$ 460,00 (a foto ampliada mostra 7 x R$ 50 + 2 x R$ 20 = R$ 390,00 visíveis; pedido ao Gerente: Lucas para conferir R$ 70,00 atrás; caixa de abertura R$ 108,00 anotado à parte). Aprovado pagar em dinheiro o refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00), restando R$ 56,00 em dinheiro (se R$ 460,00 for confirmado) e sem mexer na Stone (menor saldo projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00)."
+            "en": "Last Stone Pix 18/12 15:06, R$ 450,00. Physical cash confirmed: R$ 460,00 (spread-out follow-up photo 23/12 16:05 BRT: 8 x R$ 50 + 3 x R$ 20; opening register R$ 108,00 noted separately). MJ soda Pedido 1287 (18/12/26, R$ 404,00) approved in cash, leaving R$ 56,00 cash and leaving Stone untouched (cash payment confirmation still pending from Manager: Lucas). Projected Thu 24/12 low R$ 2.203,54, safely above the R$ 1.500,00 holiday floor.",
+            "pt": "Último Pix Stone 18/12 15h06, R$ 450,00. Dinheiro vivo confirmado: R$ 460,00 (foto de acompanhamento espalhada 23/12 16h05 BRT: 8 x R$ 50 + 3 x R$ 20; caixa de abertura R$ 108,00 anotado à parte). Refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00) aprovado em dinheiro, restando R$ 56,00 em dinheiro e sem mexer na Stone (confirmação do pagamento em dinheiro ainda pendente do Gerente: Lucas). Menor saldo projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00."
           }
         },
         {
@@ -3981,8 +3981,8 @@
           "date": "2026-12-23",
           "category": "cash",
           "text": {
-            "en": "Physical cash reported: R$ 460,00 caption (zoomed photo shows 7 x R$ 50 + 2 x R$ 20 = R$ 390,00 visible; asked Manager: Lucas to verify R$ 70,00 behind; opening register R$ 108,00 noted separately). Approved to pay MJ soda Pedido 1287 (18/12/26, R$ 404,00) in cash, leaving R$ 56,00 cash (if R$ 460,00 confirmed) and leaving Stone untouched (projected Thu 24/12 low R$ 2.203,54, safely above the R$ 1.500,00 holiday floor).",
-            "pt": "Dinheiro vivo informado: legenda R$ 460,00 (a foto ampliada mostra 7 x R$ 50 + 2 x R$ 20 = R$ 390,00 visíveis; pedido ao Gerente: Lucas para conferir R$ 70,00 atrás; caixa de abertura R$ 108,00 anotado à parte). Aprovado pagar em dinheiro o refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00), restando R$ 56,00 em dinheiro (se R$ 460,00 for confirmado) e sem mexer na Stone (menor saldo projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00)."
+            "en": "Physical cash confirmed: R$ 460,00 (spread-out follow-up photo 23/12 16:05 BRT: 8 x R$ 50 + 3 x R$ 20; opening register R$ 108,00 noted separately). MJ soda Pedido 1287 (18/12/26, R$ 404,00) approved in cash, leaving R$ 56,00 cash and leaving Stone untouched (cash payment confirmation still pending from Manager: Lucas). Projected Thu 24/12 low R$ 2.203,54, safely above the R$ 1.500,00 holiday floor.",
+            "pt": "Dinheiro vivo confirmado: R$ 460,00 (foto de acompanhamento espalhada 23/12 16h05 BRT: 8 x R$ 50 + 3 x R$ 20; caixa de abertura R$ 108,00 anotado à parte). Refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00) aprovado em dinheiro, restando R$ 56,00 em dinheiro e sem mexer na Stone (confirmação do pagamento em dinheiro ainda pendente do Gerente: Lucas). Menor saldo projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00."
           }
         },
         {
@@ -4185,8 +4185,8 @@
             "id": "mj-cash",
             "kind": "out",
             "label": {
-              "en": "MJ soda Pedido 1287 R$ 404,00 approved in physical cash; Stone untouched. Cash after that payment: R$ 56,00 if R$ 460,00 is confirmed",
-              "pt": "Refrigerante MJ Pedido 1287 R$ 404,00 aprovado em dinheiro vivo; Stone intacta. Dinheiro depois desse pagamento: R$ 56,00 se R$ 460,00 for confirmado"
+              "en": "MJ soda Pedido 1287 R$ 404,00 approved in physical cash; Stone untouched. Confirmed cash R$ 460,00 leaves R$ 56,00 after that payment",
+              "pt": "Refrigerante MJ Pedido 1287 R$ 404,00 aprovado em dinheiro vivo; Stone intacta. Dinheiro confirmado R$ 460,00 deixa R$ 56,00 depois desse pagamento"
             },
             "amount": 0.0
           },
@@ -4272,8 +4272,8 @@
           "balance": 2203.54
         },
         "restockStatus": {
-          "en": "Paid 23/12 15:52 BRT, verified Stone PDF: Pix R$ 2.647,00 = order R$ 647,00 (mozzarella R$ 597,00 + ham R$ 50,00) + debt R$ 2.000,00. Debt now R$ 1.015,00, confirmed by Manager: Lucas at 15:58 BRT (3015.00 - 2000.00 = 1015.00). Physical cash reported: R$ 460,00 caption (zoomed photo shows 7 x R$ 50 + 2 x R$ 20 = R$ 390,00 visible; asked Manager: Lucas to verify R$ 70,00 behind; opening register R$ 108,00 noted separately). Approved to pay MJ soda Pedido 1287 (18/12/26, R$ 404,00) in cash, leaving R$ 56,00 cash (if R$ 460,00 confirmed) and leaving Stone untouched (projected Thu 24/12 low R$ 2.203,54, safely above the R$ 1.500,00 holiday floor).",
-          "pt": "Pago 23/12 15h52 BRT, PDF Stone conferido: Pix R$ 2.647,00 = pedido R$ 647,00 (mussarela R$ 597,00 + presunto R$ 50,00) + dívida R$ 2.000,00. Dívida atual R$ 1.015,00, confirmada pelo Gerente: Lucas às 15h58 BRT (3015.00 - 2000.00 = 1015.00). Dinheiro vivo informado: legenda R$ 460,00 (a foto ampliada mostra 7 x R$ 50 + 2 x R$ 20 = R$ 390,00 visíveis; pedido ao Gerente: Lucas para conferir R$ 70,00 atrás; caixa de abertura R$ 108,00 anotado à parte). Aprovado pagar em dinheiro o refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00), restando R$ 56,00 em dinheiro (se R$ 460,00 for confirmado) e sem mexer na Stone (menor saldo projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00)."
+          "en": "Paid 23/12 15:52 BRT, verified Stone PDF: Pix R$ 2.647,00 = order R$ 647,00 (mozzarella R$ 597,00 + ham R$ 50,00) + debt R$ 2.000,00. Debt now R$ 1.015,00, confirmed by Manager: Lucas at 15:58 BRT (3015.00 - 2000.00 = 1015.00). Physical cash confirmed: R$ 460,00 (spread-out follow-up photo 23/12 16:05 BRT: 8 x R$ 50 + 3 x R$ 20; opening register R$ 108,00 noted separately). MJ soda Pedido 1287 (18/12/26, R$ 404,00) approved in cash, leaving R$ 56,00 cash and leaving Stone untouched (cash payment confirmation still pending from Manager: Lucas). Projected Thu 24/12 low R$ 2.203,54, safely above the R$ 1.500,00 holiday floor.",
+          "pt": "Pago 23/12 15h52 BRT, PDF Stone conferido: Pix R$ 2.647,00 = pedido R$ 647,00 (mussarela R$ 597,00 + presunto R$ 50,00) + dívida R$ 2.000,00. Dívida atual R$ 1.015,00, confirmada pelo Gerente: Lucas às 15h58 BRT (3015.00 - 2000.00 = 1015.00). Dinheiro vivo confirmado: R$ 460,00 (foto de acompanhamento espalhada 23/12 16h05 BRT: 8 x R$ 50 + 3 x R$ 20; caixa de abertura R$ 108,00 anotado à parte). Refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00) aprovado em dinheiro, restando R$ 56,00 em dinheiro e sem mexer na Stone (confirmação do pagamento em dinheiro ainda pendente do Gerente: Lucas). Menor saldo projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00."
         },
         "payoff": {
           "startDate": "2026-12-23",
@@ -4350,8 +4350,8 @@
           }
         },
         "bindingConstraint": {
-          "en": "After the completed 23/12 Pix and exact bill reimbursements from Barcarena, projected Thu 24/12 Stone low is R$ 2.203,54, above the R$ 1.500,00 holiday floor. Physical cash caption R$ 460,00 covers MJ soda Pedido 1287 R$ 404,00 if confirmed, leaving Stone untouched.",
-          "pt": "Depois do Pix concluído de 23/12 e das devoluções exatas das contas da Barcarena, o menor saldo Stone projetado de qui 24/12 é R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00. A legenda de dinheiro vivo R$ 460,00 cobre o refrigerante MJ Pedido 1287 de R$ 404,00 se confirmada, sem mexer na Stone.",
+          "en": "After the completed 23/12 Pix and exact bill reimbursements from Barcarena, projected Thu 24/12 Stone low is R$ 2.203,54, above the R$ 1.500,00 holiday floor. Confirmed physical cash R$ 460,00 covers MJ soda Pedido 1287 R$ 404,00, leaving R$ 56,00 cash and leaving Stone untouched.",
+          "pt": "Depois do Pix concluído de 23/12 e das devoluções exatas das contas da Barcarena, o menor saldo Stone projetado de qui 24/12 é R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00. O dinheiro vivo confirmado de R$ 460,00 cobre o refrigerante MJ Pedido 1287 de R$ 404,00, restando R$ 56,00 em dinheiro e sem mexer na Stone.",
           "id": "weekLowPoint"
         },
         "recommendedIfRentAndGasHeld": null,
@@ -5229,10 +5229,6 @@
       "pt": "Confirmações/recibos dos pagamentos em dinheiro da MJ Distribuidora (R$ 1.065,00 Barcarena Pedido 1286, R$ 404,00 Vila Pedido 1287) e recibo do pedido maior de refrigerante de hoje."
     },
     {
-      "en": "Verification of R$ 70,00 in Vila's R$ 460,00 cash fan photo (R$ 390,00 visible).",
-      "pt": "Conferência de R$ 70,00 na foto do leque de dinheiro da Vila de R$ 460,00 (R$ 390,00 visíveis)."
-    },
-    {
       "en": "Cacau Show Christmas gift receipt.",
       "pt": "Recibo do presente de Natal da Cacau Show."
     },
@@ -5251,8 +5247,8 @@
       "pt": "Barcarena 23/12 após o Pix: Stone estimada R$ 1.954,35. Dívida da Boutique R$ 16.598,00. O menor saldo projetado de qui 24/12 R$ 1.492,75 fica abaixo do piso de fim de ano de R$ 3.500,00. O refrigerante MJ Pedido 1286 de R$ 1.065,00 está aprovado em dinheiro vivo."
     },
     {
-      "en": "Vila 23/12 post-Pix: estimated Stone R$ 3.236,11. Boutique debt R$ 1.015,00. Projected Thu 24/12 low R$ 2.203,54 is above the R$ 1.500,00 holiday floor. MJ soda Pedido 1287 R$ 404,00 is approved in physical cash, pending R$ 70,00 cash-photo check.",
-      "pt": "Vila 23/12 após o Pix: Stone estimada R$ 3.236,11. Dívida da Boutique R$ 1.015,00. O menor saldo projetado de qui 24/12 R$ 2.203,54 fica acima do piso de fim de ano de R$ 1.500,00. O refrigerante MJ Pedido 1287 de R$ 404,00 está aprovado em dinheiro vivo, pendente da conferência de R$ 70,00 na foto."
+      "en": "Vila 23/12 post-Pix: estimated Stone R$ 3.236,11. Boutique debt R$ 1.015,00. Projected Thu 24/12 low R$ 2.203,54 is above the R$ 1.500,00 holiday floor. Confirmed physical cash R$ 460,00 covers MJ soda Pedido 1287 R$ 404,00, leaving R$ 56,00. Cash payment confirmation still pending from Manager: Lucas.",
+      "pt": "Vila 23/12 após o Pix: Stone estimada R$ 3.236,11. Dívida da Boutique R$ 1.015,00. O menor saldo projetado de qui 24/12 R$ 2.203,54 fica acima do piso de fim de ano de R$ 1.500,00. O dinheiro vivo confirmado de R$ 460,00 cobre o refrigerante MJ Pedido 1287 de R$ 404,00, restando R$ 56,00. A confirmação do pagamento em dinheiro ainda está pendente do Gerente: Lucas."
     }
   ],
   "boutique": {
