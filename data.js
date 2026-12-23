@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-22",
+  asOf: "2026-12-23",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,56 +9740,83 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-    "date": "2026-12-22",
-    "source": "Stone reading 22/12/2026, Barcarena 07:50 BRT, Vila 07:52 BRT. Customer Pix is counted as sales income. Payer names are not listed. Vila Reserva is not visible on this login. Last known R$ 2.043,97.",
-    "bar": 5876.4,
-    "vila": 4940.57,
+    "date": "2026-12-23",
+    "source": "Stone reading 23/12/2026, about 09:30 BRT",
+    "bar": 7917.8,
+    "vila": 1797.66,
     "moves": [
-    {
-      "date": "2026-12-21",
-      "store": "bar",
-      "type": "out",
-      "category": "people",
-      "label": "Retirada: Paula (única de R$ 2.000,00 aprovada pelo Owner: Troy para segunda 21/12; limite semanal padrão R$ 1.800,00) / Owner draw: Paula (one-time R$ 2.000,00 approved by Owner: Troy for Monday 21/12; standing weekly cap R$ 1.800,00) (09:08)",
-      "amount": 2000.0,
-      "source": "Stone reading 22/12/2026"
-    },
-    {
-      "date": "2026-12-21",
-      "store": "bar",
-      "type": "out",
-      "category": "people",
-      "label": "Equipe: Luiz Felipe (Fellps), compra de fermento; o Gerente: Lucas postou 'Acabou fermento' com o comprovante / Staff: Luiz Felipe (Fellps), yeast purchase; Manager: Lucas posted 'Acabou fermento' with the receipt (17:29)",
-      "amount": 30.0,
-      "source": "Stone reading 22/12/2026"
-    },
-    {
-      "date": "2026-12-21",
-      "store": "vila",
-      "type": "out",
-      "category": "suppliers",
-      "label": "Fornecedor: Mercúrio Alimentos (calabresa 54 kg e bacon 10 kg; comprovante postado pelo Gerente: Lucas, compra antecipada de fim de ano) / Supplier: Mercúrio Alimentos (calabresa 54 kg and bacon 10 kg; receipt posted by Manager: Lucas, early holiday purchase) (14:44)",
-      "amount": 1379.1,
-      "source": "Stone reading 22/12/2026"
-    },
-    {
-      "date": "2026-12-21",
-      "store": "vila",
-      "type": "out",
-      "category": "suppliers",
-      "label": "Fornecedor: Logui Distribuição (cream cheese e recheio de chocolate; comprovante postado pelo Gerente: Lucas) / Supplier: Logui Distribuição (cream cheese and chocolate filling; receipt posted by Manager: Lucas) (14:48)",
-      "amount": 368.3,
-      "source": "Stone reading 22/12/2026"
-    },
-    {
-      "date": "2026-12-21",
-      "store": "vila",
-      "type": "out",
-      "category": "people",
-      "label": "Equipe: Artur (sem legenda postada; finalidade desconhecida) / Staff: Artur (no caption posted; purpose unknown) (23:41)",
-      "amount": 107.0,
-      "source": "Stone reading 22/12/2026"
-    }
+      {
+        "date": "2026-12-22",
+        "store": "vila",
+        "type": "out",
+        "category": "other",
+        "label": "Manutenção: Jhony, manutenção da masseira da Barcarena (despesa da Barcarena paga pela Vila) / Maintenance: Jhony, mixer maintenance for Barcarena (Barcarena expense paid by Vila) (09:17)",
+        "amount": 70.0,
+        "source": "Stone reading 23/12/2026"
+      },
+      {
+        "date": "2026-12-22",
+        "store": "vila",
+        "type": "out",
+        "category": "suppliers",
+        "label": "Fornecedor: Mercúrio Alimentos, pedido 264100 (requeijão e azeitonas, entrega em Barcarena; despesa da Barcarena paga pela Vila) / Supplier: Mercúrio Alimentos, order 264100 (requeijão and olives, Barcarena delivery address; Barcarena expense paid by Vila) (09:27)",
+        "amount": 926.24,
+        "source": "Stone reading 23/12/2026"
+      },
+      {
+        "date": "2026-12-22",
+        "store": "vila",
+        "type": "out",
+        "category": "suppliers",
+        "label": "Fornecedor: Mateus Supermercados (divisão por loja ainda não enviada) / Supplier: Mateus Supermercados (store split not sent yet) (10:58)",
+        "amount": 1005.41,
+        "source": "Stone reading 23/12/2026"
+      },
+      {
+        "date": "2026-12-22",
+        "store": "vila",
+        "type": "out",
+        "category": "suppliers",
+        "label": "Fornecedor: Mateus Supermercados (divisão por loja ainda não enviada) / Supplier: Mateus Supermercados (store split not sent yet) (10:58)",
+        "amount": 139.93,
+        "source": "Stone reading 23/12/2026"
+      },
+      {
+        "date": "2026-12-22",
+        "store": "vila",
+        "type": "out",
+        "category": "suppliers",
+        "label": "Frete: Jaime (divisão por loja ainda não enviada) / Freight: Jaime (store split not sent yet) (11:34)",
+        "amount": 60.0,
+        "source": "Stone reading 23/12/2026"
+      },
+      {
+        "date": "2026-12-22",
+        "store": "vila",
+        "type": "out",
+        "category": "suppliers",
+        "label": "Fornecedor: Mercúrio Alimentos, frango 20 kg (divisão por loja ainda não enviada) / Supplier: Mercúrio Alimentos, chicken 20 kg (store split not sent yet) (12:02)",
+        "amount": 357.0,
+        "source": "Stone reading 23/12/2026"
+      },
+      {
+        "date": "2026-12-22",
+        "store": "vila",
+        "type": "out",
+        "category": "suppliers",
+        "label": "Fornecedor: Mercúrio Alimentos, molho de tomate (divisão por loja ainda não enviada) / Supplier: Mercúrio Alimentos, tomato sauce (store split not sent yet) (13:21)",
+        "amount": 127.3,
+        "source": "Stone reading 23/12/2026"
+      },
+      {
+        "date": "2026-12-22",
+        "store": "vila",
+        "type": "out",
+        "category": "suppliers",
+        "label": "Fornecedor: Lameira Varejo e Atacado (divisão por loja ainda não enviada) / Supplier: Lameira Varejo e Atacado (store split not sent yet) (18:51)",
+        "amount": 939.6,
+        "source": "Stone reading 23/12/2026"
+      }
     ]
   },
   cashSeries: {
@@ -10201,7 +10228,7 @@ window.PDATA = {
     ]
   }
 },
-  debt: { asOf: "2026-12-22", source: "Stone home reading 22/12, Barcarena about 07:50, Vila about 07:52. No new Boutique Pix. Debts stay Barcarena R$ 16.625,00 and Vila R$ 3.015,00.", bar: 16625, vila: 3015, loans: 0,
+  debt: { asOf: "2026-12-23", source: "Stone reading 23/12/2026, about 09:30 BRT. No new Boutique Pix. Debts stay Barcarena R$ 16.625,00 and Vila R$ 3.015,00.", bar: 16625, vila: 3015, loans: 0,
     weekly: 0, start: "2026-12-23",
     drinks: { name: "Beverage supplier: Jonas", amount: null, store: "separate", vila: null, bar: null, range: "Unverified 03/11 figure. Not part of the current Boutique debt.", terms: "Do not use the old R$ 1.752 balance." },
     onlyTheseTwo: false, paidOff: ["Mateus Supermercados", "Atacadão"], paidOffNote: "The 03/11 note is stale. Current Boutique debt is per store: Barcarena R$ 16.625,00 and Vila R$ 3.015,00." },
