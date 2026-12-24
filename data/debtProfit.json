@@ -1,12 +1,12 @@
 {
-  "source": "Live Stone screenshots 23/12/2026 (14:46 BRT) + verified Stone PDF receipts through 15:52 BRT (excludes sales after 14:46 BRT)",
-  "asOf": "2026-12-23",
+  "source": "Stone live screens and 24/12 extrato CSV, morning 24/12/2026. No 24/12 transactions yet. Both stores closed.",
+  "asOf": "2026-12-24",
   "gapWarnAbove": 0.05,
   "stores": [
     {
       "id": "bar",
-      "asOf": "2026-12-23",
-      "bankBalance": 1954.35,
+      "asOf": "2026-12-24",
+      "bankBalance": 3754.7,
       "reserva": null,
       "debt": {
         "supplier": "Boutique dos Frios",
@@ -92,7 +92,7 @@
           16598.0
         ],
         "osShownNow": 16598.0,
-        "updatedOn": "2026-12-23",
+        "updatedOn": "2026-12-24",
         "estimateBasis": {
           "en": "Manager: Lucas, 23/12 15:58 BRT: Boutique debt R$ 16.598,00. Today's Pix R$ 1.878,00 was order only (debt part R$ 0,00). This corrects the stale R$ 16.625,00 baseline, which carried the pre-12/12 R$ 27,00 gap (19253 - 2655 = 16598).",
           "pt": "Gerente: Lucas, 23/12 15h58 BRT: dívida da Boutique R$ 16.598,00. O Pix de hoje R$ 1.878,00 foi só o pedido (parte da dívida R$ 0,00). Isso corrige a base antiga de R$ 16.625,00, que carregava a diferença de R$ 27,00 anterior a 12/12 (19253 - 2655 = 16598)."
@@ -569,15 +569,15 @@
             1300,
             5000
           ],
-          "lastPaidDate": "2026-12-16",
-          "lastPaidAmount": 4789.0,
+          "lastPaidDate": "2026-12-23",
+          "lastPaidAmount": 1878.0,
           "status": "paid-this-week",
           "confidence": "high",
           "note": {
-            "en": "Paid 16/12 16:29: Pix R$ 4.789,00 = order R$ 2.134,00 + debt R$ 2.655,00 (receipt from Manager: Lucas). No Boutique Pix since. Debt stays R$ 16.625,00. Next Wednesday 23/12: Owner: Troy decides.",
-            "pt": "Pago em 16/12 16h29: Pix R$ 4.789,00 = pedido R$ 2.134,00 + dívida R$ 2.655,00 (recibo do Gerente: Lucas). Nenhum Pix da Boutique desde então. A dívida continua R$ 16.625,00. Próxima quarta 23/12: o Owner: Troy decide."
+            "en": "Paid 23/12 15:51: Pix R$ 1.878,00 = order only (mozzarella R$ 1.778,00 + ham R$ 100,00) + debt R$ 0,00. Debt stays R$ 16.598,00, confirmed by Manager: Lucas at 15:58 BRT. No Boutique Pix after that. Next Wednesday 30/12: recommended debt Pix R$ 0,00.",
+            "pt": "Pago em 23/12 15h51: Pix R$ 1.878,00 = só o pedido (mussarela R$ 1.778,00 + presunto R$ 100,00) + dívida R$ 0,00. A dívida segue R$ 16.598,00, confirmada pelo Gerente: Lucas às 15h58 BRT. Nenhum Pix da Boutique depois disso. Próxima quarta 30/12: Pix recomendado da dívida R$ 0,00."
           },
-          "nextExpectedDate": "2026-12-23",
+          "nextExpectedDate": "2026-12-30",
           "excludeFromCash": true,
           "stoneVerified": true
         },
@@ -720,8 +720,8 @@
           "status": "due-soon",
           "confidence": "low",
           "note": {
-            "en": "Last Stone payment 21/11, R$ 216,00. No gas payment seen in Stone through 23/12 morning, so it stays due-soon (some gas is paid another way). Kept in the projection.",
-            "pt": "Último pagamento na Stone 21/11, R$ 216,00. Nenhum pagamento de gás visto na Stone até a manhã de 23/12, então continua vencendo em breve (parte do gás é paga de outro jeito). Mantido na projeção."
+            "en": "Last Stone payment 21/11, R$ 216,00. No gas payment seen in Stone through the 24/12 morning pull.",
+            "pt": "Último pagamento na Stone 21/11, R$ 216,00. Nenhum pagamento de gás visto na Stone até a coleta da manhã de 24/12."
           },
           "nextExpectedDate": "2026-12-18"
         },
@@ -747,7 +747,7 @@
             "en": "Paid 20/12 10:17 (Sunday), R$ 1.080,00 from Barcarena. Weekly pay is done for this week; next Monday 28/12.",
             "pt": "Pago 20/12 10h17 (domingo), R$ 1.080,00 pela Barcarena. Pagamento semanal feito nesta semana; próximo segunda 28/12."
           },
-          "nextExpectedDate": "2026-12-21"
+          "nextExpectedDate": "2026-12-28"
         },
         {
           "id": "bar-staff",
@@ -781,7 +781,7 @@
           "category": "other",
           "cadence": "weekly",
           "dueWeekday": "Monday",
-          "expectedAmount": 2000.0,
+          "expectedAmount": 1800.0,
           "amountRange": [
             1800,
             2800
@@ -791,10 +791,10 @@
           "status": "rule",
           "confidence": "high",
           "note": {
-            "en": "Paid 21/12 09:08, R$ 2.000,00 from Barcarena to Owner: Paula. One-time amount approved by Owner: Troy (R$ 200,00 above the standing weekly cap of R$ 1.800,00). No owner draw from Vila.",
-            "pt": "Pago 21/12 09h08, R$ 2.000,00 da Barcarena para a Owner: Paula. Valor único aprovado pelo Owner: Troy (R$ 200,00 acima do limite semanal padrão de R$ 1.800,00). Nenhuma retirada da Vila."
+            "en": "Standing weekly cap R$ 1.800,00, next around 28/12. The 21/12 R$ 2.000,00 draw to Owner: Paula was the approved one-time amount, not a new cap breach. No owner draw on 23/12. No owner draw from Vila.",
+            "pt": "Limite semanal padrão R$ 1.800,00, próximo por volta de 28/12. A retirada de R$ 2.000,00 em 21/12 para a Owner: Paula foi o valor único aprovado, não um novo estouro do limite. Nenhuma retirada em 23/12. Nenhuma retirada da Vila."
           },
-          "nextExpectedDate": "2026-12-21"
+          "nextExpectedDate": "2026-12-28"
         },
         {
           "id": "bar-beverages",
@@ -1003,11 +1003,14 @@
             100,
             430
           ],
-          "lastPaidDate": "2026-10-19",
-          "lastPaidAmount": 363,
-          "status": "ok",
+          "lastPaidDate": "2026-12-23",
+          "lastPaidAmount": 624.84,
+          "status": "unusual-amount",
           "confidence": "low",
-          "note": "awaiting confirmation. Irregular payments in September and October. A R$ 1.200,00 payment on Sep 17 was refunded the same day and is excluded. Last net payment was Oct 19. No November payment in this window. Not scheduled in the cash forecast. Last amount R$ 363,00 is more than 25% off the median R$ 165,90."
+          "note": {
+            "en": "New payee, role unknown: K. DA C. ALMEIDA, R$ 624,84 on 23/12 20:11 BRT. First debit to this payee in the saved extratos. Not rent. Asked Manager: Lucas.",
+            "pt": "Beneficiário novo, papel desconhecido: K. DA C. ALMEIDA, R$ 624,84 em 23/12 20h11 BRT. Primeiro débito a este beneficiário nos extratos salvos. Não é aluguel. Perguntado ao Gerente: Lucas."
+          }
         },
         {
           "id": "bar-card-fees",
@@ -1123,68 +1126,40 @@
       ],
       "alerts": [
         {
-          "store": "bar",
-          "severity": "info",
-          "date": "2026-12-23",
-          "category": "paydown",
-          "text": {
-            "en": "Wednesday 23/12 Boutique Pix paid: R$ 1.878,00 = mozzarella R$ 1.778,00 + ham R$ 100,00, debt part R$ 0,00. Verified Stone PDF at 15:51 BRT.",
-            "pt": "Pix da Boutique de quarta 23/12 pago: R$ 1.878,00 = mussarela R$ 1.778,00 + presunto R$ 100,00, parte da dívida R$ 0,00. PDF Stone conferido às 15h51 BRT."
-          }
-        },
-        {
-          "store": "bar",
-          "severity": "info",
-          "date": "2026-12-23",
-          "category": "cash",
-          "text": {
-            "en": "Estimated post-Pix Stone 23/12 15:58 BRT: R$ 1.954,35 (14:46 BRT screenshot R$ 3.997,48 minus R$ 130,00 + R$ 35,13 reimbursements minus R$ 1.878,00 Boutique Pix; excludes sales after 14:46 BRT). Barcarena returned exact bill reimbursements to Vila totaling R$ 4.085,45.",
-            "pt": "Stone estimada após o Pix 23/12 15h58 BRT: R$ 1.954,35 (print das 14h46 BRT R$ 3.997,48 menos R$ 130,00 + R$ 35,13 de devoluções menos o Pix da Boutique R$ 1.878,00; sem vendas depois das 14h46 BRT). A Barcarena devolveu à Vila as contas exatas, total R$ 4.085,45."
-          }
-        },
-        {
-          "store": "bar",
-          "severity": "info",
-          "date": "2026-12-23",
-          "category": "debt",
-          "text": {
-            "en": "Boutique debt R$ 16.598,00, confirmed by Manager: Lucas at 15:58 BRT. Today's Pix was order only. The stale R$ 16.625,00 baseline is closed.",
-            "pt": "Dívida da Boutique R$ 16.598,00, confirmada pelo Gerente: Lucas às 15h58 BRT. O Pix de hoje foi só o pedido. A base antiga de R$ 16.625,00 está encerrada."
-          }
-        },
-        {
-          "store": "bar",
+          "date": "2026-12-24",
           "severity": "warn",
-          "date": "2026-12-23",
-          "category": "cash",
           "text": {
-            "en": "Physical cash reported: R$ 1.700,00 (stack photo, partly covered by hand; includes yesterday's R$ 200,00 and R$ 110,00 change set aside). Approved to pay MJ soda Pedido 1286 (18/12/26, R$ 1.065,00) in cash, leaving R$ 635,00 cash and leaving Stone untouched (projected Thu 24/12 low R$ 1.492,75, below the R$ 3.500,00 holiday floor).",
-            "pt": "Dinheiro vivo informado: R$ 1.700,00 (foto do maço, parcialmente coberto pela mão; inclui os R$ 200,00 de ontem e R$ 110,00 de troco separados). Aprovado pagar em dinheiro o refrigerante MJ Pedido 1286 (18/12/26, R$ 1.065,00), restando R$ 635,00 em dinheiro e sem mexer na Stone (menor saldo projetado qui 24/12 R$ 1.492,75, abaixo do piso de fim de ano de R$ 3.500,00)."
+            "en": "New payee over R$ 500,00, role unknown: K. DA C. ALMEIDA, R$ 624,84 on 23/12 20:11 BRT. Open question for Manager: Lucas.",
+            "pt": "Beneficiário novo acima de R$ 500,00, papel desconhecido: K. DA C. ALMEIDA, R$ 624,84 em 23/12 20h11 BRT. Pergunta aberta para o Gerente: Lucas."
           }
         },
         {
-          "store": "bar",
+          "date": "2026-12-24",
           "severity": "warn",
-          "date": "2026-12-23",
-          "category": "floor",
           "text": {
-            "en": "Projected Thu 24/12 Stone low R$ 1.492,75, below the R$ 3.500,00 holiday floor. MJ soda Pedido 1286 is approved in physical cash so Stone stays untouched.",
-            "pt": "Menor saldo Stone projetado qui 24/12 R$ 1.492,75, abaixo do piso de fim de ano de R$ 3.500,00. O refrigerante MJ Pedido 1286 está aprovado em dinheiro vivo para a Stone ficar intacta."
+            "en": "Projected Thursday 24/12 low R$ 3.135,25 is below the R$ 3.500,00 holiday floor. Current balance R$ 3.754,70 is above R$ 500,00. Next Wednesday 30/12 max safe debt payment R$ 0,00.",
+            "pt": "O menor saldo projetado de quinta 24/12 R$ 3.135,25 fica abaixo do piso de fim de ano de R$ 3.500,00. O saldo atual R$ 3.754,70 está acima de R$ 500,00. Próxima quarta 30/12: pagamento máximo seguro da dívida R$ 0,00."
           }
         },
         {
-          "store": "bar",
+          "date": "2026-12-24",
           "severity": "info",
-          "date": "2026-12-22",
-          "category": "owner",
           "text": {
-            "en": "Owner draw: R$ 2.000,00 paid 21/12 09:08 to Owner: Paula, the one-time amount approved by Owner: Troy. Standing weekly cap stays R$ 1.800,00.",
-            "pt": "Retirada: R$ 2.000,00 pagos 21/12 09h08 à Owner: Paula, o valor único aprovado pelo Owner: Troy. O limite semanal padrão continua R$ 1.800,00."
+            "en": "Stone 24/12 morning: balance R$ 3.754,70, receivables R$ 0,00, 7-day sales R$ 16.863,99. Wednesday 23/12: sales in net R$ 2.638,18, out R$ 6.588,29, net -R$ 3.950,11. Outflows: exact bill reimbursements to Vila R$ 3.920,32, R$ 130,00 and R$ 35,13; Supplier: Boutique dos Frios R$ 1.878,00 order only; new payee R$ 624,84. Sales last 7 bank days up 25,0%. No balance under R$ 500,00. No owner draw on 23/12.",
+            "pt": "Stone 24/12 de manhã: saldo R$ 3.754,70, recebíveis R$ 0,00, vendas 7 dias R$ 16.863,99. Quarta 23/12: vendas líquidas R$ 2.638,18, saídas R$ 6.588,29, líquido -R$ 3.950,11. Saídas: reembolsos exatos de contas para a Vila R$ 3.920,32, R$ 130,00 e R$ 35,13; Fornecedor: Boutique dos Frios R$ 1.878,00 só o pedido; beneficiário novo R$ 624,84. Vendas dos últimos 7 dias bancários subiram 25,0%. Nenhum saldo abaixo de R$ 500,00. Nenhuma retirada em 23/12."
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "severity": "info",
+          "text": {
+            "en": "Bills still open: gas R$ 216,00 not seen; Manager: Lucas R$ 1.080,00 on 28/12; owner draw standing cap R$ 1.800,00 around 28/12. Total R$ 3.096,00. Balance minus that total R$ 658,70.",
+            "pt": "Contas ainda abertas: gás R$ 216,00 não visto; Gerente: Lucas R$ 1.080,00 em 28/12; retirada no limite padrão de R$ 1.800,00 por volta de 28/12. Total R$ 3.096,00. Saldo menos esse total R$ 658,70."
           }
         }
       ],
       "restockBasis": "median",
-      "asOfTime": "15:58 BRT (est. post-Pix)",
+      "asOfTime": "morning",
       "reservaNote": {
         "en": "Reserva not activated / not shown for this account.",
         "pt": "Reserva não ativada / não aparece nesta conta."
@@ -1203,16 +1178,16 @@
             "faster"
           ],
           "thisWeek": {
-            "date": "2026-12-23",
-            "debtExtra": 680.0,
-            "restockAssumed": 2134.0,
-            "totalBoutiquePix": 2814.0,
-            "maxSafeExact": 685.22,
+            "date": "2026-12-30",
+            "debtExtra": 0.0,
+            "restockAssumed": 1878.0,
+            "totalBoutiquePix": 0.0,
+            "maxSafeExact": 0.0,
             "projected": true,
-            "decision": "Owner: Troy decides on the morning of 23/12"
+            "decision": "Owner: Troy decides on the morning of 30/12"
           },
           "weeklyCapacity4WeekAverage": 224.06,
-          "payoffDate": "2028-05-10",
+          "payoffDate": "2028-05-03",
           "weeks": 72,
           "plan": [
             {
@@ -1630,62 +1605,52 @@
       "anomalies": [
         {
           "store": "bar",
-          "severity": "info",
-          "date": "2026-12-23",
+          "severity": "warn",
+          "date": "2026-12-24",
+          "category": "payee",
+          "text": {
+            "en": "New payee over R$ 500,00, role unknown: K. DA C. ALMEIDA, R$ 624,84 on 23/12 20:11 BRT. Open question for Manager: Lucas.",
+            "pt": "Beneficiário novo acima de R$ 500,00, papel desconhecido: K. DA C. ALMEIDA, R$ 624,84 em 23/12 20h11 BRT. Pergunta aberta para o Gerente: Lucas."
+          }
+        },
+        {
+          "store": "bar",
+          "severity": "warn",
+          "date": "2026-12-24",
           "category": "paydown",
           "text": {
-            "en": "Wednesday 23/12 Boutique Pix paid: R$ 1.878,00 = mozzarella R$ 1.778,00 + ham R$ 100,00, debt part R$ 0,00. Exact bill reimbursements to Vila completed: R$ 4.085,45. Projected Thu 24/12 low R$ 1.492,75 is below the R$ 3.500,00 holiday floor.",
-            "pt": "Pix da Boutique de quarta 23/12 pago: R$ 1.878,00 = mussarela R$ 1.778,00 + presunto R$ 100,00, parte da dívida R$ 0,00. Devoluções exatas das contas à Vila concluídas: R$ 4.085,45. O menor saldo projetado de qui 24/12 R$ 1.492,75 fica abaixo do piso de fim de ano de R$ 3.500,00."
+            "en": "Projected Thursday 24/12 low R$ 3.135,25 is below the R$ 3.500,00 holiday floor. Current balance R$ 3.754,70 is above R$ 500,00. Next Wednesday 30/12 max safe debt payment R$ 0,00.",
+            "pt": "O menor saldo projetado de quinta 24/12 R$ 3.135,25 fica abaixo do piso de fim de ano de R$ 3.500,00. O saldo atual R$ 3.754,70 está acima de R$ 500,00. Próxima quarta 30/12: pagamento máximo seguro da dívida R$ 0,00."
           }
         },
         {
           "store": "bar",
           "severity": "info",
-          "date": "2026-12-22",
+          "date": "2026-12-24",
+          "category": "payee",
+          "text": {
+            "en": "Stone 24/12 morning: balance R$ 3.754,70, receivables R$ 0,00, 7-day sales R$ 16.863,99. Wednesday 23/12: sales in net R$ 2.638,18, out R$ 6.588,29, net -R$ 3.950,11. Outflows: exact bill reimbursements to Vila R$ 3.920,32, R$ 130,00 and R$ 35,13; Supplier: Boutique dos Frios R$ 1.878,00 order only; new payee R$ 624,84. Sales last 7 bank days up 25,0%. No balance under R$ 500,00. No owner draw on 23/12.",
+            "pt": "Stone 24/12 de manhã: saldo R$ 3.754,70, recebíveis R$ 0,00, vendas 7 dias R$ 16.863,99. Quarta 23/12: vendas líquidas R$ 2.638,18, saídas R$ 6.588,29, líquido -R$ 3.950,11. Saídas: reembolsos exatos de contas para a Vila R$ 3.920,32, R$ 130,00 e R$ 35,13; Fornecedor: Boutique dos Frios R$ 1.878,00 só o pedido; beneficiário novo R$ 624,84. Vendas dos últimos 7 dias bancários subiram 25,0%. Nenhum saldo abaixo de R$ 500,00. Nenhuma retirada em 23/12."
+          }
+        },
+        {
+          "store": "bar",
+          "severity": "info",
+          "date": "2026-12-24",
           "category": "cash",
           "text": {
-            "en": "Stone 22/12 morning: balance R$ 5.876,40 (21/12 08:16: R$ 6.827,31). Since the 21/12 pull: in R$ 1.079,09 (sales), out R$ 2.030,00 (Owner: Paula R$ 2.000,00 and Staff: Luiz Felipe R$ 30,00 for yeast).",
-            "pt": "Stone 22/12 de manhã: saldo R$ 5.876,40 (21/12 08h16: R$ 6.827,31). Desde a coleta de 21/12: entradas R$ 1.079,09 (vendas), saídas R$ 2.030,00 (Owner: Paula R$ 2.000,00 e Equipe: Luiz Felipe R$ 30,00 de fermento)."
-          }
-        },
-        {
-          "store": "bar",
-          "severity": "info",
-          "date": "2026-12-22",
-          "category": "sales",
-          "text": {
-            "en": "Monday 21/12: sales in R$ 1.168,35, out R$ 3.489,00, net -R$ 2.320,65. Sales money in 15/12 to 21/12 R$ 14.851,33 vs 08/12 to 14/12 R$ 13.281,97 (+11,8%). Home screen 7-day sales R$ 13.690,70.",
-            "pt": "Segunda 21/12: vendas R$ 1.168,35, saídas R$ 3.489,00, líquido -R$ 2.320,65. Entradas de vendas de 15/12 a 21/12 R$ 14.851,33 vs 08/12 a 14/12 R$ 13.281,97 (+11,8%). Vendas de 7 dias na tela inicial R$ 13.690,70."
-          }
-        },
-        {
-          "store": "bar",
-          "severity": "info",
-          "date": "2026-12-22",
-          "category": "obligation",
-          "text": {
-            "en": "Owner draw: R$ 2.000,00 paid 21/12 09:08 to Owner: Paula, the one-time amount approved by Owner: Troy. Standing weekly cap stays R$ 1.800,00.",
-            "pt": "Retirada: R$ 2.000,00 pagos 21/12 09h08 à Owner: Paula, o valor único aprovado pelo Owner: Troy. O limite semanal padrão continua R$ 1.800,00."
-          }
-        },
-        {
-          "store": "bar",
-          "severity": "info",
-          "date": "2026-12-23",
-          "category": "debt",
-          "text": {
-            "en": "Boutique debt R$ 16.598,00, confirmed by Manager: Lucas at 15:58 BRT. Today's Pix R$ 1.878,00 was order only (debt part R$ 0,00).",
-            "pt": "Dívida da Boutique R$ 16.598,00, confirmada pelo Gerente: Lucas às 15h58 BRT. O Pix de hoje R$ 1.878,00 foi só o pedido (parte da dívida R$ 0,00)."
+            "en": "Bills still open: gas R$ 216,00 not seen; Manager: Lucas R$ 1.080,00 on 28/12; owner draw standing cap R$ 1.800,00 around 28/12. Total R$ 3.096,00. Balance minus that total R$ 658,70.",
+            "pt": "Contas ainda abertas: gás R$ 216,00 não visto; Gerente: Lucas R$ 1.080,00 em 28/12; retirada no limite padrão de R$ 1.800,00 por volta de 28/12. Total R$ 3.096,00. Saldo menos esse total R$ 658,70."
           }
         }
       ],
       "weeklyPaydown": {
         "store": "bar",
         "storeName": "Barcarena (Sede)",
-        "asOf": "2026-12-23T15:58:00-03:00",
-        "paymentDate": "2026-12-23",
+        "asOf": "2026-12-24",
+        "paymentDate": "2026-12-30",
         "horizon": {
-          "from_": "2026-12-23",
+          "from_": "2026-12-24",
           "to": "2026-12-29",
           "untilNextWednesday": "2026-12-30"
         },
@@ -1694,35 +1659,56 @@
             "id": "balance",
             "kind": "start",
             "label": {
-              "en": "Stone balance Wednesday 23/12 estimated post-Pix (15:58 BRT)",
-              "pt": "Saldo Stone quarta 23/12 estimado após o Pix (15h58 BRT)"
+              "en": "Stone balance Thursday 24/12 morning",
+              "pt": "Saldo Stone quinta 24/12 de manhã"
             },
-            "amount": 1954.35
+            "amount": 3754.7
           },
           {
-            "id": "reimbursementToVila",
+            "id": "salesIn",
+            "kind": "in",
+            "label": {
+              "en": "Expected sales money in 24/12 to 29/12",
+              "pt": "Entradas de vendas esperadas de 24/12 a 29/12"
+            },
+            "amount": 10097.33
+          },
+          {
+            "id": "sched-bar-gas",
             "kind": "out",
             "label": {
-              "en": "Completed 23/12 exact bill reimbursements to Vila (already in the post-Pix balance): R$ 3.920,32 + R$ 130,00 + R$ 35,13",
-              "pt": "Devoluções exatas das contas à Vila concluídas em 23/12 (já no saldo após o Pix): R$ 3.920,32 + R$ 130,00 + R$ 35,13"
+              "en": "Gas: Vitinho Gás (expected about 18/12, not seen)",
+              "pt": "Gás: Vitinho Gás (esperado por volta de 18/12, não visto)"
             },
-            "amount": 0.0
+            "amount": -216.0,
+            "date": "2026-12-18"
           },
           {
-            "id": "restock",
-            "kind": "restock",
-            "label": {
-              "en": "Completed 23/12 Boutique Pix (already in the post-Pix balance): mozzarella R$ 1.778,00 + ham R$ 100,00, debt R$ 0,00",
-              "pt": "Pix da Boutique concluído em 23/12 (já no saldo após o Pix): mussarela R$ 1.778,00 + presunto R$ 100,00, dívida R$ 0,00"
-            },
-            "amount": 0.0
-          },
-          {
-            "id": "mj-cash",
+            "id": "sched-bar-manager",
             "kind": "out",
             "label": {
-              "en": "MJ soda Pedido 1286 R$ 1.065,00 approved in physical cash; Stone untouched. Cash after that payment: R$ 635,00",
-              "pt": "Refrigerante MJ Pedido 1286 R$ 1.065,00 aprovado em dinheiro vivo; Stone intacta. Dinheiro depois desse pagamento: R$ 635,00"
+              "en": "Manager pay: Lucas (Monday 28/12)",
+              "pt": "Pagamento do gerente: Lucas (segunda 28/12)"
+            },
+            "amount": -1080.0,
+            "date": "2026-12-28"
+          },
+          {
+            "id": "ownerDraw",
+            "kind": "out",
+            "label": {
+              "en": "Owner draw standing cap R$ 1.800,00 around 28/12. The 21/12 R$ 2.000,00 draw was the approved one-time amount.",
+              "pt": "Retirada no limite padrão de R$ 1.800,00 por volta de 28/12. A retirada de R$ 2.000,00 em 21/12 foi o valor único aprovado."
+            },
+            "amount": -1800.0,
+            "date": "2026-12-28"
+          },
+          {
+            "id": "reimbursementDone",
+            "kind": "out",
+            "label": {
+              "en": "Exact bill reimbursements to Vila already completed on 23/12 (R$ 4.085,45). Not a new transfer.",
+              "pt": "Reembolsos exatos de contas para a Vila já concluídos em 23/12 (R$ 4.085,45). Não é uma transferência nova."
             },
             "amount": 0.0
           },
@@ -1730,10 +1716,11 @@
             "id": "lowestPoint",
             "kind": "subtotal",
             "label": {
-              "en": "Projected lowest Stone balance Thursday 24/12 after completed 23/12 Pix",
-              "pt": "Menor saldo Stone projetado quinta 24/12 depois dos Pix concluídos de 23/12"
+              "en": "Projected lowest day-end before any Boutique Pix: Thursday 24/12",
+              "pt": "Menor saldo projetado de fim de dia antes de qualquer Pix da Boutique: quinta 24/12"
             },
-            "amount": 1492.75
+            "amount": 3135.25,
+            "date": "2026-12-24"
           },
           {
             "id": "floor",
@@ -1745,71 +1732,96 @@
             "amount": -3500.0
           },
           {
+            "id": "restock",
+            "kind": "restock",
+            "label": {
+              "en": "Boutique restock estimate from the 23/12 order. Safe total is R$ 0,00, so this Pix is not recommended.",
+              "pt": "Reposição estimada da Boutique pelo pedido de 23/12. O total seguro é R$ 0,00, então este Pix não é recomendado."
+            },
+            "amount": -1878.0
+          },
+          {
             "id": "result",
             "kind": "result",
             "label": {
-              "en": "Boutique Pix paid Wednesday 23/12 (order only, debt part R$ 0,00)",
-              "pt": "Pix da Boutique pago quarta 23/12 (só o pedido, parte da dívida R$ 0,00)"
+              "en": "Max safe debt payment Wednesday 30/12",
+              "pt": "Pagamento máximo seguro da dívida quarta 30/12"
             },
-            "amount": 1878.0
+            "amount": 0.0
           }
         ],
         "maxSafeDebtPayment": 0.0,
-        "weekToNextWednesdayResult": 1492.75,
+        "weekToNextWednesdayResult": -364.75,
         "recommendedDebtPix": 0.0,
         "restockPix": 1878.0,
-        "recommendedTotalPix": 1878.0,
+        "recommendedTotalPix": 0.0,
         "floor": 3500.0,
-        "projectedMorningCash23": 7917.8,
+        "projectedMorningCash23": 3135.25,
+        "bindingConstraint": {
+          "id": "holidayFloor",
+          "en": "Projected lowest day-end before any Boutique Pix is Thursday 24/12 at R$ 3.135,25, which is R$ 364,75 below the R$ 3.500,00 holiday floor. Max safe debt payment R$ 0,00. Restock estimate R$ 1.878,00 from the 23/12 order, but the safe total is R$ 0,00, so the recommended debt Pix is R$ 0,00. If the unpaid gas R$ 216,00 is ignored, the low would be R$ 3.351,25, still under the floor.",
+          "pt": "O menor saldo projetado de fim de dia antes de qualquer Pix da Boutique é quinta 24/12 em R$ 3.135,25, R$ 364,75 abaixo do piso de fim de ano de R$ 3.500,00. Pagamento máximo seguro da dívida R$ 0,00. Reposição estimada R$ 1.878,00 pelo pedido de 23/12, mas o total seguro é R$ 0,00, então o Pix recomendado da dívida é R$ 0,00. Se o gás não pago de R$ 216,00 for ignorado, o menor saldo seria R$ 3.351,25, ainda abaixo do piso."
+        },
         "projectedBalancesNoPix": [
           {
-            "date": "2026-12-23",
+            "date": "2026-12-24",
             "point": "reading",
-            "balance": 7917.8
-          },
-          {
-            "date": "2026-12-23",
-            "point": "day end",
-            "balance": 6863.42
+            "balance": 3754.7
           },
           {
             "date": "2026-12-24",
             "point": "day end",
-            "balance": 6459.96
+            "balance": 3135.25
           },
           {
             "date": "2026-12-25",
             "point": "day end",
-            "balance": 7184.02
+            "balance": 3859.3
           },
           {
             "date": "2026-12-26",
             "point": "day end",
-            "balance": 8740.32
+            "balance": 5415.6
           },
           {
             "date": "2026-12-27",
             "point": "day end",
-            "balance": 11905.17
+            "balance": 8580.44
           },
           {
             "date": "2026-12-28",
             "point": "day end",
-            "balance": 10000.27
+            "balance": 6675.56
           },
           {
             "date": "2026-12-29",
             "point": "day end",
-            "balance": 10787.53
+            "balance": 7462.81
           }
         ],
         "lowestDayEnd": {
           "date": "2026-12-24",
-          "balance": 1492.75
+          "balance": 3135.25
         },
         "restockStatus": {
-          "en": "Paid 23/12 15:51 BRT, verified Stone PDF: Pix R$ 1.878,00 = mozzarella R$ 1.778,00 + ham R$ 100,00. Debt part R$ 0,00. Debt now R$ 16.598,00, confirmed by Manager: Lucas at 15:58 BRT (corrects the stale R$ 16.625,00 baseline that carried the pre-12/12 R$ 27,00 gap: 19253 - 2655 = 16598). Physical cash reported: R$ 1.700,00 (stack photo, partly covered by hand; includes yesterday's R$ 200,00 and R$ 110,00 change set aside). Approved to pay MJ soda Pedido 1286 (18/12/26, R$ 1.065,00) in cash, leaving R$ 635,00 cash and leaving Stone untouched (projected Thu 24/12 low R$ 1.492,75, below the R$ 3.500,00 holiday floor).",
-          "pt": "Pago 23/12 15h51 BRT, PDF Stone conferido: Pix R$ 1.878,00 = mussarela R$ 1.778,00 + presunto R$ 100,00. Parte da dívida R$ 0,00. Dívida atual R$ 16.598,00, confirmada pelo Gerente: Lucas às 15h58 BRT (corrige a base antiga de R$ 16.625,00 que carregava a diferença de R$ 27,00 anterior a 12/12: 19253 - 2655 = 16598). Dinheiro vivo informado: R$ 1.700,00 (foto do maço, parcialmente coberto pela mão; inclui os R$ 200,00 de ontem e R$ 110,00 de troco separados). Aprovado pagar em dinheiro o refrigerante MJ Pedido 1286 (18/12/26, R$ 1.065,00), restando R$ 635,00 em dinheiro e sem mexer na Stone (menor saldo projetado qui 24/12 R$ 1.492,75, abaixo do piso de fim de ano de R$ 3.500,00)."
+          "en": "Estimate from the 23/12 Boutique order. Safe total on 30/12 is R$ 0,00.",
+          "pt": "Estimativa pelo pedido da Boutique de 23/12. O total seguro em 30/12 é R$ 0,00."
+        },
+        "payoffNote": {
+          "en": "Payoff date stays 03/05/2028 at the prior 4-week capacity R$ 224,06/week. Debt is unchanged at R$ 16.598,00. Recommended debt Pix on 30/12 is R$ 0,00, so the date is not refreshed.",
+          "pt": "A data de quitação continua 03/05/2028 na capacidade média anterior de 4 semanas R$ 224,06/semana. A dívida segue R$ 16.598,00. O Pix recomendado da dívida em 30/12 é R$ 0,00, então a data não foi recalculada."
+        },
+        "rule": {
+          "en": "Max safe paydown each Wednesday (approved by Owner: Troy, 08/12)",
+          "pt": "Pagamento máximo seguro da dívida toda quarta (aprovado por Owner: Troy, 08/12)"
+        },
+        "ownerDrawRule": {
+          "en": "Owner draws capped at R$ 1.800/week combined (Owner: Troy, 08/12)",
+          "pt": "Retiradas limitadas a R$ 1.800/semana combinadas (Owner: Troy, 08/12)"
+        },
+        "obligationsNotInForecast": {
+          "en": "Not in the forecast because amount or date is unknown: Claro phone (Barcarena), Barcarena internet date, taxes/DAS, loans.",
+          "pt": "Fora da previsão porque valor ou data são desconhecidos: telefone Claro (Barcarena), data da internet da Barcarena, impostos/DAS, empréstimos."
         },
         "payoff": {
           "startDate": "2026-12-23",
@@ -2219,67 +2231,6 @@
             "en": "Four Friday-to-Thursday weeks ending 18/12 (21/11 to 18/12), same as the 19/12 and 21/12 runs; the week 19/12 to 25/12 is not complete yet. Capacity = sales money in less outflows excluding Boutique, owner draws, Reserva moves and fees, less the R$ 1.800,00 owner cap (Barcarena) and less the restock estimate.",
             "pt": "Quatro semanas de sexta a quinta terminando em 18/12 (21/11 a 18/12), igual às execuções de 19/12 e 21/12; a semana de 19/12 a 25/12 ainda não terminou. Capacidade = entradas de vendas menos saídas excluindo Boutique, retiradas, movimentos da Reserva e tarifas, menos o limite de retirada de R$ 1.800,00 (Barcarena) e menos a reposição estimada."
           }
-        },
-        "bindingConstraint": {
-          "en": "After the completed 23/12 Pix and reimbursements, projected Thu 24/12 Stone low is R$ 1.492,75, below the R$ 3.500,00 holiday floor. Physical cash R$ 1.700,00 covers MJ soda Pedido 1286 R$ 1.065,00, leaving Stone untouched.",
-          "pt": "Depois dos Pix e devoluções concluídos de 23/12, o menor saldo Stone projetado de qui 24/12 é R$ 1.492,75, abaixo do piso de fim de ano de R$ 3.500,00. O dinheiro vivo de R$ 1.700,00 cobre o refrigerante MJ Pedido 1286 de R$ 1.065,00, sem mexer na Stone.",
-          "id": "weekLowPoint"
-        },
-        "alternatives": {
-          "noReimbursement": {
-            "reimbursement": 0.0,
-            "lowestBeforePix": 7456.2,
-            "lowestDay": "2026-12-24",
-            "maxSafeTotalPix": 3956.2,
-            "rawMaxSafeTotalPix": 3956.2,
-            "restockEstimate": 2134.0,
-            "debtPart": 1820.0,
-            "recommendedTotalPix": 3954.0,
-            "debtAfter": 16598.0,
-            "lowAfterRecommendedPix": 3502.2
-          },
-          "note": {
-            "en": "Morning alternative, now closed. The 23/12 reimbursements and Boutique Pix are already paid. Debt after today: R$ 16.598,00.",
-            "pt": "Alternativa da manhã, agora encerrada. As devoluções e o Pix da Boutique de 23/12 já foram pagos. Dívida depois de hoje: R$ 16.598,00."
-          }
-        },
-        "scenarios": {
-          "noReimbursement": {
-            "reimbursement": 0.0,
-            "lowestBeforePix": 7456.2,
-            "lowestDay": "2026-12-24",
-            "maxSafeTotalPix": 3956.2,
-            "rawMaxSafeTotalPix": 3956.2,
-            "restockEstimate": 2134.0,
-            "debtPart": 1820.0,
-            "recommendedTotalPix": 3954.0,
-            "debtAfter": 16598.0,
-            "lowAfterRecommendedPix": 3502.2
-          },
-          "withKnownMinReimbursement": {
-            "reimbursement": 996.24,
-            "lowestBeforePix": 6459.96,
-            "lowestDay": "2026-12-24",
-            "maxSafeTotalPix": 2959.96,
-            "rawMaxSafeTotalPix": 2959.96,
-            "restockEstimate": 2134.0,
-            "debtPart": 820.0,
-            "recommendedTotalPix": 2954.0,
-            "debtAfter": 16598.0,
-            "lowAfterRecommendedPix": 3505.96
-          }
-        },
-        "rule": {
-          "en": "Max safe paydown each Wednesday (approved by Owner: Troy, 08/12)",
-          "pt": "Pagamento máximo seguro da dívida toda quarta (aprovado por Owner: Troy, 08/12)"
-        },
-        "ownerDrawRule": {
-          "en": "Owner draws capped at R$ 1.800/week combined (Owner: Troy, 08/12)",
-          "pt": "Retiradas limitadas a R$ 1.800/semana combinadas (Owner: Troy, 08/12)"
-        },
-        "obligationsNotInForecast": {
-          "en": "Not in the forecast because amount or date is unknown: Claro phone (Barcarena), Barcarena internet date, taxes/DAS, loans.",
-          "pt": "Fora da previsão porque valor ou data são desconhecidos: telefone Claro (Barcarena), data da internet da Barcarena, impostos/DAS, empréstimos."
         }
       },
       "obligationsCalendar": [
@@ -2308,8 +2259,8 @@
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Paid 23/12 15:51: Pix R$ 1.878,00 = order R$ 1.878,00 + debt R$ 0,00 (verified Stone PDF). Debt now R$ 16.598,00, confirmed by Manager: Lucas at 15:58 BRT. Next Wednesday 30/12.",
-            "pt": "Pago em 23/12 15h51: Pix R$ 1.878,00 = pedido R$ 1.878,00 + dívida R$ 0,00 (PDF Stone conferido). Dívida atual R$ 16.598,00, confirmada pelo Gerente: Lucas às 15h58 BRT. Próxima quarta 30/12."
+            "en": "Paid 23/12 15:51: Pix R$ 1.878,00 = order only (mozzarella R$ 1.778,00 + ham R$ 100,00) + debt R$ 0,00. Debt stays R$ 16.598,00, confirmed by Manager: Lucas at 15:58 BRT. No Boutique Pix after that. Next Wednesday 30/12: recommended debt Pix R$ 0,00.",
+            "pt": "Pago em 23/12 15h51: Pix R$ 1.878,00 = só o pedido (mussarela R$ 1.778,00 + presunto R$ 100,00) + dívida R$ 0,00. A dívida segue R$ 16.598,00, confirmada pelo Gerente: Lucas às 15h58 BRT. Nenhum Pix da Boutique depois disso. Próxima quarta 30/12: Pix recomendado da dívida R$ 0,00."
           },
           "last28DaysTotal": 12338.0,
           "avgPerWeek28Days": 3084.5,
@@ -2552,8 +2503,8 @@
           "confidence": "low",
           "forecastAmountBefore16Dec": 216.0,
           "note": {
-            "en": "Last Stone payment 21/11, R$ 216,00. No gas payment seen in Stone through 22/12 morning, so it stays due-soon (some gas is paid another way). Kept in the 23/12 projection.",
-            "pt": "Último pagamento na Stone 21/11, R$ 216,00. Nenhum pagamento de gás visto na Stone até a manhã de 22/12, então continua vencendo em breve (parte do gás é paga de outro jeito). Mantido na projeção de 23/12."
+            "en": "Last Stone payment 21/11, R$ 216,00. No gas payment seen in Stone through the 24/12 morning pull.",
+            "pt": "Último pagamento na Stone 21/11, R$ 216,00. Nenhum pagamento de gás visto na Stone até a coleta da manhã de 24/12."
           },
           "last28DaysTotal": 216.0,
           "avgPerWeek28Days": 54.0,
@@ -2578,7 +2529,7 @@
           "paymentsSeen": 13,
           "lastPaidDate": "2026-12-20",
           "lastPaidAmount": 1080.0,
-          "nextExpectedDate": "2026-12-21",
+          "nextExpectedDate": "2026-12-28",
           "nextExpectedNote": {
             "en": "Could land Sat 12/12 to Mon 14/12.",
             "pt": "Pode cair de sáb 12/12 a seg 14/12."
@@ -2613,18 +2564,18 @@
           "paymentsSeen": 14,
           "lastPaidDate": "2026-12-21",
           "lastPaidAmount": 2000.0,
-          "nextExpectedDate": "2026-12-21",
+          "nextExpectedDate": "2026-12-28",
           "nextExpectedNote": null,
           "status": "rule",
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Paid 21/12 09:08, R$ 2.000,00 from Barcarena to Owner: Paula. One-time amount approved by Owner: Troy (R$ 200,00 above the standing weekly cap of R$ 1.800,00). No owner draw from Vila.",
-            "pt": "Pago 21/12 09h08, R$ 2.000,00 da Barcarena para a Owner: Paula. Valor único aprovado pelo Owner: Troy (R$ 200,00 acima do limite semanal padrão de R$ 1.800,00). Nenhuma retirada da Vila."
+            "en": "Standing weekly cap R$ 1.800,00, next around 28/12. The 21/12 R$ 2.000,00 draw to Owner: Paula was the approved one-time amount, not a new cap breach. No owner draw on 23/12. No owner draw from Vila.",
+            "pt": "Limite semanal padrão R$ 1.800,00, próximo por volta de 28/12. A retirada de R$ 2.000,00 em 21/12 para a Owner: Paula foi o valor único aprovado, não um novo estouro do limite. Nenhuma retirada em 23/12. Nenhuma retirada da Vila."
           },
           "last28DaysTotal": 7200.0,
           "avgPerWeek28Days": 1800.0,
-          "expectedAmount": 2000.0
+          "expectedAmount": 1800.0
         },
         {
           "id": "bar-beverages",
@@ -3250,16 +3201,16 @@
       ],
       "dueNext7Days": {
         "window": {
-          "from_": "2026-12-23",
-          "to": "2026-12-29"
+          "from_": "2026-12-24",
+          "to": "2026-12-30"
         },
         "items": [
           {
             "id": "bar-gas",
             "date": "2026-12-18",
             "label": {
-              "en": "Gas: Vitinho Gás (expected about 18/12, not seen in Stone)",
-              "pt": "Gás: Vitinho Gás (esperado por volta de 18/12, não visto na Stone)"
+              "en": "Gas: Vitinho Gás (not seen)",
+              "pt": "Gás: Vitinho Gás (não visto)"
             },
             "amount": 216.0
           },
@@ -3267,8 +3218,8 @@
             "id": "bar-manager",
             "date": "2026-12-28",
             "label": {
-              "en": "Manager pay: Lucas (Monday)",
-              "pt": "Pagamento do gerente: Lucas (segunda)"
+              "en": "Manager pay: Lucas",
+              "pt": "Pagamento do gerente: Lucas"
             },
             "amount": 1080.0
           },
@@ -3276,26 +3227,18 @@
             "id": "bar-owner",
             "date": "2026-12-28",
             "label": {
-              "en": "Owner draw: next weekly draw, standing cap",
-              "pt": "Retirada: próxima retirada semanal, limite padrão"
+              "en": "Owner draw standing cap",
+              "pt": "Retirada no limite padrão"
             },
             "amount": 1800.0
           }
-        ],
-        "total": 3096.0,
-        "bankBalance": 1954.35,
-        "balanceMinusDue": -1141.65,
-        "floor": 3500.0,
-        "note": {
-          "en": "Fixed and scheduled items still open. Completed 23/12: Boutique Pix R$ 1.878,00 and exact bill reimbursements to Vila R$ 4.085,45. MJ soda Pedido 1286 R$ 1.065,00 is approved in physical cash, not from Stone. Projected Thu 24/12 low R$ 1.492,75 is below the R$ 3.500,00 holiday floor.",
-          "pt": "Itens fixos e agendados ainda em aberto. Concluído em 23/12: Pix da Boutique R$ 1.878,00 e devoluções exatas das contas à Vila R$ 4.085,45. O refrigerante MJ Pedido 1286 de R$ 1.065,00 está aprovado em dinheiro vivo, não pela Stone. O menor saldo projetado de qui 24/12 R$ 1.492,75 fica abaixo do piso de fim de ano de R$ 3.500,00."
-        }
+        ]
       }
     },
     {
       "id": "vila",
-      "asOf": "2026-12-23",
-      "bankBalance": 3236.11,
+      "asOf": "2026-12-24",
+      "bankBalance": 4460.31,
       "reserva": null,
       "debt": {
         "supplier": "Boutique dos Frios",
@@ -3389,7 +3332,7 @@
           1015.0
         ],
         "osShownNow": 1015.0,
-        "updatedOn": "2026-12-23",
+        "updatedOn": "2026-12-24",
         "estimateBasis": {
           "en": "Manager: Lucas, 23/12 15:58 BRT: Boutique debt R$ 1.015,00 after Pix R$ 2.647,00 (order R$ 647,00 + debt R$ 2.000,00). 3015.00 - 2000.00 = 1015.00.",
           "pt": "Gerente: Lucas, 23/12 15h58 BRT: dívida da Boutique R$ 1.015,00 depois do Pix R$ 2.647,00 (pedido R$ 647,00 + dívida R$ 2.000,00). 3015.00 - 2000.00 = 1015.00."
@@ -3456,9 +3399,14 @@
       "weeklyOrderSeparate": 700,
       "plan": [
         {
-          "date": "2026-12-23",
-          "extra": 2000.0,
-          "debtAfter": 1015.0
+          "date": "2026-12-30",
+          "extra": 890.0,
+          "debtAfter": 125.0
+        },
+        {
+          "date": "2027-01-06",
+          "extra": 125.0,
+          "debtAfter": 0.0
         }
       ],
       "monthly": [
@@ -3506,15 +3454,15 @@
             500,
             2000
           ],
-          "lastPaidDate": "2026-12-16",
-          "lastPaidAmount": 1262.0,
+          "lastPaidDate": "2026-12-23",
+          "lastPaidAmount": 2647.0,
           "status": "paid-this-week",
           "confidence": "high",
           "note": {
-            "en": "Paid 16/12 16:26: Pix R$ 1.262,00 = order R$ 762,00 + debt R$ 500,00 (receipt from Manager: Lucas). No Boutique Pix since. Debt stays R$ 3.015,00.",
-            "pt": "Pago em 16/12 16h26: Pix R$ 1.262,00 = pedido R$ 762,00 + dívida R$ 500,00 (recibo do Gerente: Lucas). Nenhum Pix da Boutique desde então. A dívida continua R$ 3.015,00."
+            "en": "Paid 23/12 15:52: Pix R$ 2.647,00 = order R$ 647,00 (mozzarella R$ 597,00 + ham R$ 50,00) + debt R$ 2.000,00. Debt stays R$ 1.015,00, confirmed by Manager: Lucas at 15:58 BRT. No later Boutique Pix. Next Wednesday 30/12: recommended debt Pix R$ 890,00.",
+            "pt": "Pago em 23/12 15h52: Pix R$ 2.647,00 = pedido R$ 647,00 (mussarela R$ 597,00 + presunto R$ 50,00) + dívida R$ 2.000,00. A dívida segue R$ 1.015,00, confirmada pelo Gerente: Lucas às 15h58 BRT. Nenhum Pix da Boutique depois. Próxima quarta 30/12: Pix recomendado da dívida R$ 890,00."
           },
-          "nextExpectedDate": "2026-12-23",
+          "nextExpectedDate": "2026-12-30",
           "excludeFromCash": true,
           "stoneVerified": true
         },
@@ -3557,11 +3505,11 @@
           ],
           "lastPaidDate": "2026-11-24",
           "lastPaidAmount": 750,
-          "status": "due-soon",
+          "status": "due-today",
           "confidence": "high",
           "note": {
-            "en": "Part 2 around 24/12 (last 24/11). 24/12 is a closed day, right after the Wednesday Pix.",
-            "pt": "Parte 2 por volta de 24/12 (último 24/11). 24/12 é dia fechado, logo depois do Pix de quarta."
+            "en": "Rent part 2 R$ 750,00 due 24/12. Not seen in the extrato yet. 24/12 is a closed day.",
+            "pt": "Aluguel parte 2 R$ 750,00 vence 24/12. Ainda não aparece no extrato. 24/12 é dia fechado."
           },
           "nextExpectedDate": "2026-12-24"
         },
@@ -3608,8 +3556,8 @@
           "status": "overdue",
           "confidence": "low",
           "note": {
-            "en": "Still overdue as of 21/12 08:47. Last paid 09/10, R$ 75,48. Not seen in Stone since.",
-            "pt": "Continua atrasado em 21/12 08h47. Último pago 09/10, R$ 75,48. Não visto na Stone desde então."
+            "en": "Still overdue as of the 24/12 morning pull. Last paid 09/10, R$ 75,48. Not seen in Stone since.",
+            "pt": "Continua atrasado na coleta da manhã de 24/12. Último pago 09/10, R$ 75,48. Não aparece na Stone desde então."
           },
           "nextExpectedDate": "2026-11-09"
         },
@@ -3898,11 +3846,11 @@
           ],
           "lastPaidDate": "2026-12-16",
           "lastPaidAmount": 216.0,
-          "status": "ok",
+          "status": "due-soon",
           "confidence": "high",
           "note": {
-            "en": "Paid 16/12 18:11: 2 cylinders, R$ 108,00 each, R$ 216,00, Gas: Vitinho Gás. Weekly. Next about 23/12.",
-            "pt": "Pago em 16/12 18h11: 2 botijões, R$ 108,00 cada, R$ 216,00, Gás: Vitinho Gás. Semanal. Próximo por volta de 23/12."
+            "en": "Last paid 16/12, R$ 216,00. Expected about 23/12. Not seen in the 24/12 extrato.",
+            "pt": "Último pago 16/12, R$ 216,00. Esperado por volta de 23/12. Não aparece no extrato de 24/12."
           },
           "nextExpectedDate": "2026-12-23",
           "forecastAmountBefore16Dec": 0.0
@@ -3946,63 +3894,35 @@
       ],
       "alerts": [
         {
-          "store": "vila",
-          "severity": "info",
-          "date": "2026-12-23",
-          "category": "paydown",
-          "text": {
-            "en": "Wednesday 23/12 Boutique Pix paid: R$ 2.647,00 = order R$ 647,00 (mozzarella R$ 597,00 + ham R$ 50,00) + debt R$ 2.000,00. Verified Stone PDF at 15:52 BRT.",
-            "pt": "Pix da Boutique de quarta 23/12 pago: R$ 2.647,00 = pedido R$ 647,00 (mussarela R$ 597,00 + presunto R$ 50,00) + dívida R$ 2.000,00. PDF Stone conferido às 15h52 BRT."
-          }
-        },
-        {
-          "store": "vila",
-          "severity": "info",
-          "date": "2026-12-23",
-          "category": "cash",
-          "text": {
-            "en": "Estimated post-Pix Stone 23/12 15:58 BRT: R$ 3.236,11 (14:46 BRT screenshot R$ 5.717,98 plus R$ 130,00 + R$ 35,13 reimbursements minus R$ 2.647,00 Boutique Pix; excludes sales after 14:46 BRT). Exact bill reimbursements received from Barcarena: R$ 4.085,45.",
-            "pt": "Stone estimada após o Pix 23/12 15h58 BRT: R$ 3.236,11 (print das 14h46 BRT R$ 5.717,98 mais R$ 130,00 + R$ 35,13 de devoluções menos o Pix da Boutique R$ 2.647,00; sem vendas depois das 14h46 BRT). Devoluções exatas das contas recebidas da Barcarena: R$ 4.085,45."
-          }
-        },
-        {
-          "store": "vila",
-          "severity": "info",
-          "date": "2026-12-23",
-          "category": "debt",
-          "text": {
-            "en": "Boutique debt R$ 1.015,00, confirmed by Manager: Lucas at 15:58 BRT (3015.00 - 2000.00 = 1015.00).",
-            "pt": "Dívida da Boutique R$ 1.015,00, confirmada pelo Gerente: Lucas às 15h58 BRT (3015.00 - 2000.00 = 1015.00)."
-          }
-        },
-        {
-          "store": "vila",
+          "date": "2026-12-24",
           "severity": "warn",
-          "date": "2026-12-23",
-          "category": "cash",
           "text": {
-            "en": "Physical cash confirmed: R$ 460,00 (spread-out follow-up photo 23/12 16:05 BRT: 8 x R$ 50 + 3 x R$ 20; opening register R$ 108,00 noted separately). MJ soda Pedido 1287 (18/12/26, R$ 404,00) approved in cash, leaving R$ 56,00 cash and leaving Stone untouched (cash payment confirmation still pending from Manager: Lucas). Projected Thu 24/12 low R$ 2.203,54, safely above the R$ 1.500,00 holiday floor.",
-            "pt": "Dinheiro vivo confirmado: R$ 460,00 (foto de acompanhamento espalhada 23/12 16h05 BRT: 8 x R$ 50 + 3 x R$ 20; caixa de abertura R$ 108,00 anotado à parte). Refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00) aprovado em dinheiro, restando R$ 56,00 em dinheiro e sem mexer na Stone (confirmação do pagamento em dinheiro ainda pendente do Gerente: Lucas). Menor saldo projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00."
+            "en": "Rent part 2 R$ 750,00 due 24/12 not seen yet. Phone: Claro still overdue. Gas not seen.",
+            "pt": "Aluguel parte 2 R$ 750,00 vence 24/12 e ainda não foi visto. Telefone: Claro continua atrasado. Gás não visto."
           }
         },
         {
-          "store": "vila",
+          "date": "2026-12-24",
           "severity": "info",
-          "date": "2026-12-23",
-          "category": "floor",
           "text": {
-            "en": "Projected Thu 24/12 Stone low R$ 2.203,54, above the R$ 1.500,00 holiday floor. MJ soda Pedido 1287 is approved in physical cash so Stone stays untouched.",
-            "pt": "Menor saldo Stone projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00. O refrigerante MJ Pedido 1287 está aprovado em dinheiro vivo para a Stone ficar intacta."
+            "en": "Stone 24/12 morning: balance R$ 4.460,31, receivables R$ 0,00, 7-day sales R$ 8.319,20. Wednesday 23/12: sales in R$ 1.224,20, exact bill reimbursements received from Barcarena R$ 4.085,45, out R$ 2.647,00, net +R$ 2.662,65. Boutique Pix R$ 2.647,00 = order R$ 647,00 + debt R$ 2.000,00. Debt stays R$ 1.015,00. Sales last 7 bank days up 13,3%. No balance under R$ 500,00.",
+            "pt": "Stone 24/12 de manhã: saldo R$ 4.460,31, recebíveis R$ 0,00, vendas 7 dias R$ 8.319,20. Quarta 23/12: vendas R$ 1.224,20, reembolsos exatos de contas recebidos da Barcarena R$ 4.085,45, saídas R$ 2.647,00, líquido +R$ 2.662,65. Pix da Boutique R$ 2.647,00 = pedido R$ 647,00 + dívida R$ 2.000,00. A dívida segue R$ 1.015,00. Vendas dos últimos 7 dias bancários subiram 13,3%. Nenhum saldo abaixo de R$ 500,00."
           }
         },
         {
-          "store": "vila",
-          "severity": "warn",
-          "date": "2026-12-23",
-          "category": "obligation",
+          "date": "2026-12-24",
+          "severity": "info",
           "text": {
-            "en": "Phone: Claro (last paid 09/10, R$ 75,48) is still overdue as of 23/12 morning.",
-            "pt": "Telefone: Claro (último pago 09/10, R$ 75,48) continua atrasado na manhã de 23/12."
+            "en": "Next Wednesday 30/12: max debt payment R$ 899,77, recommended R$ 890,00. Restock estimate R$ 647,00. Recommended Pix R$ 1.537,00. Debt after about R$ 125,00. Projected Thursday low R$ 3.046,77, above the R$ 1.500,00 holiday floor.",
+            "pt": "Próxima quarta 30/12: pagamento máximo da dívida R$ 899,77, recomendado R$ 890,00. Reposição estimada R$ 647,00. Pix recomendado R$ 1.537,00. Dívida depois cerca de R$ 125,00. Menor saldo projetado de quinta R$ 3.046,77, acima do piso de fim de ano de R$ 1.500,00."
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "severity": "info",
+          "text": {
+            "en": "Bills still open: Claro R$ 75,48 overdue; gas R$ 216,00 not seen; rent part 2 R$ 750,00 due 24/12 not seen. Total R$ 1.041,48. Balance minus that total R$ 3.418,83.",
+            "pt": "Contas ainda abertas: Claro R$ 75,48 atrasado; gás R$ 216,00 não visto; aluguel parte 2 R$ 750,00 vence 24/12 e não foi visto. Total R$ 1.041,48. Saldo menos esse total R$ 3.418,83."
           }
         }
       ],
@@ -4011,7 +3931,7 @@
         "en": "Last known R$ 2.043,97 (as of 07/12). Not visible under this login. Withdrawal needs the transaction PIN.",
         "pt": "Último valor conhecido R$ 2.043,97 (em 07/12). Não aparece neste login. O saque precisa do PIN da transação."
       },
-      "asOfTime": "15:58 BRT (est. post-Pix)",
+      "asOfTime": "morning",
       "planOptions": [
         {
           "id": "max-safe-paydown",
@@ -4026,21 +3946,26 @@
             "faster"
           ],
           "thisWeek": {
-            "date": "2026-12-23",
-            "debtExtra": 3015.0,
-            "restockAssumed": 762.0,
-            "totalBoutiquePix": 3777.0,
-            "maxSafeExact": 3154.29,
+            "date": "2026-12-30",
+            "debtExtra": 890.0,
+            "restockAssumed": 647.0,
+            "totalBoutiquePix": 1537.0,
+            "maxSafeExact": 899.77,
             "projected": true,
-            "decision": "Owner: Troy decides on the morning of 23/12"
+            "decision": "Owner: Troy decides on the morning of 30/12"
           },
           "weeklyCapacity4WeekAverage": 892.34,
-          "payoffDate": "2026-12-23",
-          "weeks": 0,
+          "payoffDate": "2027-01-06",
+          "weeks": 2,
           "plan": [
             {
-              "date": "2026-12-23",
-              "extra": 3015.0,
+              "date": "2026-12-30",
+              "extra": 890.0,
+              "debtAfter": 125.0
+            },
+            {
+              "date": "2027-01-06",
+              "extra": 125.0,
               "debtAfter": 0.0
             }
           ],
@@ -4093,52 +4018,42 @@
       "anomalies": [
         {
           "store": "vila",
+          "severity": "warn",
+          "date": "2026-12-24",
+          "category": "payee",
+          "text": {
+            "en": "Rent part 2 R$ 750,00 due 24/12 not seen yet. Phone: Claro still overdue. Gas not seen.",
+            "pt": "Aluguel parte 2 R$ 750,00 vence 24/12 e ainda não foi visto. Telefone: Claro continua atrasado. Gás não visto."
+          }
+        },
+        {
+          "store": "vila",
           "severity": "info",
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "category": "paydown",
           "text": {
-            "en": "Wednesday 23/12 Boutique Pix paid: R$ 2.647,00 = order R$ 647,00 + debt R$ 2.000,00. Exact bill reimbursements received from Barcarena: R$ 4.085,45. Projected Thu 24/12 low R$ 2.203,54 is above the R$ 1.500,00 holiday floor.",
-            "pt": "Pix da Boutique de quarta 23/12 pago: R$ 2.647,00 = pedido R$ 647,00 + dívida R$ 2.000,00. Devoluções exatas das contas recebidas da Barcarena: R$ 4.085,45. O menor saldo projetado de qui 24/12 R$ 2.203,54 fica acima do piso de fim de ano de R$ 1.500,00."
-          }
-        },
-        {
-          "store": "vila",
-          "severity": "warn",
-          "date": "2026-12-22",
-          "category": "obligation",
-          "text": {
-            "en": "Phone: Claro (last paid 09/10, R$ 75,48) is still overdue as of 22/12 morning.",
-            "pt": "Telefone: Claro (último pago 09/10, R$ 75,48) continua atrasado na manhã de 22/12."
+            "en": "Stone 24/12 morning: balance R$ 4.460,31, receivables R$ 0,00, 7-day sales R$ 8.319,20. Wednesday 23/12: sales in R$ 1.224,20, exact bill reimbursements received from Barcarena R$ 4.085,45, out R$ 2.647,00, net +R$ 2.662,65. Boutique Pix R$ 2.647,00 = order R$ 647,00 + debt R$ 2.000,00. Debt stays R$ 1.015,00. Sales last 7 bank days up 13,3%. No balance under R$ 500,00.",
+            "pt": "Stone 24/12 de manhã: saldo R$ 4.460,31, recebíveis R$ 0,00, vendas 7 dias R$ 8.319,20. Quarta 23/12: vendas R$ 1.224,20, reembolsos exatos de contas recebidos da Barcarena R$ 4.085,45, saídas R$ 2.647,00, líquido +R$ 2.662,65. Pix da Boutique R$ 2.647,00 = pedido R$ 647,00 + dívida R$ 2.000,00. A dívida segue R$ 1.015,00. Vendas dos últimos 7 dias bancários subiram 13,3%. Nenhum saldo abaixo de R$ 500,00."
           }
         },
         {
           "store": "vila",
           "severity": "info",
-          "date": "2026-12-22",
+          "date": "2026-12-24",
+          "category": "paydown",
+          "text": {
+            "en": "Next Wednesday 30/12: max debt payment R$ 899,77, recommended R$ 890,00. Restock estimate R$ 647,00. Recommended Pix R$ 1.537,00. Debt after about R$ 125,00. Projected Thursday low R$ 3.046,77, above the R$ 1.500,00 holiday floor.",
+            "pt": "Próxima quarta 30/12: pagamento máximo da dívida R$ 899,77, recomendado R$ 890,00. Reposição estimada R$ 647,00. Pix recomendado R$ 1.537,00. Dívida depois cerca de R$ 125,00. Menor saldo projetado de quinta R$ 3.046,77, acima do piso de fim de ano de R$ 1.500,00."
+          }
+        },
+        {
+          "store": "vila",
+          "severity": "info",
+          "date": "2026-12-24",
           "category": "cash",
           "text": {
-            "en": "Stone 22/12 morning: balance R$ 4.940,57 (21/12 08:47: R$ 6.192,06). Since the 21/12 pull: in R$ 602,91 (sales), out R$ 1.854,40 (Supplier: Mercúrio R$ 1.379,10, Supplier: Logui R$ 368,30, Staff: Artur R$ 107,00).",
-            "pt": "Stone 22/12 de manhã: saldo R$ 4.940,57 (21/12 08h47: R$ 6.192,06). Desde a coleta de 21/12: entradas R$ 602,91 (vendas), saídas R$ 1.854,40 (Fornecedor: Mercúrio R$ 1.379,10, Fornecedor: Logui R$ 368,30, Equipe: Artur R$ 107,00)."
-          }
-        },
-        {
-          "store": "vila",
-          "severity": "info",
-          "date": "2026-12-22",
-          "category": "sales",
-          "text": {
-            "en": "Monday 21/12: sales in R$ 858,96, out R$ 2.285,40, net -R$ 1.426,44. Sales money in 15/12 to 21/12 R$ 9.477,77 vs 08/12 to 14/12 R$ 6.616,21 (+43,3%). Home screen 7-day sales R$ 8.616,01.",
-            "pt": "Segunda 21/12: vendas R$ 858,96, saídas R$ 2.285,40, líquido -R$ 1.426,44. Entradas de vendas de 15/12 a 21/12 R$ 9.477,77 vs 08/12 a 14/12 R$ 6.616,21 (+43,3%). Vendas de 7 dias na tela inicial R$ 8.616,01."
-          }
-        },
-        {
-          "store": "vila",
-          "severity": "info",
-          "date": "2026-12-23",
-          "category": "debt",
-          "text": {
-            "en": "Boutique debt R$ 1.015,00, confirmed by Manager: Lucas at 15:58 BRT (3015.00 - 2000.00 = 1015.00).",
-            "pt": "Dívida da Boutique R$ 1.015,00, confirmada pelo Gerente: Lucas às 15h58 BRT (3015.00 - 2000.00 = 1015.00)."
+            "en": "Bills still open: Claro R$ 75,48 overdue; gas R$ 216,00 not seen; rent part 2 R$ 750,00 due 24/12 not seen. Total R$ 1.041,48. Balance minus that total R$ 3.418,83.",
+            "pt": "Contas ainda abertas: Claro R$ 75,48 atrasado; gás R$ 216,00 não visto; aluguel parte 2 R$ 750,00 vence 24/12 e não foi visto. Total R$ 1.041,48. Saldo menos esse total R$ 3.418,83."
           }
         }
       ],
@@ -4146,10 +4061,10 @@
       "weeklyPaydown": {
         "store": "vila",
         "storeName": "Vila",
-        "asOf": "2026-12-23T15:58:00-03:00",
-        "paymentDate": "2026-12-23",
+        "asOf": "2026-12-24",
+        "paymentDate": "2026-12-30",
         "horizon": {
-          "from_": "2026-12-23",
+          "from_": "2026-12-24",
           "to": "2026-12-29",
           "untilNextWednesday": "2026-12-30"
         },
@@ -4158,46 +4073,67 @@
             "id": "balance",
             "kind": "start",
             "label": {
-              "en": "Stone balance Wednesday 23/12 estimated post-Pix (15:58 BRT)",
-              "pt": "Saldo Stone quarta 23/12 estimado após o Pix (15h58 BRT)"
+              "en": "Stone balance Thursday 24/12 morning",
+              "pt": "Saldo Stone quinta 24/12 de manhã"
             },
-            "amount": 3236.11
+            "amount": 4460.31
           },
           {
-            "id": "reimbursementFromBarcarena",
+            "id": "salesIn",
             "kind": "in",
             "label": {
-              "en": "Completed 23/12 exact bill reimbursements from Barcarena (already in the post-Pix balance): R$ 3.920,32 + R$ 130,00 + R$ 35,13",
-              "pt": "Devoluções exatas das contas da Barcarena concluídas em 23/12 (já no saldo após o Pix): R$ 3.920,32 + R$ 130,00 + R$ 35,13"
+              "en": "Expected sales money in 24/12 to 29/12",
+              "pt": "Entradas de vendas esperadas de 24/12 a 29/12"
             },
-            "amount": 0.0
+            "amount": 5136.7
           },
           {
-            "id": "restock",
-            "kind": "restock",
+            "id": "reimbursementDone",
+            "kind": "in",
             "label": {
-              "en": "Completed 23/12 Boutique Pix (already in the post-Pix balance): order R$ 647,00 + debt R$ 2.000,00",
-              "pt": "Pix da Boutique concluído em 23/12 (já no saldo após o Pix): pedido R$ 647,00 + dívida R$ 2.000,00"
+              "en": "Exact bill reimbursements from Barcarena already received on 23/12 (R$ 4.085,45). Already in the balance.",
+              "pt": "Reembolsos exatos de contas da Barcarena já recebidos em 23/12 (R$ 4.085,45). Já estão no saldo."
             },
             "amount": 0.0
           },
           {
-            "id": "mj-cash",
+            "id": "sched-vila-claro",
             "kind": "out",
             "label": {
-              "en": "MJ soda Pedido 1287 R$ 404,00 approved in physical cash; Stone untouched. Confirmed cash R$ 460,00 leaves R$ 56,00 after that payment",
-              "pt": "Refrigerante MJ Pedido 1287 R$ 404,00 aprovado em dinheiro vivo; Stone intacta. Dinheiro confirmado R$ 460,00 deixa R$ 56,00 depois desse pagamento"
+              "en": "Phone: Claro (overdue, last paid 09/10, not seen)",
+              "pt": "Telefone: Claro (atrasado, último pago 09/10, não visto)"
             },
-            "amount": 0.0
+            "amount": -75.48
+          },
+          {
+            "id": "sched-vila-gas",
+            "kind": "out",
+            "label": {
+              "en": "Gas: Vitinho Gás (expected about 23/12, not seen)",
+              "pt": "Gás: Vitinho Gás (esperado por volta de 23/12, não visto)"
+            },
+            "amount": -216.0,
+            "date": "2026-12-23"
+          },
+          {
+            "id": "sched-vila-rent-2",
+            "kind": "out",
+            "label": {
+              "en": "Landlord: rent part 2 (due 24/12, not seen yet)",
+              "pt": "Proprietário: aluguel parte 2 (vence 24/12, ainda não visto)"
+            },
+            "amount": -750.0,
+            "date": "2026-12-24"
           },
           {
             "id": "lowestPoint",
             "kind": "subtotal",
             "label": {
-              "en": "Projected lowest Stone balance Thursday 24/12 after completed 23/12 Pix",
-              "pt": "Menor saldo Stone projetado quinta 24/12 depois dos Pix concluídos de 23/12"
+              "en": "Projected lowest day-end Thursday 24/12",
+              "pt": "Menor saldo projetado de fim de dia quinta 24/12"
             },
-            "amount": 2203.54
+            "amount": 3046.77,
+            "date": "2026-12-24"
           },
           {
             "id": "floor",
@@ -4209,77 +4145,95 @@
             "amount": -1500.0
           },
           {
+            "id": "safeTotal",
+            "kind": "subtotal",
+            "label": {
+              "en": "Safe total Pix above the floor",
+              "pt": "Pix total seguro acima do piso"
+            },
+            "amount": 1546.77
+          },
+          {
+            "id": "restock",
+            "kind": "restock",
+            "label": {
+              "en": "Boutique restock estimate from the 23/12 order",
+              "pt": "Reposição estimada da Boutique pelo pedido de 23/12"
+            },
+            "amount": -647.0
+          },
+          {
             "id": "result",
             "kind": "result",
             "label": {
-              "en": "Boutique Pix paid Wednesday 23/12 (order R$ 647,00 + debt R$ 2.000,00)",
-              "pt": "Pix da Boutique pago quarta 23/12 (pedido R$ 647,00 + dívida R$ 2.000,00)"
+              "en": "Max safe debt payment Wednesday 30/12 (recommended rounded down to R$ 890,00)",
+              "pt": "Pagamento máximo seguro da dívida quarta 30/12 (recomendado arredondado para baixo em R$ 890,00)"
             },
-            "amount": 2647.0
+            "amount": 899.77
           }
         ],
-        "maxSafeDebtPayment": 2000.0,
-        "weekToNextWednesdayResult": 2203.54,
-        "recommendedDebtPix": 2000.0,
+        "maxSafeDebtPayment": 899.77,
+        "weekToNextWednesdayResult": 1546.77,
+        "recommendedDebtPix": 890.0,
         "restockPix": 647.0,
-        "recommendedTotalPix": 2647.0,
+        "recommendedTotalPix": 1537.0,
         "floor": 1500.0,
-        "projectedMorningCash23": 1797.66,
+        "projectedMorningCash23": 3046.77,
+        "bindingConstraint": {
+          "id": "thursdayLow",
+          "en": "Projected lowest day-end Thursday 24/12 is R$ 3.046,77. Safe total Pix above the R$ 1.500,00 holiday floor is R$ 1.546,77. Restock estimate R$ 647,00. Max debt payment R$ 899,77, recommended rounded down to R$ 890,00. Debt after about R$ 125,00. Biggest constraint: Thursday low after rent part 2, gas and Claro, plus the holiday floor.",
+          "pt": "O menor saldo projetado de fim de dia na quinta 24/12 é R$ 3.046,77. O Pix total seguro acima do piso de fim de ano de R$ 1.500,00 é R$ 1.546,77. Reposição estimada R$ 647,00. Pagamento máximo da dívida R$ 899,77, recomendado arredondado para baixo em R$ 890,00. Dívida depois cerca de R$ 125,00. Maior limite: o mínimo de quinta depois do aluguel parte 2, do gás e da Claro, mais o piso de fim de ano."
+        },
         "projectedBalancesNoPix": [
           {
-            "date": "2026-12-23",
+            "date": "2026-12-24",
             "point": "reading",
-            "balance": 1797.66
-          },
-          {
-            "date": "2026-12-23",
-            "point": "day end",
-            "balance": 2883.38
+            "balance": 4460.31
           },
           {
             "date": "2026-12-24",
             "point": "day end",
-            "balance": 1761.33
+            "balance": 3046.77
           },
           {
             "date": "2026-12-25",
             "point": "day end",
-            "balance": 1814.26
+            "balance": 3099.71
           },
           {
             "date": "2026-12-26",
             "point": "day end",
-            "balance": 1863.97
+            "balance": 3149.42
           },
           {
             "date": "2026-12-27",
             "point": "day end",
-            "balance": 3865.06
+            "balance": 5150.52
           },
           {
             "date": "2026-12-28",
             "point": "day end",
-            "balance": 3916.65
+            "balance": 5202.11
           },
           {
             "date": "2026-12-29",
             "point": "day end",
-            "balance": 4388.22
+            "balance": 5673.69
           }
         ],
         "lowestDayEnd": {
           "date": "2026-12-24",
-          "balance": 2203.54
+          "balance": 3046.77
         },
         "restockStatus": {
-          "en": "Paid 23/12 15:52 BRT, verified Stone PDF: Pix R$ 2.647,00 = order R$ 647,00 (mozzarella R$ 597,00 + ham R$ 50,00) + debt R$ 2.000,00. Debt now R$ 1.015,00, confirmed by Manager: Lucas at 15:58 BRT (3015.00 - 2000.00 = 1015.00). Physical cash confirmed: R$ 460,00 (spread-out follow-up photo 23/12 16:05 BRT: 8 x R$ 50 + 3 x R$ 20; opening register R$ 108,00 noted separately). MJ soda Pedido 1287 (18/12/26, R$ 404,00) approved in cash, leaving R$ 56,00 cash and leaving Stone untouched (cash payment confirmation still pending from Manager: Lucas). Projected Thu 24/12 low R$ 2.203,54, safely above the R$ 1.500,00 holiday floor.",
-          "pt": "Pago 23/12 15h52 BRT, PDF Stone conferido: Pix R$ 2.647,00 = pedido R$ 647,00 (mussarela R$ 597,00 + presunto R$ 50,00) + dívida R$ 2.000,00. Dívida atual R$ 1.015,00, confirmada pelo Gerente: Lucas às 15h58 BRT (3015.00 - 2000.00 = 1015.00). Dinheiro vivo confirmado: R$ 460,00 (foto de acompanhamento espalhada 23/12 16h05 BRT: 8 x R$ 50 + 3 x R$ 20; caixa de abertura R$ 108,00 anotado à parte). Refrigerante MJ Pedido 1287 (18/12/26, R$ 404,00) aprovado em dinheiro, restando R$ 56,00 em dinheiro e sem mexer na Stone (confirmação do pagamento em dinheiro ainda pendente do Gerente: Lucas). Menor saldo projetado qui 24/12 R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00."
+          "en": "Estimate from the 23/12 Boutique order.",
+          "pt": "Estimativa pelo pedido da Boutique de 23/12."
         },
         "payoff": {
-          "startDate": "2026-12-23",
+          "startDate": "2026-12-30",
           "debtEstimate": 1015.0,
-          "firstPayment": 2000.0,
-          "debtAfterFirst": 1015.0,
+          "firstPayment": 890.0,
+          "debtAfterFirst": 125.0,
           "weeklyCapacity4WeekAverage": 892.34,
           "fourWeeks": [
             {
@@ -4315,88 +4269,27 @@
               "capacity": 614.67
             }
           ],
-          "weeks": 4,
-          "payoffDate": "2027-01-20",
+          "weeks": 2,
+          "payoffDate": "2027-01-06",
           "plan": [
             {
-              "date": "2026-12-23",
-              "extra": 2000.0,
-              "debtAfter": 1015.0
-            },
-            {
               "date": "2026-12-30",
-              "extra": 892.34,
-              "debtAfter": 2122.66
+              "extra": 890.0,
+              "debtAfter": 125.0
             },
             {
               "date": "2027-01-06",
-              "extra": 892.34,
-              "debtAfter": 1230.32
-            },
-            {
-              "date": "2027-01-13",
-              "extra": 892.34,
-              "debtAfter": 337.98
-            },
-            {
-              "date": "2027-01-20",
-              "extra": 337.98,
+              "extra": 125.0,
               "debtAfter": 0.0
             }
           ],
           "capacityNote": {
             "en": "Four Friday-to-Thursday weeks ending 18/12 (21/11 to 18/12), same as the 19/12 and 21/12 runs; the week 19/12 to 25/12 is not complete yet. Capacity = sales money in less outflows excluding Boutique, owner draws, Reserva moves and fees, less the R$ 1.800,00 owner cap (Barcarena) and less the restock estimate.",
             "pt": "Quatro semanas de sexta a quinta terminando em 18/12 (21/11 a 18/12), igual às execuções de 19/12 e 21/12; a semana de 19/12 a 25/12 ainda não terminou. Capacidade = entradas de vendas menos saídas excluindo Boutique, retiradas, movimentos da Reserva e tarifas, menos o limite de retirada de R$ 1.800,00 (Barcarena) e menos a reposição estimada."
-          }
-        },
-        "bindingConstraint": {
-          "en": "After the completed 23/12 Pix and exact bill reimbursements from Barcarena, projected Thu 24/12 Stone low is R$ 2.203,54, above the R$ 1.500,00 holiday floor. Confirmed physical cash R$ 460,00 covers MJ soda Pedido 1287 R$ 404,00, leaving R$ 56,00 cash and leaving Stone untouched.",
-          "pt": "Depois do Pix concluído de 23/12 e das devoluções exatas das contas da Barcarena, o menor saldo Stone projetado de qui 24/12 é R$ 2.203,54, acima do piso de fim de ano de R$ 1.500,00. O dinheiro vivo confirmado de R$ 460,00 cobre o refrigerante MJ Pedido 1287 de R$ 404,00, restando R$ 56,00 em dinheiro e sem mexer na Stone.",
-          "id": "weekLowPoint"
-        },
-        "recommendedIfRentAndGasHeld": null,
-        "alternatives": {
-          "noReimbursement": {
-            "reimbursement": 0.0,
-            "lowestBeforePix": 765.09,
-            "lowestDay": "2026-12-24",
-            "maxSafeTotalPix": 0.0,
-            "rawMaxSafeTotalPix": -734.91,
-            "restockEstimate": 762.0,
-            "debtPart": 0.0,
-            "recommendedTotalPix": 0.0,
-            "debtAfter": 1015.0,
-            "lowAfterRecommendedPix": 765.09
           },
           "note": {
-            "en": "Morning alternative, now closed. The 23/12 reimbursements from Barcarena and the Boutique Pix are already paid. Debt after today: R$ 1.015,00.",
-            "pt": "Alternativa da manhã, agora encerrada. As devoluções da Barcarena e o Pix da Boutique de 23/12 já foram pagos. Dívida depois de hoje: R$ 1.015,00."
-          }
-        },
-        "scenarios": {
-          "noReimbursement": {
-            "reimbursement": 0.0,
-            "lowestBeforePix": 765.09,
-            "lowestDay": "2026-12-24",
-            "maxSafeTotalPix": 0.0,
-            "rawMaxSafeTotalPix": -734.91,
-            "restockEstimate": 762.0,
-            "debtPart": 0.0,
-            "recommendedTotalPix": 0.0,
-            "debtAfter": 1015.0,
-            "lowAfterRecommendedPix": 765.09
-          },
-          "withKnownMinReimbursement": {
-            "reimbursement": 996.24,
-            "lowestBeforePix": 1761.33,
-            "lowestDay": "2026-12-24",
-            "maxSafeTotalPix": 261.33,
-            "rawMaxSafeTotalPix": 261.33,
-            "restockEstimate": 762.0,
-            "debtPart": 0.0,
-            "recommendedTotalPix": 260.0,
-            "debtAfter": 1015.0,
-            "lowAfterRecommendedPix": 1501.33
+            "en": "Math: debt R$ 1.015,00 minus the projected 30/12 payment R$ 890,00 leaves R$ 125,00. R$ 125,00 is below the 4-week capacity R$ 892,34, so the following Wednesday 06/01/2027 can clear it. Prior payoff date was 20/01/2027.",
+            "pt": "Conta: dívida R$ 1.015,00 menos o pagamento projetado de 30/12 R$ 890,00 deixa R$ 125,00. R$ 125,00 fica abaixo da capacidade de 4 semanas R$ 892,34, então a quarta seguinte 06/01/2027 pode quitar. A data anterior de quitação era 20/01/2027."
           }
         },
         "rule": {
@@ -4438,8 +4331,8 @@
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Paid 23/12 15:52: Pix R$ 2.647,00 = order R$ 647,00 + debt R$ 2.000,00 (verified Stone PDF). Debt now R$ 1.015,00, confirmed by Manager: Lucas at 15:58 BRT. Next Wednesday 30/12.",
-            "pt": "Pago em 23/12 15h52: Pix R$ 2.647,00 = pedido R$ 647,00 + dívida R$ 2.000,00 (PDF Stone conferido). Dívida atual R$ 1.015,00, confirmada pelo Gerente: Lucas às 15h58 BRT. Próxima quarta 30/12."
+            "en": "Paid 23/12 15:52: Pix R$ 2.647,00 = order R$ 647,00 (mozzarella R$ 597,00 + ham R$ 50,00) + debt R$ 2.000,00. Debt stays R$ 1.015,00, confirmed by Manager: Lucas at 15:58 BRT. No later Boutique Pix. Next Wednesday 30/12: recommended debt Pix R$ 890,00.",
+            "pt": "Pago em 23/12 15h52: Pix R$ 2.647,00 = pedido R$ 647,00 (mussarela R$ 597,00 + presunto R$ 50,00) + dívida R$ 2.000,00. A dívida segue R$ 1.015,00, confirmada pelo Gerente: Lucas às 15h58 BRT. Nenhum Pix da Boutique depois. Próxima quarta 30/12: Pix recomendado da dívida R$ 890,00."
           },
           "last28DaysTotal": 6480.0,
           "avgPerWeek28Days": 1620.0,
@@ -5091,12 +4984,12 @@
           "lastPaidAmount": 750,
           "nextExpectedDate": "2026-12-24",
           "nextExpectedNote": null,
-          "status": "due-soon",
+          "status": "due-today",
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Part 2 around 24/12 (last 24/11). 24/12 is a closed day, right after the Wednesday Pix.",
-            "pt": "Parte 2 por volta de 24/12 (último 24/11). 24/12 é dia fechado, logo depois do Pix de quarta."
+            "en": "Rent part 2 R$ 750,00 due 24/12. Not seen in the extrato yet. 24/12 is a closed day.",
+            "pt": "Aluguel parte 2 R$ 750,00 vence 24/12. Ainda não aparece no extrato. 24/12 é dia fechado."
           },
           "last28DaysTotal": 750.0,
           "avgPerWeek28Days": 187.5,
@@ -5158,12 +5051,12 @@
           "lastPaidAmount": 216.0,
           "nextExpectedDate": "2026-12-23",
           "nextExpectedNote": null,
-          "status": "ok",
+          "status": "due-soon",
           "confidence": "high",
           "forecastAmountBefore16Dec": 0.0,
           "note": {
-            "en": "Paid 16/12 18:11: 2 cylinders, R$ 108,00 each, R$ 216,00, Gas: Vitinho Gás. Weekly. Next about 23/12.",
-            "pt": "Pago em 16/12 18h11: 2 botijões, R$ 108,00 cada, R$ 216,00, Gás: Vitinho Gás. Semanal. Próximo por volta de 23/12."
+            "en": "Last paid 16/12, R$ 216,00. Expected about 23/12. Not seen in the 24/12 extrato.",
+            "pt": "Último pago 16/12, R$ 216,00. Esperado por volta de 23/12. Não aparece no extrato de 24/12."
           },
           "last28DaysTotal": 432.0,
           "avgPerWeek28Days": 108.0,
@@ -5176,16 +5069,16 @@
       },
       "dueNext7Days": {
         "window": {
-          "from_": "2026-12-23",
-          "to": "2026-12-29"
+          "from_": "2026-12-24",
+          "to": "2026-12-30"
         },
         "items": [
           {
             "id": "vila-claro",
             "date": "2026-11-09",
             "label": {
-              "en": "Phone: Claro (overdue since 09/11)",
-              "pt": "Telefone: Claro (atrasado desde 09/11)"
+              "en": "Phone: Claro (overdue)",
+              "pt": "Telefone: Claro (atrasado)"
             },
             "amount": 75.48
           },
@@ -5193,8 +5086,8 @@
             "id": "vila-gas",
             "date": "2026-12-23",
             "label": {
-              "en": "Gas: Vitinho Gás (weekly, next about 23/12)",
-              "pt": "Gás: Vitinho Gás (semanal, próximo por volta de 23/12)"
+              "en": "Gas: Vitinho Gás (not seen)",
+              "pt": "Gás: Vitinho Gás (não visto)"
             },
             "amount": 216.0
           },
@@ -5202,20 +5095,12 @@
             "id": "vila-rent-2",
             "date": "2026-12-24",
             "label": {
-              "en": "Landlord: rent part 2 (closed day)",
-              "pt": "Proprietário: aluguel parte 2 (dia fechado)"
+              "en": "Landlord: rent part 2 (not seen yet)",
+              "pt": "Proprietário: aluguel parte 2 (ainda não visto)"
             },
             "amount": 750.0
           }
-        ],
-        "total": 1041.48,
-        "bankBalance": 3236.11,
-        "balanceMinusDue": 2194.63,
-        "floor": 1500.0,
-        "note": {
-          "en": "Fixed and scheduled items still open. Completed 23/12: Boutique Pix R$ 2.647,00 and exact bill reimbursements from Barcarena R$ 4.085,45. MJ soda Pedido 1287 R$ 404,00 is approved in physical cash, not from Stone. Projected Thu 24/12 low R$ 2.203,54 is above the R$ 1.500,00 holiday floor.",
-          "pt": "Itens fixos e agendados ainda em aberto. Concluído em 23/12: Pix da Boutique R$ 2.647,00 e devoluções exatas das contas da Barcarena R$ 4.085,45. O refrigerante MJ Pedido 1287 de R$ 404,00 está aprovado em dinheiro vivo, não pela Stone. O menor saldo projetado de qui 24/12 R$ 2.203,54 fica acima do piso de fim de ano de R$ 1.500,00."
-        }
+        ]
       }
     }
   ],
@@ -5235,6 +5120,10 @@
     {
       "en": "Confirmation in Chef's of Dec 25 reduced-crew schedule (both stores closed Dec 24).",
       "pt": "Confirmação no Chef's da escala reduzida de 25/12 (as duas lojas fechadas em 24/12)."
+    },
+    {
+      "en": "New payee, role unknown: K. DA C. ALMEIDA, R$ 624,84 from Barcarena on 23/12 20:11 BRT. What was this payment for?",
+      "pt": "Beneficiário novo, papel desconhecido: K. DA C. ALMEIDA, R$ 624,84 pela Barcarena em 23/12 20h11 BRT. Para que foi esse pagamento?"
     }
   ],
   "openQuestionsOwner": [
@@ -5243,12 +5132,12 @@
       "pt": "Reserva da Vila: último valor conhecido R$ 2.043,97, não aparece neste login. O saque precisa do PIN da transação (Owner: Paula)."
     },
     {
-      "en": "Barcarena 23/12 post-Pix: estimated Stone R$ 1.954,35. Boutique debt R$ 16.598,00. Projected Thu 24/12 low R$ 1.492,75 is below the R$ 3.500,00 holiday floor. MJ soda Pedido 1286 R$ 1.065,00 is approved in physical cash.",
-      "pt": "Barcarena 23/12 após o Pix: Stone estimada R$ 1.954,35. Dívida da Boutique R$ 16.598,00. O menor saldo projetado de qui 24/12 R$ 1.492,75 fica abaixo do piso de fim de ano de R$ 3.500,00. O refrigerante MJ Pedido 1286 de R$ 1.065,00 está aprovado em dinheiro vivo."
+      "en": "Barcarena 24/12 morning: Stone R$ 3.754,70. Boutique debt R$ 16.598,00. Projected Thursday low R$ 3.135,25 is below the R$ 3.500,00 holiday floor. 30/12 max safe debt payment R$ 0,00.",
+      "pt": "Barcarena 24/12 de manhã: Stone R$ 3.754,70. Dívida da Boutique R$ 16.598,00. O menor saldo projetado de quinta R$ 3.135,25 fica abaixo do piso de fim de ano de R$ 3.500,00. Pagamento máximo seguro da dívida em 30/12 R$ 0,00."
     },
     {
-      "en": "Vila 23/12 post-Pix: estimated Stone R$ 3.236,11. Boutique debt R$ 1.015,00. Projected Thu 24/12 low R$ 2.203,54 is above the R$ 1.500,00 holiday floor. Confirmed physical cash R$ 460,00 covers MJ soda Pedido 1287 R$ 404,00, leaving R$ 56,00. Cash payment confirmation still pending from Manager: Lucas.",
-      "pt": "Vila 23/12 após o Pix: Stone estimada R$ 3.236,11. Dívida da Boutique R$ 1.015,00. O menor saldo projetado de qui 24/12 R$ 2.203,54 fica acima do piso de fim de ano de R$ 1.500,00. O dinheiro vivo confirmado de R$ 460,00 cobre o refrigerante MJ Pedido 1287 de R$ 404,00, restando R$ 56,00. A confirmação do pagamento em dinheiro ainda está pendente do Gerente: Lucas."
+      "en": "Vila 24/12 morning: Stone R$ 4.460,31. Boutique debt R$ 1.015,00. Projected Thursday low R$ 3.046,77 is above the R$ 1.500,00 holiday floor. 30/12 recommended debt Pix R$ 890,00.",
+      "pt": "Vila 24/12 de manhã: Stone R$ 4.460,31. Dívida da Boutique R$ 1.015,00. O menor saldo projetado de quinta R$ 3.046,77 fica acima do piso de fim de ano de R$ 1.500,00. Pix recomendado da dívida em 30/12 R$ 890,00."
     }
   ],
   "boutique": {
