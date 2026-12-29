@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-28",
+  asOf: "2026-12-29",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,100 +9740,46 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-    "date": "2026-12-28",
-    "source": "Stone extrato CSV, Monday 28/12/2026 morning. Barcarena through 28/12 00:00 BRT, Vila through 27/12 23:57 BRT. Vila Reserva last known R$ 2.043,97 on 07/12/2026.",
-    "bar": 8643.21,
-    "vila": 7973.95,
+    "date": "2026-12-29",
+    "source": "Stone extrato CSV, Tuesday 29/12/2026 morning. Barcarena through 28/12 22:15 BRT, Vila through 28/12 22:23 BRT. Vila Reserva last known R$ 2.043,97 on 07/12/2026.",
+    "bar": 5851.5,
+    "vila": 7959.1,
     "moves": [
-    {
-      "date": "2026-12-27",
-      "store": "bar",
-      "type": "out",
-      "category": "suppliers",
-      "label": "Fornecedor: T (toucas, recibo visto) / Supplier: T (toucas, receipt seen) (16:56)",
-      "amount": 16.0,
-      "source": "Stone extrato 28/12/2026"
-    },
-    {
-      "date": "2026-12-27",
-      "store": "bar",
-      "type": "out",
-      "category": "suppliers",
-      "label": "Gás: Mario (recibo visto) / Gas: Mario (receipt seen) (17:21)",
-      "amount": 230.0,
-      "source": "Stone extrato 28/12/2026"
-    },
-    {
-      "date": "2026-12-27",
-      "store": "bar",
-      "type": "out",
-      "category": "people",
-      "label": "Equipe: Vanderson (recibo visto) / Staff: Vanderson (receipt seen) (23:59)",
-      "amount": 240.0,
-      "source": "Stone extrato 28/12/2026"
-    },
-    {
-      "date": "2026-12-27",
-      "store": "bar",
-      "type": "out",
-      "category": "people",
-      "label": "Gerente: Lucas (recibo visto) / Manager: Lucas (receipt seen) (23:59)",
-      "amount": 1080.0,
-      "source": "Stone extrato 28/12/2026"
-    },
     {
       "date": "2026-12-28",
       "store": "bar",
       "type": "out",
       "category": "people",
-      "label": "Motoboy: Luis (recibo visto, folha de domingo à noite) / Motoboy: Luis (receipt seen, Sunday night payroll) (00:00)",
-      "amount": 29.0,
-      "source": "Stone extrato 28/12/2026"
+      "label": "Owner: Paula (aprovado pelo Owner: Troy) / Owner: Paula (approved by Owner: Troy) (16:20)",
+      "amount": 1300.0,
+      "source": "Stone extrato 29/12/2026"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
+      "store": "bar",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor: Mercúrio (frango, calabresa e bacon) / Supplier: Mercúrio (chicken, calabresa and bacon) (16:35)",
+      "amount": 1736.1,
+      "source": "Stone extrato 29/12/2026"
+    },
+    {
+      "date": "2026-12-28",
+      "store": "bar",
+      "type": "out",
+      "category": "suppliers",
+      "label": "Fornecedor: Rayane (molho de pizza R$ 237,42 e 3 peças de mussarela R$ 430,22; recibo visto, total do recibo R$ 667,64) / Supplier: Rayane (pizza sauce R$ 237,42 and 3 mozzarella blocks R$ 430,22; receipt seen, receipt total R$ 667,64) (16:53)",
+      "amount": 667.65,
+      "source": "Stone extrato 29/12/2026"
+    },
+    {
+      "date": "2026-12-28",
       "store": "vila",
       "type": "out",
       "category": "people",
-      "label": "Motoboy: Juliano (recibo visto) / Motoboy: Juliano (receipt seen) (20:59)",
-      "amount": 56.0,
-      "source": "Stone extrato 28/12/2026"
-    },
-    {
-      "date": "2026-12-27",
-      "store": "vila",
-      "type": "out",
-      "category": "people",
-      "label": "Equipe: Artur (recibo visto) / Staff: Artur (receipt seen) (23:51)",
-      "amount": 250.0,
-      "source": "Stone extrato 28/12/2026"
-    },
-    {
-      "date": "2026-12-27",
-      "store": "vila",
-      "type": "out",
-      "category": "people",
-      "label": "Equipe: Ruan (recibo visto) / Staff: Ruan (receipt seen) (23:54)",
-      "amount": 140.0,
-      "source": "Stone extrato 28/12/2026"
-    },
-    {
-      "date": "2026-12-27",
-      "store": "vila",
-      "type": "out",
-      "category": "people",
-      "label": "Pagamento da cozinha: Thiago (recibo visto; o valor semanal usual tem sido R$ 975,00) / Kitchen pay: Thiago (receipt seen; usual weekly amount has been R$ 975,00) (23:55)",
-      "amount": 725.0,
-      "source": "Stone extrato 28/12/2026"
-    },
-    {
-      "date": "2026-12-27",
-      "store": "vila",
-      "type": "out",
-      "category": "people",
-      "label": "Motoboy: Juliano (recibo visto) / Motoboy: Juliano (receipt seen) (23:57)",
-      "amount": 53.0,
-      "source": "Stone extrato 28/12/2026"
+      "label": "Owner: Paula (primeira retirada da Vila, aprovada pelo Owner: Troy) / Owner: Paula (first Vila draw, approved by Owner: Troy) (16:22)",
+      "amount": 700.0,
+      "source": "Stone extrato 29/12/2026"
     }
     ]
   },
@@ -10246,7 +10192,7 @@ window.PDATA = {
     ]
   }
 },
-  debt: { asOf: "2026-12-28", source: "Live Stone screenshots 23/12/2026 (14:46 BRT) + verified Stone PDF receipts through 15:52 BRT. Boutique debt confirmed by Manager: Lucas at 15:58 BRT: Barcarena R$ 16.598,00 and Vila R$ 1.015,00.", bar: 16598, vila: 1015, loans: 0,
+  debt: { asOf: "2026-12-29", source: "Live Stone screenshots 23/12/2026 (14:46 BRT) + verified Stone PDF receipts through 15:52 BRT. Boutique debt confirmed by Manager: Lucas at 15:58 BRT: Barcarena R$ 16.598,00 and Vila R$ 1.015,00.", bar: 16598, vila: 1015, loans: 0,
     weekly: 0, start: "2026-12-23",
     drinks: { name: "Beverage supplier: Jonas", amount: null, store: "separate", vila: null, bar: null, range: "Unverified 03/11 figure. Not part of the current Boutique debt.", terms: "Do not use the old R$ 1.752 balance." },
     onlyTheseTwo: false, paidOff: ["Mateus Supermercados", "Atacadão"], paidOffNote: "The 03/11 note is stale. Current Boutique debt is per store: Barcarena R$ 16.598,00 and Vila R$ 1.015,00." },
