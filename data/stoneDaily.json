@@ -1,88 +1,38 @@
 {
-  "source": "Stone extrato CSV, Tuesday 29/12/2026 morning. Barcarena through 28/12 22:15 BRT, Vila through 28/12 22:23 BRT.",
+  "source": "Stone extrato CSV, Wednesday 30/12/2026 morning. Barcarena through 30/12 03:13 BRT, Vila through 29/12 23:11 BRT.",
   "stores": [
     {
       "id": "bar",
-      "date": "2026-12-29",
-      "asOf": "2026-12-29",
-      "bankBalance": 5851.5,
+      "date": "2026-12-30",
+      "asOf": "2026-12-30",
+      "bankBalance": 6881.16,
       "reserva": null,
-      "sales7d": 13686.59,
+      "sales7d": 12744.49,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-28",
-      "yesterdayIn": 912.04,
+      "yesterdayDate": "2026-12-29",
+      "yesterdayIn": 1029.66,
       "yesterdayInSales": true,
-      "yesterdaySalesIn": 912.04,
+      "yesterdaySalesIn": 1029.66,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 3703.75,
-      "yesterdayNet": -2791.71,
-      "yesterdayOutflows": [
-        {
-          "label": {
-            "en": "Owner: Paula (approved by Owner: Troy)",
-            "pt": "Owner: Paula (aprovado pelo Owner: Troy)"
-          },
-          "amount": 1300.0
-        },
-        {
-          "label": {
-            "en": "Supplier: Mercúrio (chicken, calabresa and bacon)",
-            "pt": "Fornecedor: Mercúrio (frango, calabresa e bacon)"
-          },
-          "amount": 1736.1
-        },
-        {
-          "label": {
-            "en": "Supplier: Rayane (pizza sauce R$ 237,42 and 3 mozzarella blocks R$ 430,22; receipt seen, receipt total R$ 667,64)",
-            "pt": "Fornecedor: Rayane (molho de pizza R$ 237,42 e 3 peças de mussarela R$ 430,22; recibo visto, total do recibo R$ 667,64)"
-          },
-          "amount": 667.65
-        }
-      ],
+      "yesterdayOut": 0.0,
+      "yesterdayNet": 1029.66,
+      "yesterdayOutflows": [],
       "yesterdayNonSalesInflows": [],
       "sinceLastPull": {
-        "since": "2026-12-28",
-        "until": "2026-12-29",
-        "openingBalance": 8643.21,
-        "closingBalance": 5851.5,
-        "moneyIn": 912.04,
-        "salesIn": 912.04,
+        "since": "2026-12-29",
+        "until": "2026-12-30",
+        "openingBalance": 5851.5,
+        "closingBalance": 6881.16,
+        "moneyIn": 1029.66,
+        "salesIn": 1029.66,
         "nonSalesIn": 0.0,
-        "moneyOut": 3703.75,
-        "outflowCount": 3,
-        "outflows": [
-          {
-            "date": "2026-12-28",
-            "time": "16:20",
-            "label": {
-              "en": "Owner: Paula (approved by Owner: Troy)",
-              "pt": "Owner: Paula (aprovado pelo Owner: Troy)"
-            },
-            "amount": 1300.0
-          },
-          {
-            "date": "2026-12-28",
-            "time": "16:35",
-            "label": {
-              "en": "Supplier: Mercúrio (chicken, calabresa and bacon)",
-              "pt": "Fornecedor: Mercúrio (frango, calabresa e bacon)"
-            },
-            "amount": 1736.1
-          },
-          {
-            "date": "2026-12-28",
-            "time": "16:53",
-            "label": {
-              "en": "Supplier: Rayane (pizza sauce R$ 237,42 and 3 mozzarella blocks R$ 430,22; receipt seen, receipt total R$ 667,64)",
-              "pt": "Fornecedor: Rayane (molho de pizza R$ 237,42 e 3 peças de mussarela R$ 430,22; recibo visto, total do recibo R$ 667,64)"
-            },
-            "amount": 667.65
-          }
-        ],
-        "net": -2791.71,
+        "moneyOut": 0.0,
+        "outflowCount": 0,
+        "outflows": [],
+        "net": 1029.66,
         "note": {
-          "en": "Monday 28/12 after the previous pull. Motoboy: Luis R$ 29,00 at 00:00 was already recorded with Sunday 27/12 and is not added again. 8.643,21 - 2.791,71 = 5.851,50.",
-          "pt": "Segunda 28/12 depois da coleta anterior. Motoboy: Luis R$ 29,00 às 00h00 já foi registrado com o domingo 27/12 e não entra de novo. 8.643,21 - 2.791,71 = 5.851,50."
+          "en": "Tuesday 29/12 sales net R$ 1.029,66 includes R$ 109,77 at 30/12 03:13 BRT, the end of Tuesday night. Out R$ 0,00. 5.851,50 + 1.029,66 = 6.881,16.",
+          "pt": "Vendas líquidas de terça 29/12 R$ 1.029,66 incluem R$ 109,77 às 03h13 BRT de 30/12, o fim da noite de terça. Saídas R$ 0,00. 5.851,50 + 1.029,66 = 6.881,16."
         }
       },
       "thisWednesday": {
@@ -103,39 +53,38 @@
       "nextWednesday": {
         "date": "2026-12-30",
         "projected": true,
-        "estimate": true,
+        "estimate": false,
         "decision": "Owner: Troy decides on the morning of 30/12",
-        "maxSafeDebtPayment": 587.23,
-        "recommendedDebtPix": 587.23,
+        "maxSafeDebtPayment": 238.17,
+        "recommendedDebtPix": 238.17,
         "restockPix": 1878.0,
-        "recommendedTotalPix": 2465.23,
-        "maxSafeTotalPix": 2465.23,
+        "recommendedTotalPix": 2116.17,
+        "maxSafeTotalPix": 2116.17,
         "floor": 3500.0,
-        "expectedSalesToWednesday": 1378.72,
         "plannedOwnerDraw": 0.0,
         "wednesdayHoldbacks": {
           "flyers": 184.99,
           "nextManagerPay": 1080.0
         },
-        "debtAfterEstimatedWednesdayPix": 16010.77,
+        "debtAfterEstimatedWednesdayPix": 16359.83,
         "wednesdayEstimateNote": {
-          "en": "Estimate to confirm Wednesday 30/12 morning. Owner: Troy decides.",
-          "pt": "Estimativa a confirmar na manhã de quarta 30/12. O Owner: Troy decide."
+          "en": "Confirmed Wednesday 30/12 morning with actual Tuesday sales. Owner: Troy decides.",
+          "pt": "Confirmado na manhã de quarta 30/12 com as vendas reais de terça. O Owner: Troy decide."
         },
         "bindingConstraint": {
-          "en": "Estimate to confirm Wednesday 30/12 morning. 5.851,50 + 1.378,72 Tuesday sales estimate - 1.878,00 restock - 3.500,00 January reserve - 184,99 flyers - 1.080,00 Manager: Lucas next pay = R$ 587,23 toward debt. Safe total R$ 2.465,23. Debt after about R$ 16.010,77. Biggest constraint: the R$ 3.500,00 floor together with the restock, flyers and Manager: Lucas pay holdbacks. Monday draws are already paid and are not held back again.",
-          "pt": "Estimativa a confirmar na manhã de quarta 30/12. 5.851,50 + 1.378,72 de vendas estimadas de terça - 1.878,00 de reposição - 3.500,00 de reserva de janeiro - 184,99 de panfletos - 1.080,00 do próximo pagamento do Gerente: Lucas = R$ 587,23 para a dívida. Total seguro R$ 2.465,23. Dívida depois cerca de R$ 16.010,77. Maior limite: o piso de R$ 3.500,00 junto com a reposição, os panfletos e o pagamento do Gerente: Lucas. As retiradas de segunda já foram pagas e não são reservadas de novo."
+          "en": "Confirmed Wednesday 30/12 morning. 6.881,16 - 1.878,00 restock - 3.500,00 January reserve - 184,99 flyers - 1.080,00 Manager: Lucas next pay = R$ 238,17 toward debt. Recommended Pix R$ 2.116,17 = restock R$ 1.878,00 + debt R$ 238,17. Debt after about R$ 16.359,83.",
+          "pt": "Confirmado na manhã de quarta 30/12. 6.881,16 - 1.878,00 de reposição - 3.500,00 de reserva de janeiro - 184,99 de panfletos - 1.080,00 do próximo pagamento do Gerente: Lucas = R$ 238,17 para a dívida. Pix recomendado R$ 2.116,17 = reposição R$ 1.878,00 + dívida R$ 238,17. Dívida depois cerca de R$ 16.359,83."
         },
         "restockStatus": {
-          "en": "Estimate R$ 1.878,00 from the 23/12 order, kept until confirmed. Monday mozzarella purchase may make the restock smaller.",
-          "pt": "Estimativa de R$ 1.878,00 pelo pedido de 23/12, mantida até confirmar. A compra de mussarela de segunda pode deixar a reposição menor."
+          "en": "Restock estimate R$ 1.878,00. Owner: Troy decides.",
+          "pt": "Reposição estimada R$ 1.878,00. O Owner: Troy decide."
         }
       },
       "debtRemaining": 16598.0,
-      "sales7dPrevPull": 13942.9,
-      "moneyIn7d": 13686.59,
-      "moneyInPrior7d": 14996.48,
-      "moneyIn7dChange": -0.087,
+      "sales7dPrevPull": 13686.59,
+      "moneyIn7d": 12744.49,
+      "moneyInPrior7d": 15732.82,
+      "moneyIn7dChange": -0.19,
       "sales7dNote": {
         "en": "Home screen 7-day sales captured 23/12: R$ 14.493,49.",
         "pt": "Vendas de 7 dias da tela inicial capturadas em 23/12: R$ 14.493,49."
@@ -188,58 +137,58 @@
         "en": "Barcarena returned exact bill reimbursements to Vila on 23/12: R$ 3.920,32 at 14:45 BRT (Mon/Tue goods), R$ 130,00 at 15:32 BRT (Tue freight R$ 60,00 + mixer R$ 70,00), R$ 35,13 at 15:45 BRT (receipt line-item adjustment). Total R$ 4.085,45 (R$ 0,00 diff vs verified Mon/Tue receipts).",
         "pt": "A Barcarena devolveu à Vila as contas exatas em 23/12: R$ 3.920,32 às 14h45 BRT (mercadorias de segunda e terça), R$ 130,00 às 15h32 BRT (frete de terça R$ 60,00 + masseira R$ 70,00), R$ 35,13 às 15h45 BRT (ajuste de item do recibo). Total R$ 4.085,45 (diferença R$ 0,00 vs recibos conferidos de segunda e terça)."
       },
-      "screenSales7dReference": 13114.65
+      "screenSales7dReference": 11413.08
     },
     {
       "id": "vila",
-      "date": "2026-12-29",
-      "asOf": "2026-12-29",
-      "bankBalance": 7959.1,
+      "date": "2026-12-30",
+      "asOf": "2026-12-30",
+      "bankBalance": 9368.31,
       "reserva": null,
-      "sales7d": 8564.56,
+      "sales7d": 9707.2,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-28",
-      "yesterdayIn": 685.15,
+      "yesterdayDate": "2026-12-29",
+      "yesterdayIn": 1625.21,
       "yesterdayInSales": true,
-      "yesterdaySalesIn": 685.15,
+      "yesterdaySalesIn": 1625.21,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 700.0,
-      "yesterdayNet": -14.85,
+      "yesterdayOut": 216.0,
+      "yesterdayNet": 1409.21,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Owner: Paula (first Vila draw, approved by Owner: Troy)",
-            "pt": "Owner: Paula (primeira retirada da Vila, aprovada pelo Owner: Troy)"
+            "en": "Gas: Vitinho Gás",
+            "pt": "Gás: Vitinho Gás"
           },
-          "amount": 700.0
+          "amount": 216.0
         }
       ],
       "yesterdayNonSalesInflows": [],
       "sinceLastPull": {
-        "since": "2026-12-28",
-        "until": "2026-12-29",
-        "openingBalance": 7973.95,
-        "closingBalance": 7959.1,
-        "moneyIn": 685.15,
-        "salesIn": 685.15,
+        "since": "2026-12-29",
+        "until": "2026-12-30",
+        "openingBalance": 7959.1,
+        "closingBalance": 9368.31,
+        "moneyIn": 1625.21,
+        "salesIn": 1625.21,
         "nonSalesIn": 0.0,
-        "moneyOut": 700.0,
+        "moneyOut": 216.0,
         "outflowCount": 1,
         "outflows": [
           {
-            "date": "2026-12-28",
-            "time": "16:22",
+            "date": "2026-12-29",
+            "time": "19:41",
             "label": {
-              "en": "Owner: Paula (first Vila draw, approved by Owner: Troy)",
-              "pt": "Owner: Paula (primeira retirada da Vila, aprovada pelo Owner: Troy)"
+              "en": "Gas: Vitinho Gás",
+              "pt": "Gás: Vitinho Gás"
             },
-            "amount": 700.0
+            "amount": 216.0
           }
         ],
-        "net": -14.85,
+        "net": 1409.21,
         "note": {
-          "en": "Monday 28/12 after the previous pull. 7.973,95 - 14,85 = 7.959,10.",
-          "pt": "Segunda 28/12 depois da coleta anterior. 7.973,95 - 14,85 = 7.959,10."
+          "en": "Tuesday 29/12. 7.959,10 + 1.409,21 = 9.368,31. Gas paid 29/12 19:41.",
+          "pt": "Terça 29/12. 7.959,10 + 1.409,21 = 9.368,31. Gás pago em 29/12 19h41."
         }
       },
       "thisWednesday": {
@@ -260,35 +209,34 @@
       "nextWednesday": {
         "date": "2026-12-30",
         "projected": true,
-        "estimate": true,
+        "estimate": false,
         "decision": "Owner: Troy decides on the morning of 30/12",
-        "maxSafeDebtPayment": 5935.33,
+        "maxSafeDebtPayment": 1015.0,
         "recommendedDebtPix": 1015.0,
         "restockPix": 647.0,
         "recommendedTotalPix": 1662.0,
-        "maxSafeTotalPix": 6582.33,
+        "maxSafeTotalPix": 7607.84,
         "floor": 1500.0,
-        "expectedSalesToWednesday": 599.7,
         "plannedOwnerDraw": 0.0,
         "debtAfterEstimatedWednesdayPix": 0.0,
         "wednesdayEstimateNote": {
-          "en": "Estimate to confirm Wednesday 30/12 morning. Owner: Troy decides.",
-          "pt": "Estimativa a confirmar na manhã de quarta 30/12. O Owner: Troy decide."
+          "en": "Confirmed Wednesday 30/12 morning. Gas paid 29/12, no longer held back. Owner: Troy decides.",
+          "pt": "Confirmado na manhã de quarta 30/12. Gás pago em 29/12, não é mais reservado. O Owner: Troy decide."
         },
         "bindingConstraint": {
-          "en": "Estimate to confirm Wednesday 30/12 morning. 7.959,10 + 599,70 - 75,48 Claro - 216,00 gas - 184,99 flyers - 1.500,00 floor = R$ 6.582,33 safe total. Restock R$ 647,00. Recommended Pix R$ 1.662,00 = restock R$ 647,00 + debt R$ 1.015,00. Debt after R$ 0,00. Biggest constraint: the remaining debt itself, not cash. Monday draw is already paid.",
-          "pt": "Estimativa a confirmar na manhã de quarta 30/12. 7.959,10 + 599,70 - Claro 75,48 - gás 216,00 - panfletos 184,99 - piso 1.500,00 = total seguro R$ 6.582,33. Reposição R$ 647,00. Pix recomendado R$ 1.662,00 = reposição R$ 647,00 + dívida R$ 1.015,00. Dívida depois R$ 0,00. Maior limite: a dívida restante, não o caixa. A retirada de segunda já foi paga."
+          "en": "Confirmed Wednesday 30/12 morning. Safe total R$ 7.607,84 = 9.368,31 - 75,48 Claro - 184,99 flyers - 1.500,00 floor. Gas is paid and is not held back. Recommended Pix R$ 1.662,00 = restock R$ 647,00 + debt R$ 1.015,00. Debt after R$ 0,00.",
+          "pt": "Confirmado na manhã de quarta 30/12. Total seguro R$ 7.607,84 = 9.368,31 - Claro 75,48 - panfletos 184,99 - piso 1.500,00. O gás está pago e não é mais reservado. Pix recomendado R$ 1.662,00 = reposição R$ 647,00 + dívida R$ 1.015,00. Dívida depois R$ 0,00."
         },
         "restockStatus": {
-          "en": "Estimate from the 23/12 Boutique order.",
-          "pt": "Estimativa pelo pedido da Boutique de 23/12."
+          "en": "Restock estimate R$ 647,00. Owner: Troy decides.",
+          "pt": "Reposição estimada R$ 647,00. O Owner: Troy decide."
         }
       },
       "debtRemaining": 1015.0,
-      "sales7dPrevPull": 8738.37,
-      "moneyIn7d": 8564.56,
-      "moneyInPrior7d": 9477.77,
-      "moneyIn7dChange": -0.096,
+      "sales7dPrevPull": 8564.56,
+      "moneyIn7d": 9707.2,
+      "moneyInPrior7d": 9110.25,
+      "moneyIn7dChange": 0.066,
       "sales7dNote": {
         "en": "Home screen 7-day sales captured 23/12: R$ 7.568,18.",
         "pt": "Vendas de 7 dias da tela inicial capturadas em 23/12: R$ 7.568,18."
@@ -340,7 +288,7 @@
         "en": "Vila received exact bill reimbursements from Barcarena on 23/12: R$ 3.920,32 at 14:45 BRT, R$ 130,00 at 15:32 BRT, R$ 35,13 at 15:45 BRT. Total R$ 4.085,45.",
         "pt": "A Vila recebeu da Barcarena as devoluções exatas das contas em 23/12: R$ 3.920,32 às 14h45 BRT, R$ 130,00 às 15h32 BRT, R$ 35,13 às 15h45 BRT. Total R$ 4.085,45."
       },
-      "screenSales7dReference": 7529.02
+      "screenSales7dReference": 8375.75
     }
   ]
 }
