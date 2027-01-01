@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2026-12-30",
+  asOf: "2027-01-01",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,19 +9740,37 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-    "date": "2026-12-30",
-    "source": "Stone extrato CSV, Wednesday 30/12/2026 morning. Barcarena through 30/12 03:13 BRT, Vila through 29/12 23:11 BRT. Vila Reserva last known R$ 2.043,97 on 07/12/2026.",
-    "bar": 6881.16,
-    "vila": 9368.31,
+    "date": "2027-01-01",
+    "source": "Stone extrato, Friday 01/01/2027 morning. Both stores closed Thursday 31/12. Vila Reserva last known R$ 2.043,97 on 07/12/2026.",
+    "bar": 3838.92,
+    "vila": 6091.15,
     "moves": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
+      "store": "bar",
+      "type": "out",
+      "category": "people",
+      "label": "Equipe: Beatriz / Staff: Beatriz (15:31)",
+      "amount": 70.0,
+      "source": "Stone extrato 01/01/2027"
+    },
+    {
+      "date": "2026-12-31",
       "store": "vila",
       "type": "out",
-      "category": "suppliers",
-      "label": "Gás: Vitinho Gás / Gas: Vitinho Gás (19:41)",
-      "amount": 216.0,
-      "source": "Stone extrato 30/12/2026"
+      "category": "people",
+      "label": "Equipe: Ruan / Staff: Ruan (12:40)",
+      "amount": 210.0,
+      "source": "Stone extrato 01/01/2027"
+    },
+    {
+      "date": "2026-12-31",
+      "store": "vila",
+      "type": "out",
+      "category": "people",
+      "label": "Entregador: Julio / Delivery driver: Julio (21:42)",
+      "amount": 95.0,
+      "source": "Stone extrato 01/01/2027"
     }
     ]
   },
@@ -10165,7 +10183,7 @@ window.PDATA = {
     ]
   }
 },
-  debt: { asOf: "2026-12-30", source: "Live Stone screenshots 23/12/2026 (14:46 BRT) + verified Stone PDF receipts through 15:52 BRT. Boutique debt confirmed by Manager: Lucas at 15:58 BRT: Barcarena R$ 16.598,00 and Vila R$ 1.015,00.", bar: 16598, vila: 1015, loans: 0,
+  debt: { asOf: "2027-01-01", source: "Live Stone screenshots 23/12/2026 (14:46 BRT) + verified Stone PDF receipts through 15:52 BRT. Boutique debt confirmed by Manager: Lucas at 15:58 BRT: Barcarena R$ 16.598,00 and Vila R$ 1.015,00.", bar: 16598, vila: 0, loans: 0,
     weekly: 0, start: "2026-12-23",
     drinks: { name: "Beverage supplier: Jonas", amount: null, store: "separate", vila: null, bar: null, range: "Unverified 03/11 figure. Not part of the current Boutique debt.", terms: "Do not use the old R$ 1.752 balance." },
     onlyTheseTwo: false, paidOff: ["Mateus Supermercados", "Atacadão"], paidOffNote: "The 03/11 note is stale. Current Boutique debt is per store: Barcarena R$ 16.598,00 and Vila R$ 1.015,00." },
