@@ -1,12 +1,12 @@
 {
-  "source": "Stone extrato, Friday 01/01/2027 morning. Both stores closed Thursday 31/12.",
-  "asOf": "2027-01-01",
+  "source": "Stone home, Saturday 02/01/2027 morning. Read only.",
+  "asOf": "2027-01-02",
   "gapWarnAbove": 0.05,
   "stores": [
     {
       "id": "bar",
-      "asOf": "2027-01-01",
-      "bankBalance": 3838.92,
+      "asOf": "2027-01-02",
+      "bankBalance": 6799.47,
       "reserva": null,
       "debt": {
         "supplier": "Boutique dos Frios",
@@ -106,7 +106,7 @@
           16598.0
         ],
         "osShownNow": 16598.0,
-        "updatedOn": "2027-01-01",
+        "updatedOn": "2027-01-02",
         "estimateBasis": {
           "en": "Manager: Lucas, 23/12 15:58 BRT: Boutique debt R$ 16.598,00. Today's Pix R$ 1.878,00 was order only (debt part R$ 0,00). This corrects the stale R$ 16.625,00 baseline, which carried the pre-12/12 R$ 27,00 gap (19253 - 2655 = 16598).",
           "pt": "Gerente: Lucas, 23/12 15h58 BRT: dívida da Boutique R$ 16.598,00. O Pix de hoje R$ 1.878,00 foi só o pedido (parte da dívida R$ 0,00). Isso corrige a base antiga de R$ 16.625,00, que carregava a diferença de R$ 27,00 anterior a 12/12 (19253 - 2655 = 16598)."
@@ -1159,19 +1159,19 @@
       ],
       "alerts": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "severity": "warn",
           "text": {
-            "en": "Barcarena balance R$ 3.838,92 is only R$ 338,92 above the January floor R$ 3.500,00. Next 7 days known open bills R$ 1.370,84. Balance minus that R$ 2.468,08, below the floor.",
-            "pt": "O saldo da Barcarena R$ 3.838,92 está só R$ 338,92 acima do piso de janeiro de R$ 3.500,00. Contas abertas conhecidas dos próximos 7 dias R$ 1.370,84. Saldo menos isso R$ 2.468,08, abaixo do piso."
+            "en": "Barcarena 7-day sales net of fees, 26/12 to 01/01, R$ 10.739,51 vs 19/12 to 25/12 R$ 17.111,28, down 37,2%. This is more than 30%.",
+            "pt": "Vendas de 7 dias da Barcarena, líquidas de taxas, de 26/12 a 01/01, R$ 10.739,51 vs 19/12 a 25/12 R$ 17.111,28, queda de 37,2%. Isso passa de 30%."
           }
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "severity": "info",
           "text": {
-            "en": "Stone 01/01 morning: balance R$ 3.838,92, receivables R$ 0,00, 7-day sales net of fees R$ 11.659,61 vs prior R$ 16.277,66, down 28,4%, not more than 30%. Thursday closed, sales R$ 0,00, out R$ 70,00 Staff: Beatriz. Boutique Pix 30/12 R$ 1.896,00, split estimated. Debt kept at R$ 16.598,00 until Manager: Lucas confirms. Friday projection for 06/01: Pix about R$ 8.053,77.",
-            "pt": "Stone 01/01 de manhã: saldo R$ 3.838,92, recebíveis R$ 0,00, vendas 7 dias líquidas de taxas R$ 11.659,61 vs anteriores R$ 16.277,66, queda de 28,4%, não mais que 30%. Quinta fechada, vendas R$ 0,00, saída R$ 70,00 Equipe: Beatriz. Pix da Boutique 30/12 R$ 1.896,00, divisão estimada. Dívida mantida em R$ 16.598,00 até o Gerente: Lucas confirmar. Projeção de sexta para 06/01: Pix cerca de R$ 8.053,77."
+            "en": "Stone 02/01 morning: balance R$ 6.799,47, receivables R$ 0,00. Friday sales net R$ 3.043,55, out R$ 83,00 in four small Pix, each under R$ 500,00, roles not confirmed. No Boutique Pix. Debt stays R$ 16.598,00, estimated. Next 7 days known bills R$ 1.370,85. Balance minus that R$ 5.428,62, above the R$ 3.500,00 floor. Saturday projection for 06/01: Pix about R$ 9.196,12.",
+            "pt": "Stone 02/01 de manhã: saldo R$ 6.799,47, recebíveis R$ 0,00. Vendas líquidas de sexta R$ 3.043,55, saídas R$ 83,00 em quatro Pix pequenos, cada um abaixo de R$ 500,00, papéis não confirmados. Nenhum Pix da Boutique. A dívida segue R$ 16.598,00, estimada. Contas conhecidas dos próximos 7 dias R$ 1.370,85. Saldo menos isso R$ 5.428,62, acima do piso de R$ 3.500,00. Projeção de sábado para 06/01: Pix cerca de R$ 9.196,12."
           }
         }
       ],
@@ -1196,10 +1196,10 @@
           ],
           "thisWeek": {
             "date": "2027-01-06",
-            "debtExtra": 6157.77,
+            "debtExtra": 7300.12,
             "restockAssumed": 1896.0,
-            "totalBoutiquePix": 8053.77,
-            "maxSafeExact": 6157.77,
+            "totalBoutiquePix": 9196.12,
+            "maxSafeExact": 7300.12,
             "projected": true,
             "decision": "Owner: Troy decides on the morning of 06/01"
           },
@@ -1623,66 +1623,66 @@
         {
           "store": "bar",
           "severity": "warn",
-          "date": "2027-01-01",
-          "category": "cash",
+          "date": "2027-01-02",
+          "category": "sales",
           "text": {
-            "en": "Barcarena balance R$ 3.838,92 is only R$ 338,92 above the January floor R$ 3.500,00. Next 7 days known open bills R$ 1.370,84. Balance minus that R$ 2.468,08, below the floor.",
-            "pt": "O saldo da Barcarena R$ 3.838,92 está só R$ 338,92 acima do piso de janeiro de R$ 3.500,00. Contas abertas conhecidas dos próximos 7 dias R$ 1.370,84. Saldo menos isso R$ 2.468,08, abaixo do piso."
+            "en": "Barcarena 7-day sales net of fees, 26/12 to 01/01, R$ 10.739,51 vs 19/12 to 25/12 R$ 17.111,28, down 37,2%. This is more than 30%.",
+            "pt": "Vendas de 7 dias da Barcarena, líquidas de taxas, de 26/12 a 01/01, R$ 10.739,51 vs 19/12 a 25/12 R$ 17.111,28, queda de 37,2%. Isso passa de 30%."
           }
         },
         {
           "store": "bar",
           "severity": "info",
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "category": "cash",
           "text": {
-            "en": "Stone 01/01 morning: balance R$ 3.838,92, receivables R$ 0,00, 7-day sales net of fees R$ 11.659,61 vs prior R$ 16.277,66, down 28,4%, not more than 30%. Thursday closed, sales R$ 0,00, out R$ 70,00 Staff: Beatriz. Boutique Pix 30/12 R$ 1.896,00, split estimated. Debt kept at R$ 16.598,00 until Manager: Lucas confirms. Friday projection for 06/01: Pix about R$ 8.053,77.",
-            "pt": "Stone 01/01 de manhã: saldo R$ 3.838,92, recebíveis R$ 0,00, vendas 7 dias líquidas de taxas R$ 11.659,61 vs anteriores R$ 16.277,66, queda de 28,4%, não mais que 30%. Quinta fechada, vendas R$ 0,00, saída R$ 70,00 Equipe: Beatriz. Pix da Boutique 30/12 R$ 1.896,00, divisão estimada. Dívida mantida em R$ 16.598,00 até o Gerente: Lucas confirmar. Projeção de sexta para 06/01: Pix cerca de R$ 8.053,77."
+            "en": "Stone 02/01 morning: balance R$ 6.799,47, receivables R$ 0,00. Friday sales net R$ 3.043,55, out R$ 83,00 in four small Pix, each under R$ 500,00, roles not confirmed. No Boutique Pix. Debt stays R$ 16.598,00, estimated. Next 7 days known bills R$ 1.370,85. Balance minus that R$ 5.428,62, above the R$ 3.500,00 floor. Saturday projection for 06/01: Pix about R$ 9.196,12.",
+            "pt": "Stone 02/01 de manhã: saldo R$ 6.799,47, recebíveis R$ 0,00. Vendas líquidas de sexta R$ 3.043,55, saídas R$ 83,00 em quatro Pix pequenos, cada um abaixo de R$ 500,00, papéis não confirmados. Nenhum Pix da Boutique. A dívida segue R$ 16.598,00, estimada. Contas conhecidas dos próximos 7 dias R$ 1.370,85. Saldo menos isso R$ 5.428,62, acima do piso de R$ 3.500,00. Projeção de sábado para 06/01: Pix cerca de R$ 9.196,12."
           }
         }
       ],
       "weeklyPaydown": {
         "store": "bar",
         "storeName": "Barcarena (Sede)",
-        "asOf": "2027-01-01",
+        "asOf": "2027-01-02",
         "paymentDate": "2027-01-06",
-        "maxSafeDebtPayment": 6157.77,
-        "recommendedDebtPix": 6157.77,
+        "maxSafeDebtPayment": 7300.12,
+        "recommendedDebtPix": 7300.12,
         "restockPix": 1896.0,
-        "recommendedTotalPix": 8053.77,
+        "recommendedTotalPix": 9196.12,
         "floor": 3500.0,
         "plannedOwnerDraw": 0.0,
         "recommendedNote": {
-          "en": "Friday projection for Wednesday 06/01, not a confirmation. Owner: Troy decides. Recommended total Pix about R$ 8.053,77 = restock R$ 1.896,00 + debt R$ 6.157,77.",
-          "pt": "Projeção de sexta para quarta 06/01, não é confirmação. O Owner: Troy decide. Pix total recomendado cerca de R$ 8.053,77 = reposição R$ 1.896,00 + dívida R$ 6.157,77."
+          "en": "Saturday morning projection for Wednesday 06/01, not a confirmation. Owner: Troy decides. Recommended total Pix about R$ 9.196,12 = restock R$ 1.896,00 + debt R$ 7.300,12.",
+          "pt": "Projeção de sábado de manhã para quarta 06/01, não é confirmação. O Owner: Troy decide. Pix total recomendado cerca de R$ 9.196,12 = reposição R$ 1.896,00 + dívida R$ 7.300,12."
         },
         "bindingConstraint": {
-          "id": "fridayProjection",
-          "en": "Friday projection for Wednesday 06/01, not a Tuesday or Wednesday confirmation. 3.838,92 + expected sales R$ 8.979,84 - flyers 184,99 - Manager: Lucas 1.080,00 - January floor 3.500,00 - restock estimate 1.896,00 = R$ 6.157,77 toward debt. Recommended total Pix about R$ 8.053,77. Biggest constraint: January floor plus Manager: Lucas pay and flyers. The store is only R$ 338,92 above the floor this morning. Monday 04/01 owner draw from Barcarena is R$ 0,00.",
-          "pt": "Projeção de sexta para quarta 06/01, não é confirmação de terça ou quarta. 3.838,92 + vendas esperadas R$ 8.979,84 - panfletos 184,99 - Gerente: Lucas 1.080,00 - piso de janeiro 3.500,00 - reposição estimada 1.896,00 = R$ 6.157,77 para a dívida. Pix total recomendado cerca de R$ 8.053,77. Maior limite: piso de janeiro mais o pagamento do Gerente: Lucas e os panfletos. A loja está só R$ 338,92 acima do piso nesta manhã. A retirada de segunda 04/01 da Barcarena é R$ 0,00."
+          "id": "saturdayProjection",
+          "en": "Saturday morning projection for Wednesday 06/01, not a Tuesday or Wednesday confirmation. 6.799,47 + 7.161,64 expected sales - 184,99 flyers - 1.080,00 Manager: Lucas - 3.500,00 January floor - 1.896,00 restock = R$ 7.300,12 toward debt. Recommended total Pix about R$ 9.196,12. Monday owner draw from Barcarena is R$ 0,00. Internet R$ 105,86 stays in the next 7 days and is not subtracted from this Wednesday debt math.",
+          "pt": "Projeção de sábado de manhã para quarta 06/01, não é confirmação de terça ou quarta. 6.799,47 + 7.161,64 de vendas esperadas - 184,99 de panfletos - 1.080,00 do Gerente: Lucas - 3.500,00 do piso de janeiro - 1.896,00 de reposição = R$ 7.300,12 para a dívida. Pix total recomendado cerca de R$ 9.196,12. A retirada de segunda da Barcarena é R$ 0,00. A internet de R$ 105,86 fica nos próximos 7 dias e não é subtraída desta conta da dívida de quarta."
         },
         "restockStatus": {
-          "en": "Restock estimate R$ 1.896,00 from the 30/12 Pix. Friday projection.",
-          "pt": "Reposição estimada R$ 1.896,00 pelo Pix de 30/12. Projeção de sexta."
+          "en": "Restock estimate R$ 1.896,00. Saturday projection.",
+          "pt": "Reposição estimada R$ 1.896,00. Projeção de sábado."
         },
         "breakdown": [
           {
             "id": "balance",
             "kind": "start",
             "label": {
-              "en": "Stone balance Friday 01/01 morning",
-              "pt": "Saldo Stone sexta 01/01 de manhã"
+              "en": "Stone balance Saturday 02/01 morning",
+              "pt": "Saldo Stone sábado 02/01 de manhã"
             },
-            "amount": 3838.92
+            "amount": 6799.47
           },
           {
             "id": "salesIn",
             "kind": "in",
             "label": {
-              "en": "Expected sales, 5 nights x R$ 1.795,97",
-              "pt": "Vendas esperadas, 5 noites x R$ 1.795,97"
+              "en": "Expected sales, 4 nights x R$ 1.790,41",
+              "pt": "Vendas esperadas, 4 noites x R$ 1.790,41"
             },
-            "amount": 8979.84
+            "amount": 7161.64
           },
           {
             "id": "flyers",
@@ -1721,13 +1721,22 @@
             "amount": -1896.0
           },
           {
+            "id": "ownerDraw",
+            "kind": "out",
+            "label": {
+              "en": "Monday owner draw from Barcarena",
+              "pt": "Retirada de segunda da Barcarena"
+            },
+            "amount": 0.0
+          },
+          {
             "id": "result",
             "kind": "result",
             "label": {
-              "en": "Friday projection toward debt Wednesday 06/01",
-              "pt": "Projeção de sexta para a dívida quarta 06/01"
+              "en": "Saturday projection toward debt Wednesday 06/01",
+              "pt": "Projeção de sábado para a dívida quarta 06/01"
             },
-            "amount": 6157.77
+            "amount": 7300.12
           }
         ],
         "rule": {
@@ -3123,8 +3132,8 @@
       ],
       "dueNext7Days": {
         "window": {
-          "from_": "2027-01-01",
-          "to": "2027-01-07"
+          "from_": "2027-01-02",
+          "to": "2027-01-08"
         },
         "items": [
           {
@@ -3156,8 +3165,8 @@
     },
     {
       "id": "vila",
-      "asOf": "2027-01-01",
-      "bankBalance": 6091.15,
+      "asOf": "2027-01-02",
+      "bankBalance": 8821.36,
       "reserva": null,
       "debt": {
         "supplier": "Boutique dos Frios",
@@ -3265,7 +3274,7 @@
           1015.0
         ],
         "osShownNow": 0.0,
-        "updatedOn": "2027-01-01",
+        "updatedOn": "2027-01-02",
         "estimateBasis": {
           "en": "Manager: Lucas, 23/12 15:58 BRT: Boutique debt R$ 1.015,00 after Pix R$ 2.647,00 (order R$ 647,00 + debt R$ 2.000,00). 3015.00 - 2000.00 = 1015.00.",
           "pt": "Gerente: Lucas, 23/12 15h58 BRT: dívida da Boutique R$ 1.015,00 depois do Pix R$ 2.647,00 (pedido R$ 647,00 + dívida R$ 2.000,00). 3015.00 - 2000.00 = 1015.00."
@@ -3841,19 +3850,19 @@
       ],
       "alerts": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "severity": "warn",
           "text": {
-            "en": "Phone: Claro R$ 75,48 still overdue, not seen. Flyers R$ 184,99 still not seen.",
-            "pt": "Telefone: Claro R$ 75,48 continua atrasado, não visto. Panfletos R$ 184,99 ainda não vistos."
+            "en": "Phone: Claro R$ 75,48 remains overdue.",
+            "pt": "Telefone: Claro R$ 75,48 continua atrasado."
           }
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "severity": "info",
           "text": {
-            "en": "Stone 01/01 morning: balance R$ 6.091,15, receivables R$ 0,00, 7-day sales net of fees R$ 9.457,84 vs prior R$ 8.518,04, up 11,0%. Thursday closed, sales R$ 0,00, out R$ 305,00. Boutique Pix 30/12 R$ 1.716,00, split estimated. Debt estimated R$ 0,00 until Manager: Lucas confirms. Monday 04/01 owner draw R$ 1.800,00 is planned and not paid yet. Reserva last known R$ 2.043,97 on 07/12/2026.",
-            "pt": "Stone 01/01 de manhã: saldo R$ 6.091,15, recebíveis R$ 0,00, vendas 7 dias líquidas de taxas R$ 9.457,84 vs anteriores R$ 8.518,04, alta de 11,0%. Quinta fechada, vendas R$ 0,00, saídas R$ 305,00. Pix da Boutique 30/12 R$ 1.716,00, divisão estimada. Dívida estimada R$ 0,00 até o Gerente: Lucas confirmar. A retirada de segunda 04/01 de R$ 1.800,00 está planejada e ainda não paga. Reserva último valor conhecido R$ 2.043,97 em 07/12/2026."
+            "en": "Stone 02/01 morning: balance R$ 8.821,36, receivables R$ 0,00, 7-day sales net of fees R$ 10.014,32 vs prior R$ 9.694,84, up 3,3%. Friday sales R$ 2.730,21, out R$ 0,00. No Boutique Pix. Debt stays estimated R$ 0,00. Monday 04/01 owner draw R$ 1.800,00 is still planned and not paid. Next 7 days known bills R$ 1.226,47. Balance minus that R$ 7.594,89. After the Monday draw, about R$ 5.794,89, still above the R$ 1.500,00 floor. Reserva last known R$ 2.043,97 on 07/12/2026.",
+            "pt": "Stone 02/01 de manhã: saldo R$ 8.821,36, recebíveis R$ 0,00, vendas 7 dias líquidas de taxas R$ 10.014,32 vs anteriores R$ 9.694,84, alta de 3,3%. Vendas de sexta R$ 2.730,21, saídas R$ 0,00. Nenhum Pix da Boutique. A dívida segue estimada em R$ 0,00. A retirada de segunda 04/01 de R$ 1.800,00 continua planejada e não foi paga. Contas conhecidas dos próximos 7 dias R$ 1.226,47. Saldo menos isso R$ 7.594,89. Depois da retirada de segunda, cerca de R$ 5.794,89, ainda acima do piso de R$ 1.500,00. Reserva último valor conhecido R$ 2.043,97 em 07/12/2026."
           }
         }
       ],
@@ -3945,21 +3954,21 @@
         {
           "store": "vila",
           "severity": "warn",
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "category": "cash",
           "text": {
-            "en": "Phone: Claro R$ 75,48 still overdue, not seen. Flyers R$ 184,99 still not seen.",
-            "pt": "Telefone: Claro R$ 75,48 continua atrasado, não visto. Panfletos R$ 184,99 ainda não vistos."
+            "en": "Phone: Claro R$ 75,48 remains overdue.",
+            "pt": "Telefone: Claro R$ 75,48 continua atrasado."
           }
         },
         {
           "store": "vila",
           "severity": "info",
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "category": "cash",
           "text": {
-            "en": "Stone 01/01 morning: balance R$ 6.091,15, receivables R$ 0,00, 7-day sales net of fees R$ 9.457,84 vs prior R$ 8.518,04, up 11,0%. Thursday closed, sales R$ 0,00, out R$ 305,00. Boutique Pix 30/12 R$ 1.716,00, split estimated. Debt estimated R$ 0,00 until Manager: Lucas confirms. Monday 04/01 owner draw R$ 1.800,00 is planned and not paid yet. Reserva last known R$ 2.043,97 on 07/12/2026.",
-            "pt": "Stone 01/01 de manhã: saldo R$ 6.091,15, recebíveis R$ 0,00, vendas 7 dias líquidas de taxas R$ 9.457,84 vs anteriores R$ 8.518,04, alta de 11,0%. Quinta fechada, vendas R$ 0,00, saídas R$ 305,00. Pix da Boutique 30/12 R$ 1.716,00, divisão estimada. Dívida estimada R$ 0,00 até o Gerente: Lucas confirmar. A retirada de segunda 04/01 de R$ 1.800,00 está planejada e ainda não paga. Reserva último valor conhecido R$ 2.043,97 em 07/12/2026."
+            "en": "Stone 02/01 morning: balance R$ 8.821,36, receivables R$ 0,00, 7-day sales net of fees R$ 10.014,32 vs prior R$ 9.694,84, up 3,3%. Friday sales R$ 2.730,21, out R$ 0,00. No Boutique Pix. Debt stays estimated R$ 0,00. Monday 04/01 owner draw R$ 1.800,00 is still planned and not paid. Next 7 days known bills R$ 1.226,47. Balance minus that R$ 7.594,89. After the Monday draw, about R$ 5.794,89, still above the R$ 1.500,00 floor. Reserva last known R$ 2.043,97 on 07/12/2026.",
+            "pt": "Stone 02/01 de manhã: saldo R$ 8.821,36, recebíveis R$ 0,00, vendas 7 dias líquidas de taxas R$ 10.014,32 vs anteriores R$ 9.694,84, alta de 3,3%. Vendas de sexta R$ 2.730,21, saídas R$ 0,00. Nenhum Pix da Boutique. A dívida segue estimada em R$ 0,00. A retirada de segunda 04/01 de R$ 1.800,00 continua planejada e não foi paga. Contas conhecidas dos próximos 7 dias R$ 1.226,47. Saldo menos isso R$ 7.594,89. Depois da retirada de segunda, cerca de R$ 5.794,89, ainda acima do piso de R$ 1.500,00. Reserva último valor conhecido R$ 2.043,97 em 07/12/2026."
           }
         }
       ],
@@ -3967,7 +3976,7 @@
       "weeklyPaydown": {
         "store": "vila",
         "storeName": "Vila",
-        "asOf": "2027-01-01",
+        "asOf": "2027-01-02",
         "paymentDate": "2027-01-06",
         "maxSafeDebtPayment": 0.0,
         "recommendedDebtPix": 0.0,
@@ -3976,36 +3985,36 @@
         "floor": 1500.0,
         "plannedOwnerDraw": 1800.0,
         "recommendedNote": {
-          "en": "Friday projection for Wednesday 06/01. Remaining debt estimated R$ 0,00. Recommended Pix is the restock estimate R$ 701,00 only. Owner: Troy decides.",
-          "pt": "Projeção de sexta para quarta 06/01. Dívida restante estimada R$ 0,00. O Pix recomendado é só a reposição estimada R$ 701,00. O Owner: Troy decide."
+          "en": "Saturday morning projection for Wednesday 06/01. Remaining debt estimated R$ 0,00. Recommended Pix is restock R$ 701,00 only. Owner: Troy decides.",
+          "pt": "Projeção de sábado de manhã para quarta 06/01. Dívida restante estimada R$ 0,00. O Pix recomendado é só a reposição R$ 701,00. O Owner: Troy decide."
         },
         "bindingConstraint": {
-          "id": "fridayProjection",
-          "en": "Friday projection for Wednesday 06/01. Remaining debt estimated R$ 0,00, so recommended debt payment R$ 0,00 and recommended Pix is the restock estimate R$ 701,00 only. Holdbacks: Monday draw R$ 1.800,00, rent part 1 R$ 750,00, Claro R$ 75,48, flyers R$ 184,99, possible gas R$ 216,00, floor R$ 1.500,00.",
-          "pt": "Projeção de sexta para quarta 06/01. Dívida restante estimada R$ 0,00, então o pagamento recomendado da dívida é R$ 0,00 e o Pix recomendado é só a reposição estimada R$ 701,00. Reservas: retirada de segunda R$ 1.800,00, aluguel parte 1 R$ 750,00, Claro R$ 75,48, panfletos R$ 184,99, gás possível R$ 216,00, piso R$ 1.500,00."
+          "id": "saturdayProjection",
+          "en": "Saturday morning projection for Wednesday 06/01. Capacity R$ 8.661,97, but remaining debt is estimated R$ 0,00, so recommended debt payment R$ 0,00 and recommended Pix is restock R$ 701,00 only. Monday 04/01 owner draw R$ 1.800,00 is still planned from Vila and not paid.",
+          "pt": "Projeção de sábado de manhã para quarta 06/01. Capacidade R$ 8.661,97, mas a dívida restante está estimada em R$ 0,00, então o pagamento recomendado da dívida é R$ 0,00 e o Pix recomendado é só a reposição R$ 701,00. A retirada de segunda 04/01 de R$ 1.800,00 continua planejada da Vila e não foi paga."
         },
         "restockStatus": {
-          "en": "Restock estimate R$ 701,00, estimated until Manager: Lucas confirms the 30/12 split.",
-          "pt": "Reposição estimada R$ 701,00, estimada até o Gerente: Lucas confirmar a divisão de 30/12."
+          "en": "Restock estimate R$ 701,00, still estimated until Manager: Lucas confirms the 30/12 split.",
+          "pt": "Reposição estimada R$ 701,00, ainda estimada até o Gerente: Lucas confirmar a divisão de 30/12."
         },
         "breakdown": [
           {
             "id": "balance",
             "kind": "start",
             "label": {
-              "en": "Stone balance Friday 01/01 morning",
-              "pt": "Saldo Stone sexta 01/01 de manhã"
+              "en": "Stone balance Saturday 02/01 morning",
+              "pt": "Saldo Stone sábado 02/01 de manhã"
             },
-            "amount": 6091.15
+            "amount": 8821.36
           },
           {
             "id": "salesIn",
             "kind": "in",
             "label": {
-              "en": "Expected sales, 5 x R$ 1.155,59",
-              "pt": "Vendas esperadas, 5 x R$ 1.155,59"
+              "en": "Expected sales, 4 x R$ 1.267,02",
+              "pt": "Vendas esperadas, 4 x R$ 1.267,02"
             },
-            "amount": 5777.96
+            "amount": 5068.08
           },
           {
             "id": "ownerDraw",
@@ -4029,8 +4038,8 @@
             "id": "claro",
             "kind": "out",
             "label": {
-              "en": "Phone: Claro, overdue, not seen",
-              "pt": "Telefone: Claro, atrasado, não visto"
+              "en": "Phone: Claro, overdue",
+              "pt": "Telefone: Claro, atrasado"
             },
             "amount": -75.48
           },
@@ -4047,8 +4056,8 @@
             "id": "gas",
             "kind": "out",
             "label": {
-              "en": "Gas, possible around 05/01, not confirmed",
-              "pt": "Gás, possível por volta de 05/01, não confirmado"
+              "en": "Gas, possible, not confirmed",
+              "pt": "Gás, possível, não confirmado"
             },
             "amount": -216.0
           },
@@ -4060,6 +4069,15 @@
               "pt": "Piso de janeiro"
             },
             "amount": -1500.0
+          },
+          {
+            "id": "capacity",
+            "kind": "subtotal",
+            "label": {
+              "en": "Capacity before debt",
+              "pt": "Capacidade antes da dívida"
+            },
+            "amount": 8661.97
           },
           {
             "id": "restock",
@@ -4915,8 +4933,8 @@
       },
       "dueNext7Days": {
         "window": {
-          "from_": "2027-01-01",
-          "to": "2027-01-07"
+          "from_": "2027-01-02",
+          "to": "2027-01-08"
         },
         "items": [
           {
@@ -4946,8 +4964,8 @@
           {
             "id": "vila-gas",
             "label": {
-              "en": "Gas, possible around 05/01, not confirmed",
-              "pt": "Gás, possível por volta de 05/01, não confirmado"
+              "en": "Gas, possible, not confirmed",
+              "pt": "Gás, possível, não confirmado"
             },
             "amount": 216.0
           },
@@ -4995,12 +5013,12 @@
       "pt": "Reserva da Vila: último valor conhecido R$ 2.043,97, não aparece neste login. O saque precisa do PIN da transação (Owner: Paula)."
     },
     {
-      "en": "Barcarena 01/01 morning: Stone R$ 3.838,92, only R$ 338,92 above the January floor. Debt kept at R$ 16.598,00, estimated. Friday projection for 06/01: Pix about R$ 8.053,77. Monday draw from Barcarena is R$ 0,00.",
-      "pt": "Barcarena 01/01 de manhã: Stone R$ 3.838,92, só R$ 338,92 acima do piso de janeiro. Dívida mantida em R$ 16.598,00, estimada. Projeção de sexta para 06/01: Pix cerca de R$ 8.053,77. A retirada de segunda da Barcarena é R$ 0,00."
+      "en": "Barcarena 02/01 morning: Stone R$ 6.799,47. 7-day sales down 37,2%. Debt kept at R$ 16.598,00, estimated. Saturday projection for 06/01: Pix about R$ 9.196,12. Monday draw from Barcarena is R$ 0,00.",
+      "pt": "Barcarena 02/01 de manhã: Stone R$ 6.799,47. Vendas de 7 dias em queda de 37,2%. Dívida mantida em R$ 16.598,00, estimada. Projeção de sábado para 06/01: Pix cerca de R$ 9.196,12. A retirada de segunda da Barcarena é R$ 0,00."
     },
     {
-      "en": "Vila 01/01 morning: Stone R$ 6.091,15. Debt estimated R$ 0,00 until Manager: Lucas confirms. Friday projection for 06/01: recommended Pix R$ 701,00 restock only. Monday draw R$ 1.800,00 is planned and not paid yet.",
-      "pt": "Vila 01/01 de manhã: Stone R$ 6.091,15. Dívida estimada R$ 0,00 até o Gerente: Lucas confirmar. Projeção de sexta para 06/01: Pix recomendado só a reposição R$ 701,00. A retirada de segunda de R$ 1.800,00 está planejada e ainda não paga."
+      "en": "Vila 02/01 morning: Stone R$ 8.821,36. Debt estimated R$ 0,00. Saturday projection for 06/01: recommended Pix R$ 701,00 restock only. Monday draw R$ 1.800,00 is still planned and not paid.",
+      "pt": "Vila 02/01 de manhã: Stone R$ 8.821,36. Dívida estimada R$ 0,00. Projeção de sábado para 06/01: Pix recomendado só a reposição R$ 701,00. A retirada de segunda de R$ 1.800,00 continua planejada e não foi paga."
     }
   ],
   "boutique": {

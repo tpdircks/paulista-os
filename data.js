@@ -1,6 +1,6 @@
 /* Paulista OS seed data. Sources noted per block. All amounts in BRL. No passwords are stored here, ever. */
 window.PDATA = {
-  asOf: "2027-01-01",
+  asOf: "2027-01-02",
   rules: [
     "money", "manager", "draw", "vila", "debt"
   ],
@@ -9740,37 +9740,46 @@ window.PDATA = {
     vila: { open: 595.04, inflow: 22658.40, outflow: 22453.37, close: 800.07, sales: 21082.54, pixMaq: 10876.63, card: 10205.91,
            suppliers: 7503.52, drinks: 1143, utilities: 825.46, rent: 1500, gm: 700, people: 5415.54, personal: 3587, fees: 106.78, low: "R$ 9,30 (02/09)" } },
   cashToday: {
-    "date": "2027-01-01",
-    "source": "Stone extrato, Friday 01/01/2027 morning. Both stores closed Thursday 31/12. Vila Reserva last known R$ 2.043,97 on 07/12/2026.",
-    "bar": 3838.92,
-    "vila": 6091.15,
+    "date": "2027-01-02",
+    "source": "Stone home, Saturday 02/01/2027 morning. Vila Reserva last known R$ 2.043,97 on 07/12/2026.",
+    "bar": 6799.47,
+    "vila": 8821.36,
     "moves": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "store": "bar",
       "type": "out",
-      "category": "people",
-      "label": "Equipe: Beatriz / Staff: Beatriz (15:31)",
-      "amount": 70.0,
-      "source": "Stone extrato 01/01/2027"
+      "category": "other",
+      "label": "Beneficiário (papel não confirmado): Deyvid / Payee (role not confirmed): Deyvid (20:58)",
+      "amount": 28.0,
+      "source": "Stone extrato 02/01/2027"
     },
     {
-      "date": "2026-12-31",
-      "store": "vila",
+      "date": "2027-01-01",
+      "store": "bar",
       "type": "out",
-      "category": "people",
-      "label": "Equipe: Ruan / Staff: Ruan (12:40)",
-      "amount": 210.0,
-      "source": "Stone extrato 01/01/2027"
+      "category": "other",
+      "label": "Beneficiário (papel não confirmado): Tais / Payee (role not confirmed): Tais (21:00)",
+      "amount": 2.0,
+      "source": "Stone extrato 02/01/2027"
     },
     {
-      "date": "2026-12-31",
-      "store": "vila",
+      "date": "2027-01-01",
+      "store": "bar",
       "type": "out",
-      "category": "people",
-      "label": "Entregador: Julio / Delivery driver: Julio (21:42)",
-      "amount": 95.0,
-      "source": "Stone extrato 01/01/2027"
+      "category": "other",
+      "label": "Beneficiário (papel não confirmado): Raylton / Payee (role not confirmed): Raylton (21:04)",
+      "amount": 3.0,
+      "source": "Stone extrato 02/01/2027"
+    },
+    {
+      "date": "2027-01-01",
+      "store": "bar",
+      "type": "out",
+      "category": "other",
+      "label": "Beneficiário (papel não confirmado): Dannyel / Payee (role not confirmed): Dannyel (22:52)",
+      "amount": 50.0,
+      "source": "Stone extrato 02/01/2027"
     }
     ]
   },
@@ -10183,7 +10192,7 @@ window.PDATA = {
     ]
   }
 },
-  debt: { asOf: "2027-01-01", source: "Live Stone screenshots 23/12/2026 (14:46 BRT) + verified Stone PDF receipts through 15:52 BRT. Boutique debt confirmed by Manager: Lucas at 15:58 BRT: Barcarena R$ 16.598,00 and Vila R$ 1.015,00.", bar: 16598, vila: 0, loans: 0,
+  debt: { asOf: "2027-01-02", source: "Live Stone screenshots 23/12/2026 (14:46 BRT) + verified Stone PDF receipts through 15:52 BRT. Boutique debt confirmed by Manager: Lucas at 15:58 BRT: Barcarena R$ 16.598,00 and Vila R$ 1.015,00.", bar: 16598, vila: 0, loans: 0,
     weekly: 0, start: "2026-12-23",
     drinks: { name: "Beverage supplier: Jonas", amount: null, store: "separate", vila: null, bar: null, range: "Unverified 03/11 figure. Not part of the current Boutique debt.", terms: "Do not use the old R$ 1.752 balance." },
     onlyTheseTwo: false, paidOff: ["Mateus Supermercados", "Atacadão"], paidOffNote: "The 03/11 note is stale. Current Boutique debt is per store: Barcarena R$ 16.598,00 and Vila R$ 1.015,00." },

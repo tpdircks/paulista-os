@@ -1,56 +1,104 @@
 {
-  "source": "Stone extrato, Friday 01/01/2027 morning. Both stores closed Thursday 31/12.",
+  "source": "Stone home, Saturday 02/01/2027 morning. Read only.",
   "stores": [
     {
       "id": "bar",
-      "date": "2027-01-01",
-      "asOf": "2027-01-01",
-      "bankBalance": 3838.92,
+      "date": "2027-01-02",
+      "asOf": "2027-01-02",
+      "bankBalance": 6799.47,
       "reserva": null,
-      "sales7d": 11659.61,
+      "sales7d": 10739.51,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-31",
-      "yesterdayIn": 0.0,
+      "yesterdayDate": "2027-01-01",
+      "yesterdayIn": 3043.55,
       "yesterdayInSales": true,
-      "yesterdaySalesIn": 0.0,
+      "yesterdaySalesIn": 3043.55,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 70.0,
-      "yesterdayNet": -70.0,
+      "yesterdayOut": 83.0,
+      "yesterdayNet": 2960.55,
       "yesterdayOutflows": [
         {
           "label": {
-            "en": "Staff: Beatriz (advance for Friday 01/01)",
-            "pt": "Equipe: Beatriz (adiantamento para sexta 01/01)"
+            "en": "Payee (role not confirmed): Deyvid",
+            "pt": "Beneficiário (papel não confirmado): Deyvid"
           },
-          "amount": 70.0
+          "amount": 28.0
+        },
+        {
+          "label": {
+            "en": "Payee (role not confirmed): Tais",
+            "pt": "Beneficiário (papel não confirmado): Tais"
+          },
+          "amount": 2.0
+        },
+        {
+          "label": {
+            "en": "Payee (role not confirmed): Raylton",
+            "pt": "Beneficiário (papel não confirmado): Raylton"
+          },
+          "amount": 3.0
+        },
+        {
+          "label": {
+            "en": "Payee (role not confirmed): Dannyel",
+            "pt": "Beneficiário (papel não confirmado): Dannyel"
+          },
+          "amount": 50.0
         }
       ],
       "yesterdayNonSalesInflows": [],
       "sinceLastPull": {
-        "since": "2026-12-31",
-        "until": "2027-01-01",
-        "openingBalance": 3908.92,
-        "closingBalance": 3838.92,
-        "moneyIn": 0.0,
-        "salesIn": 0.0,
+        "since": "2027-01-01",
+        "until": "2027-01-02",
+        "openingBalance": 3838.92,
+        "closingBalance": 6799.47,
+        "moneyIn": 3043.55,
+        "salesIn": 3043.55,
         "nonSalesIn": 0.0,
-        "moneyOut": 70.0,
-        "outflowCount": 1,
+        "moneyOut": 83.0,
+        "outflowCount": 4,
         "outflows": [
           {
-            "date": "2026-12-31",
-            "time": "15:31",
+            "date": "2027-01-01",
+            "time": "20:58",
             "label": {
-              "en": "Staff: Beatriz (advance for Friday 01/01)",
-              "pt": "Equipe: Beatriz (adiantamento para sexta 01/01)"
+              "en": "Payee (role not confirmed): Deyvid",
+              "pt": "Beneficiário (papel não confirmado): Deyvid"
             },
-            "amount": 70.0
+            "amount": 28.0
+          },
+          {
+            "date": "2027-01-01",
+            "time": "21:00",
+            "label": {
+              "en": "Payee (role not confirmed): Tais",
+              "pt": "Beneficiário (papel não confirmado): Tais"
+            },
+            "amount": 2.0
+          },
+          {
+            "date": "2027-01-01",
+            "time": "21:04",
+            "label": {
+              "en": "Payee (role not confirmed): Raylton",
+              "pt": "Beneficiário (papel não confirmado): Raylton"
+            },
+            "amount": 3.0
+          },
+          {
+            "date": "2027-01-01",
+            "time": "22:52",
+            "label": {
+              "en": "Payee (role not confirmed): Dannyel",
+              "pt": "Beneficiário (papel não confirmado): Dannyel"
+            },
+            "amount": 50.0
           }
         ],
-        "net": -70.0,
+        "net": 2960.55,
         "note": {
-          "en": "Since the 31/12 morning balance R$ 3.908,92. Thursday sales R$ 0,00 because the store was closed. The R$ 60,82 card receivable at 31/12 08:15 belongs to Wednesday night and was already in the 31/12 morning balance. No second payment for the Friday shift is in the extrato.",
-          "pt": "Desde o saldo da manhã de 31/12, R$ 3.908,92. Vendas de quinta R$ 0,00 porque a loja estava fechada. O recebível de cartão de R$ 60,82 às 08h15 de 31/12 é da noite de quarta e já estava no saldo da manhã de 31/12. Não há segundo pagamento desse turno no extrato."
+          "en": "Friday 01/01. Sales net R$ 3.043,55 includes overnight card settlements at 02/01 03:03 BRT, R$ 178,51 and R$ 57,87, which belong to Friday night. Out R$ 83,00. 3.838,92 + 2.960,55 = 6.799,47. No second payment to Staff: Beatriz after the R$ 70,00 advance.",
+          "pt": "Sexta 01/01. Vendas líquidas R$ 3.043,55 incluem liquidações de cartão na madrugada de 02/01 03h03 BRT, R$ 178,51 e R$ 57,87, que são da noite de sexta. Saídas R$ 83,00. 3.838,92 + 2.960,55 = 6.799,47. Não há segundo pagamento à Equipe: Beatriz depois do adiantamento de R$ 70,00."
         }
       },
       "thisWednesday": {
@@ -72,28 +120,28 @@
       "nextWednesday": {
         "date": "2027-01-06",
         "projected": true,
-        "projectionKind": "friday",
+        "projectionKind": "saturday",
         "decision": "Owner: Troy decides on the morning of 06/01",
-        "maxSafeDebtPayment": 6157.77,
-        "recommendedDebtPix": 6157.77,
+        "maxSafeDebtPayment": 7300.12,
+        "recommendedDebtPix": 7300.12,
         "restockPix": 1896.0,
-        "recommendedTotalPix": 8053.77,
+        "recommendedTotalPix": 9196.12,
         "floor": 3500.0,
         "plannedOwnerDraw": 0.0,
         "bindingConstraint": {
-          "en": "Friday projection for Wednesday 06/01, not a Tuesday or Wednesday confirmation. 3.838,92 + expected sales R$ 8.979,84 - flyers 184,99 - Manager: Lucas 1.080,00 - January floor 3.500,00 - restock estimate 1.896,00 = R$ 6.157,77 toward debt. Recommended total Pix about R$ 8.053,77. Biggest constraint: January floor plus Manager: Lucas pay and flyers. The store is only R$ 338,92 above the floor this morning. Monday 04/01 owner draw from Barcarena is R$ 0,00.",
-          "pt": "Projeção de sexta para quarta 06/01, não é confirmação de terça ou quarta. 3.838,92 + vendas esperadas R$ 8.979,84 - panfletos 184,99 - Gerente: Lucas 1.080,00 - piso de janeiro 3.500,00 - reposição estimada 1.896,00 = R$ 6.157,77 para a dívida. Pix total recomendado cerca de R$ 8.053,77. Maior limite: piso de janeiro mais o pagamento do Gerente: Lucas e os panfletos. A loja está só R$ 338,92 acima do piso nesta manhã. A retirada de segunda 04/01 da Barcarena é R$ 0,00."
+          "en": "Saturday morning projection for Wednesday 06/01, not a Tuesday or Wednesday confirmation. 6.799,47 + 7.161,64 expected sales - 184,99 flyers - 1.080,00 Manager: Lucas - 3.500,00 January floor - 1.896,00 restock = R$ 7.300,12 toward debt. Recommended total Pix about R$ 9.196,12. Monday owner draw from Barcarena is R$ 0,00. Internet R$ 105,86 stays in the next 7 days and is not subtracted from this Wednesday debt math.",
+          "pt": "Projeção de sábado de manhã para quarta 06/01, não é confirmação de terça ou quarta. 6.799,47 + 7.161,64 de vendas esperadas - 184,99 de panfletos - 1.080,00 do Gerente: Lucas - 3.500,00 do piso de janeiro - 1.896,00 de reposição = R$ 7.300,12 para a dívida. Pix total recomendado cerca de R$ 9.196,12. A retirada de segunda da Barcarena é R$ 0,00. A internet de R$ 105,86 fica nos próximos 7 dias e não é subtraída desta conta da dívida de quarta."
         },
         "restockStatus": {
-          "en": "Restock estimate R$ 1.896,00 from the 30/12 Pix. Friday projection.",
-          "pt": "Reposição estimada R$ 1.896,00 pelo Pix de 30/12. Projeção de sexta."
+          "en": "Restock estimate R$ 1.896,00. Saturday projection.",
+          "pt": "Reposição estimada R$ 1.896,00. Projeção de sábado."
         }
       },
       "debtRemaining": 16598.0,
-      "sales7dPrevPull": 12744.49,
-      "moneyIn7d": 11659.61,
-      "moneyInPrior7d": 16277.66,
-      "moneyIn7dChange": -0.284,
+      "sales7dPrevPull": 11659.61,
+      "moneyIn7d": 10739.51,
+      "moneyInPrior7d": 17111.28,
+      "moneyIn7dChange": -0.372,
       "sales7dNote": {
         "en": "Home screen 7-day sales captured 23/12: R$ 14.493,49.",
         "pt": "Vendas de 7 dias da tela inicial capturadas em 23/12: R$ 14.493,49."
@@ -146,74 +194,40 @@
         "en": "Barcarena returned exact bill reimbursements to Vila on 23/12: R$ 3.920,32 at 14:45 BRT (Mon/Tue goods), R$ 130,00 at 15:32 BRT (Tue freight R$ 60,00 + mixer R$ 70,00), R$ 35,13 at 15:45 BRT (receipt line-item adjustment). Total R$ 4.085,45 (R$ 0,00 diff vs verified Mon/Tue receipts).",
         "pt": "A Barcarena devolveu à Vila as contas exatas em 23/12: R$ 3.920,32 às 14h45 BRT (mercadorias de segunda e terça), R$ 130,00 às 15h32 BRT (frete de terça R$ 60,00 + masseira R$ 70,00), R$ 35,13 às 15h45 BRT (ajuste de item do recibo). Total R$ 4.085,45 (diferença R$ 0,00 vs recibos conferidos de segunda e terça)."
       },
-      "screenSales7dReference": 9093.64
+      "screenSales7dReference": 8520.18
     },
     {
       "id": "vila",
-      "date": "2027-01-01",
-      "asOf": "2027-01-01",
-      "bankBalance": 6091.15,
+      "date": "2027-01-02",
+      "asOf": "2027-01-02",
+      "bankBalance": 8821.36,
       "reserva": null,
-      "sales7d": 9457.84,
+      "sales7d": 10014.32,
       "receivables18m": 0.0,
-      "yesterdayDate": "2026-12-31",
-      "yesterdayIn": 0.0,
+      "yesterdayDate": "2027-01-01",
+      "yesterdayIn": 2730.21,
       "yesterdayInSales": true,
-      "yesterdaySalesIn": 0.0,
+      "yesterdaySalesIn": 2730.21,
       "yesterdayNonSalesIn": 0.0,
-      "yesterdayOut": 305.0,
-      "yesterdayNet": -305.0,
-      "yesterdayOutflows": [
-        {
-          "label": {
-            "en": "Staff: Ruan",
-            "pt": "Equipe: Ruan"
-          },
-          "amount": 210.0
-        },
-        {
-          "label": {
-            "en": "Delivery driver: Julio",
-            "pt": "Entregador: Julio"
-          },
-          "amount": 95.0
-        }
-      ],
+      "yesterdayOut": 0.0,
+      "yesterdayNet": 2730.21,
+      "yesterdayOutflows": [],
       "yesterdayNonSalesInflows": [],
       "sinceLastPull": {
-        "since": "2026-12-31",
-        "until": "2027-01-01",
-        "openingBalance": 6396.15,
-        "closingBalance": 6091.15,
-        "moneyIn": 0.0,
-        "salesIn": 0.0,
+        "since": "2027-01-01",
+        "until": "2027-01-02",
+        "openingBalance": 6091.15,
+        "closingBalance": 8821.36,
+        "moneyIn": 2730.21,
+        "salesIn": 2730.21,
         "nonSalesIn": 0.0,
-        "moneyOut": 305.0,
-        "outflowCount": 2,
-        "outflows": [
-          {
-            "date": "2026-12-31",
-            "time": "12:40",
-            "label": {
-              "en": "Staff: Ruan",
-              "pt": "Equipe: Ruan"
-            },
-            "amount": 210.0
-          },
-          {
-            "date": "2026-12-31",
-            "time": "21:42",
-            "label": {
-              "en": "Delivery driver: Julio",
-              "pt": "Entregador: Julio"
-            },
-            "amount": 95.0
-          }
-        ],
-        "net": -305.0,
+        "moneyOut": 0.0,
+        "outflowCount": 0,
+        "outflows": [],
+        "net": 2730.21,
         "note": {
-          "en": "Since the 31/12 morning balance R$ 6.396,15. Thursday sales R$ 0,00 because the store was closed. Out R$ 305,00.",
-          "pt": "Desde o saldo da manhã de 31/12, R$ 6.396,15. Vendas de quinta R$ 0,00 porque a loja estava fechada. Saídas R$ 305,00."
+          "en": "Friday 01/01. Sales in R$ 2.730,21 includes overnight settlement at 02/01 03:05 BRT of R$ 47,67. Out R$ 0,00. 6.091,15 + 2.730,21 = 8.821,36.",
+          "pt": "Sexta 01/01. Entradas de vendas R$ 2.730,21 incluem liquidação na madrugada de 02/01 03h05 BRT de R$ 47,67. Saídas R$ 0,00. 6.091,15 + 2.730,21 = 8.821,36."
         }
       },
       "thisWednesday": {
@@ -235,7 +249,7 @@
       "nextWednesday": {
         "date": "2027-01-06",
         "projected": true,
-        "projectionKind": "friday",
+        "projectionKind": "saturday",
         "decision": "Owner: Troy decides on the morning of 06/01",
         "maxSafeDebtPayment": 0.0,
         "recommendedDebtPix": 0.0,
@@ -244,19 +258,19 @@
         "floor": 1500.0,
         "plannedOwnerDraw": 1800.0,
         "bindingConstraint": {
-          "en": "Friday projection for Wednesday 06/01. Remaining debt estimated R$ 0,00, so recommended debt payment R$ 0,00 and recommended Pix is the restock estimate R$ 701,00 only. Holdbacks: Monday draw R$ 1.800,00, rent part 1 R$ 750,00, Claro R$ 75,48, flyers R$ 184,99, possible gas R$ 216,00, floor R$ 1.500,00.",
-          "pt": "Projeção de sexta para quarta 06/01. Dívida restante estimada R$ 0,00, então o pagamento recomendado da dívida é R$ 0,00 e o Pix recomendado é só a reposição estimada R$ 701,00. Reservas: retirada de segunda R$ 1.800,00, aluguel parte 1 R$ 750,00, Claro R$ 75,48, panfletos R$ 184,99, gás possível R$ 216,00, piso R$ 1.500,00."
+          "en": "Saturday morning projection for Wednesday 06/01. Capacity R$ 8.661,97, but remaining debt is estimated R$ 0,00, so recommended debt payment R$ 0,00 and recommended Pix is restock R$ 701,00 only. Monday 04/01 owner draw R$ 1.800,00 is still planned from Vila and not paid.",
+          "pt": "Projeção de sábado de manhã para quarta 06/01. Capacidade R$ 8.661,97, mas a dívida restante está estimada em R$ 0,00, então o pagamento recomendado da dívida é R$ 0,00 e o Pix recomendado é só a reposição R$ 701,00. A retirada de segunda 04/01 de R$ 1.800,00 continua planejada da Vila e não foi paga."
         },
         "restockStatus": {
-          "en": "Restock estimate R$ 701,00, estimated until Manager: Lucas confirms the 30/12 split.",
-          "pt": "Reposição estimada R$ 701,00, estimada até o Gerente: Lucas confirmar a divisão de 30/12."
+          "en": "Restock estimate R$ 701,00, still estimated until Manager: Lucas confirms the 30/12 split.",
+          "pt": "Reposição estimada R$ 701,00, ainda estimada até o Gerente: Lucas confirmar a divisão de 30/12."
         }
       },
       "debtRemaining": 0.0,
-      "sales7dPrevPull": 9707.2,
-      "moneyIn7d": 9457.84,
-      "moneyInPrior7d": 8518.04,
-      "moneyIn7dChange": 0.11,
+      "sales7dPrevPull": 9457.84,
+      "moneyIn7d": 10014.32,
+      "moneyInPrior7d": 9694.84,
+      "moneyIn7dChange": 0.033,
       "sales7dNote": {
         "en": "Home screen 7-day sales captured 23/12: R$ 7.568,18.",
         "pt": "Vendas de 7 dias da tela inicial capturadas em 23/12: R$ 7.568,18."
@@ -308,7 +322,7 @@
         "en": "Vila received exact bill reimbursements from Barcarena on 23/12: R$ 3.920,32 at 14:45 BRT, R$ 130,00 at 15:32 BRT, R$ 35,13 at 15:45 BRT. Total R$ 4.085,45.",
         "pt": "A Vila recebeu da Barcarena as devoluções exatas das contas em 23/12: R$ 3.920,32 às 14h45 BRT, R$ 130,00 às 15h32 BRT, R$ 35,13 às 15h45 BRT. Total R$ 4.085,45."
       },
-      "screenSales7dReference": 8977.56
+      "screenSales7dReference": 10095.76
     }
   ]
 }
